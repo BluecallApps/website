@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "host": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/bluecallapps/website/releases/latest/download/bluecall-host.apk",
+    "sha256": "",
+    "releaseNotes": "Latest stable BlueCall Host release.",
+    "minSupportedVersionCode": 1
+  },
+  "client": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/bluecallapps/website/releases/latest/download/bluecall-client.apk",
+    "sha256": "",
+    "releaseNotes": "Latest stable BlueCall Client release.",
+    "minSupportedVersionCode": 1
+  }
+}
