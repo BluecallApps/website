@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 150,
+      "build": 151,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-2.0.73-150.apk",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-v2.0.73-build151-channel-production-release.apk",
       "size_bytes": 10216653,
-      "sha256": "05c59888c739950990358bc9bd323c5ff889d7d647ccf0ce9220efd16156b550",
+      "sha256": "60725277f37e1284f90bc1c4f24856d3cbc20cc1aec2f0f46fab3f6dc1eb4bb3",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {
@@ -32,11 +32,11 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 160,
+      "build": 161,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Android-2.0.73-160.apk",
-      "size_bytes": 1022883,
-      "sha256": "1663a94253b3a4e0d1045d94296bd8d4906b180bba65ad4cc23d93a4e5131e55",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build161-channel-production-release.apk",
+      "size_bytes": 1022851,
+      "sha256": "2aeab934095b3448c41888d58c261a43f273520b4a630034859f4a9a007b941f",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
