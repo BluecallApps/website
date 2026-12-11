@@ -173,7 +173,38 @@
       ]
     ],
     "supportTitle": "Doğrudan kaynağından\nbiraz yardım.",
-    "supportBody": "Eksiksiz kurulum rehberini izleyin veya gördüğünüz durumu özel bilgileri çıkartarak bize anlatın."
+    "supportBody": "Eksiksiz kurulum rehberini izleyin veya gördüğünüz durumu özel bilgileri çıkartarak bize anlatın.",
+    "comparison": {
+      "eyebrow": "DAHA AKILLI BİR AĞ GEÇİDİ",
+      "title": "Tek iş yapan bir kutuyu neden taşıyasınız?",
+      "intro": "Uyumlu bir Android telefonu HD ses destekli bir hücresel ağ geçidine dönüştürün; telefonunuz ve operatörünüz destekliyorsa 5G’yi de kullanın. Gerçek akıllı telefon donanımını değerlendirin.",
+      "bluecallTagline": "Gerçek bir telefon. Daha fazla olasılık.",
+      "dongleTitle": "Özel SIM Adaptörleri",
+      "dongleTagline": "Tek amaçlı donanım. Sabit özellikler.",
+      "pillars": [
+        {
+          "title": "Arama ve ses kalitesi",
+          "bluecall": "Desteklenen arama ses yollarında yerel Wi-Fi üzerinden uyarlanabilir HD ve SD ses. Wi-Fi kesildiğinde Bluetooth bağlı kalıyorsa otomatik Bluetooth yedeği yerel bağlantı için alternatif sunar.",
+          "dongle": "Sesin sınırını adaptör belirler. Yalnızca Bluetooth kullanan modeller sıkıştırılmış dar bant sesle sınırlı olabilir; satın almadan önce desteklenen kodekleri kontrol edin."
+        },
+        {
+          "title": "Hücresel donanım ve 5G",
+          "bluecall": "Android telefonunuzdaki modem ve antenlerden yararlanın; desteklendiği yerlerde amiral gemisi donanımı, 5G ve VoLTE dahil. Ağınıza uygun, uyumlu bir Host seçin.",
+          "dongle": "Cihazla gelen radyoyu satın alırsınız. Eski, yalnızca 3G/4G destekli modeller bir uygulama güncellemesiyle 5G modem veya yeni anten kazanamaz; donanımı değiştirmek adaptörü değiştirmek demektir."
+        },
+        {
+          "title": "Ana telefonunuzun şarjı biterse",
+          "bluecall": "Host’unuz hâlâ tam işlevli bir akıllı telefondur. Host’un şarjı ve bağlantısı olduğu sürece elinize alıp aramaları yanıtlayın, mesaj gönderin veya yol tarifi alın.",
+          "dongle": "Ekransız bir adaptör, arayüz için başka bir cihaza ihtiyaç duyar. Ana telefonunuzun şarjı bittiğinde adaptör yedek bir akıllı telefona dönüşmez."
+        },
+        {
+          "title": "Güncellemeler ve gerçek kullanım",
+          "bluecall": "Kendi geliştiricilerinin her gün geliştirip kullandığı bir ürün. Süregelen güncellemeler gerçek kullanım ve topluluk geri bildirimleriyle şekillenir; sürüm bilgilerini doğrulayabilirsiniz.",
+          "dongle": "Ürün yazılımı ve yardımcı uygulama desteği üreticiye ve modele bağlıdır. Satın almadan önce güncelleme geçmişine bakın; desteğin sona ermesi donanımı eski özelliklerinde bırakabilir."
+        }
+      ],
+      "note": "Adaptörlerin özellikleri modele göre değişir. BlueCall, uyumlu bir Host ve yetkilendirilmiş ses yardımcısı gerektirir; HD ses, 5G, VoLTE, çekim ve yedek bağlantı telefona, operatöre ve mevcut bağlantıya bağlıdır. Bluetooth tek başına da kullanılabilir."
+    }
   },
   "setup": {
     "title": "İyi bir bağlantı\nburada başlar.",

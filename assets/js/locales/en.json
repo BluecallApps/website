@@ -173,7 +173,38 @@
       ]
     ],
     "supportTitle": "A little help,\nfrom the source.",
-    "supportBody": "Follow the complete setup guide, or contact us with a redacted description of what you see."
+    "supportBody": "Follow the complete setup guide, or contact us with a redacted description of what you see.",
+    "comparison": {
+      "eyebrow": "A SMARTER KIND OF GATEWAY",
+      "title": "Why carry a single-purpose brick?",
+      "intro": "Turn a compatible Android phone into an HD-capable cellular gateway—with 5G when your phone and carrier support it. Put real smartphone hardware to work.",
+      "bluecallTagline": "A real phone. More possibilities.",
+      "dongleTitle": "Dedicated SIM Dongles",
+      "dongleTagline": "Single-purpose hardware. A fixed feature set.",
+      "pillars": [
+        {
+          "title": "Voice & audio quality",
+          "bluecall": "Adaptive HD & SD voice over local Wi-Fi on supported call paths. Automatic Bluetooth backup keeps a local path available when Wi-Fi drops and Bluetooth remains connected.",
+          "dongle": "The audio ceiling is set by the adapter. Bluetooth-only models may be limited to compressed narrowband voice; check the supported codecs before buying."
+        },
+        {
+          "title": "Cellular hardware & 5G",
+          "bluecall": "Use the modem and antennas already in your Android phone—including flagship hardware, 5G and VoLTE where supported. Choose a compatible Host that suits your network.",
+          "dongle": "You buy the radio it ships with. Older 3G/4G-only models cannot gain a 5G modem or new antennas through an app update; changing that hardware means replacing the adapter."
+        },
+        {
+          "title": "If your main phone battery dies",
+          "bluecall": "Your Host is still a fully functional smartphone. Pick it up to answer calls, send messages or navigate—while the Host has charge and service.",
+          "dongle": "A screenless adapter still needs another device for its interface. When your main phone runs flat, the dongle does not become a backup smartphone."
+        },
+        {
+          "title": "Updates & real-world engineering",
+          "bluecall": "Built and used every day by its own developers. Ongoing updates are shaped by real-world use and community feedback, with release versions you can verify.",
+          "dongle": "Firmware and companion-app support depend on the vendor and model. Check the update history before purchase; discontinued support can leave the hardware stuck."
+        }
+      ],
+      "note": "Adapter capabilities vary by model. BlueCall needs a compatible Host and authorized audio helper; HD voice, 5G, VoLTE, reception and fallback depend on the phone, carrier and live connection. Bluetooth can also be used on its own."
+    }
   },
   "setup": {
     "title": "A good connection\nstarts here.",

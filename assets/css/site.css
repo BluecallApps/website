@@ -25,3 +25,33 @@
 @media(max-width:360px){.connection-visual{height:610px}.diagram-phone{width:66px;height:120px}.host-silhouette{width:90px;height:157px}.diagram-laptop{width:75px}.laptop-screen{height:53px}.laptop-screen .brand-mark{width:37px;height:30px}.ecosystem-client>strong{font-size:.75rem}.diagram-transport{gap:5px;font-size:.65rem}.diagram-transport .demo-path{min-width:26px}.connection-visual figcaption{font-size:.6rem}}
 .client-art{position:relative}.ecosystem-client:last-child .client-art:before{content:'';position:absolute;top:-4px;bottom:96px;left:50%;width:1px;background:#00b4cb;opacity:.7;z-index:-1}@media(max-width:760px){.ecosystem-client:last-child .client-art:before{bottom:77px}}@media(max-width:360px){.ecosystem-client:last-child .client-art:before{bottom:61px}}
 .feature-5,.feature-6{grid-column:span 3}.feature-5 .feature-art>.icon{color:#008a9b}.feature-6 .feature-art>.icon{color:var(--brand-slate)}@media(max-width:760px){.feature-5,.feature-6{grid-column:span 6}}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .feature-5 .feature-art>.icon,:root:not([data-theme=light]) .feature-6 .feature-art>.icon{color:var(--brand-cyan)}}[data-theme=dark] .feature-5 .feature-art>.icon,[data-theme=dark] .feature-6 .feature-art>.icon{color:var(--brand-cyan)}
+
+/* Home-only comparison. Logical spacing mirrors with the document direction. */
+.comparison{background:var(--surface)}
+.comparison-heading{max-width:870px;margin-bottom:48px}
+.comparison-heading h2{max-width:800px;text-wrap:balance}
+.comparison-heading>p:not(.eyebrow){max-width:740px}
+.comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.comparison-card{display:grid;grid-template-rows:auto repeat(4,minmax(170px,auto));border-radius:24px;padding:30px 34px;min-width:0}
+.comparison-bluecall{background:var(--card);border:1px solid #00b4cb80;box-shadow:0 10px 36px #00b4cb0b}
+.comparison-dongle{background:var(--surface);border:1px solid var(--line)}
+.comparison-card-heading{display:flex;align-items:center;gap:16px;padding-bottom:26px;min-height:110px}
+.comparison-card-heading .brand-mark{width:50px;height:44px}
+.comparison-card-heading h3{font-size:1.65rem;line-height:1.25;letter-spacing:-.03em;margin:0 0 8px}
+.comparison-card-heading p{font-size:.875rem;line-height:1.6;color:var(--muted);margin:0}
+.comparison-adapter{display:grid;place-items:center;width:48px;height:48px;flex-shrink:0;background:var(--bg);border:1px solid var(--line);border-radius:13px;color:var(--muted)}
+.comparison-adapter .icon{width:25px;height:25px}
+.comparison-entry{display:flex;align-items:flex-start;gap:13px;padding-block:26px;border-top:1px solid var(--line);min-width:0}
+.comparison-badge{display:grid;place-items:center;flex-shrink:0;width:23px;height:23px;border-radius:50%;margin-top:2px}
+.comparison-bluecall .comparison-badge{background:var(--brand-cyan);color:var(--brand-ink)}
+.comparison-dongle .comparison-badge{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.comparison-badge .icon{width:14px;height:14px;stroke-width:2}
+.comparison-entry h4{font-size:1rem;line-height:1.45;letter-spacing:-.01em;margin:0 0 10px;font-weight:650}
+.comparison-entry p{font-size:1rem;line-height:1.7;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.comparison-bluecall .comparison-entry h4{color:var(--text)}
+.comparison-dongle .comparison-entry h4{color:var(--muted)}
+.comparison-note{max-width:1000px;margin:28px 0 0;color:var(--muted);font-size:.875rem;line-height:1.8}
+@supports(grid-template-rows:subgrid){.comparison-card{grid-template-rows:subgrid;grid-row:span 5}}
+html[dir=rtl] .comparison-card-heading h3,html[dir=rtl] .comparison-entry h4{letter-spacing:0;line-height:1.65}
+@media(max-width:1000px){.comparison-card{padding:24px}.comparison-grid{gap:18px}.comparison-card-heading{align-items:flex-start}.comparison-card-heading h3{font-size:1.4rem}}
+@media(max-width:640px){.comparison-grid{grid-template-columns:minmax(0,1fr);gap:22px}.comparison-card{grid-template-rows:auto;grid-row:auto;padding:25px 22px}.comparison-heading{margin-bottom:32px}.comparison-card-heading{min-height:0;align-items:center}.comparison-card-heading h3{font-size:1.5rem}.comparison-entry{padding-block:23px}.comparison-entry:last-child{padding-bottom:4px}.comparison-note{margin-top:24px}}
