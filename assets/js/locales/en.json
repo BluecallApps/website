@@ -44,7 +44,7 @@
   "home": {
     "eyebrow": "YOUR SIM, WITH YOU",
     "title": "One SIM.\nMore possibilities.",
-    "intro": "Use the cellular SIM in your secondary Android phone on your iPhone, Android phone or Windows PC. Calls and audio travel over an encrypted local Bluetooth or Wi-Fi link.",
+    "intro": "Use the cellular SIM in your secondary Android phone on your iPhone, Android phone or Windows PC. Make calls and send and receive SMS over an encrypted local Bluetooth or Wi-Fi link.",
     "note": "No cloud call relays. Android Host setup required.",
     "host": "Android Host",
     "hostSub": "Your SIM stays here",
@@ -77,7 +77,7 @@
       ],
       [
         "Make yourself at home",
-        "Place and answer calls and exchange optional SMS on your companion. Check the published release notes for platform-specific capabilities."
+        "Make and receive calls, send SMS and read incoming messages using your Host SIM—all from your companion."
       ]
     ],
     "featuresLabel": "BUILT AROUND YOUR EVERYDAY",
@@ -107,6 +107,16 @@
         "The right SIM. The right control.",
         "Choose a Host SIM, use the live DTMF keypad, mute your microphone and enable SMS forwarding when you want it.",
         "Everyday essentials"
+      ],
+      [
+        "Your messages. Both ways.",
+        "Send and receive regular SMS using your Host SIM, right from your iPhone, Android phone or Windows companion. Enable SMS forwarding and permissions on the Host; carrier charges apply.",
+        "Send & receive SMS"
+      ],
+      [
+        "Your hotspot. In your control.",
+        "Turn the Host hotspot on or off from your iPhone or Android companion, then join it directly—no router needed. Requires supported Host setup; your phone may ask you to approve the connection.",
+        "Hotspot control + direct connection"
       ]
     ],
     "trustTitle": "Your conversations\nstay between your devices.",
@@ -152,6 +162,14 @@
       [
         "Can I use several clients at once?",
         "Pairing types differ across platforms. Only one client can own call audio at a time. Disconnect the current controller before moving to another device."
+      ],
+      [
+        "Can I send and receive SMS?",
+        "Yes. Enable Forward text messages and allow SMS access on the Android Host, then open Messages on your companion to read incoming SMS or write and send a message using the selected Host SIM. Messages use your carrier’s SMS service and usual charges. A sent status does not confirm recipient delivery."
+      ],
+      [
+        "Can I turn on the Host hotspot and connect directly?",
+        "Yes, from the iOS or Android companion’s Gateway. Enable Allow paired clients to control hotspot on the Host and prepare its helper first. Remote hotspot control currently requires an Android 11–16 Host and is unavailable during calls. Once the Host confirms it is on, BlueCall starts the join flow; Join Host Wi-Fi lets you retry. Approve the system prompt and check Wi-Fi to confirm. Android 8–10 clients use Wi-Fi settings; iOS needs Hotspot Configuration support in the signed app. Internet access still depends on Host mobile data, carrier and device settings."
       ]
     ],
     "supportTitle": "A little help,\nfrom the source.",
@@ -201,12 +219,12 @@
       {
         "id": "wifi",
         "title": "8. Optional: use local Wi-Fi audio",
-        "html": "<ol>\n        <li>Connect both phones to the same reachable Wi-Fi network, or join the iPhone to the Android Host's hotspot using the phones' Wi-Fi settings.</li>\n        <li>On the Host, keep <strong>Settings → Automatic Wi-Fi audio · Bluetooth backup</strong> enabled. On the iPhone, allow <strong>Local Network</strong> access and keep <strong>Wi-Fi primary</strong> enabled if you want Wi-Fi preferred.</li>\n        <li>Wait for Gateway to report the Wi-Fi connection. Normal automatic setup needs no manual IP address, Wi-Fi-name selection or Location permission on the iPhone.</li>\n      </ol>\n      <p>Keep Bluetooth enabled for discovery and backup. Wi-Fi loss can fall back to a live Bluetooth link; losing both paths can end the session. Guest-network isolation, hotspot behavior and OS background limits can prevent local reachability. Wi-Fi can improve the local audio link, but call quality also depends on the carrier and the Host's supported audio path.</p>"
+        "html": "<ol>\n        <li>Connect both phones to the same reachable Wi-Fi network, or join the iPhone to the Android Host's hotspot using the phones' Wi-Fi settings.</li>\n        <li>On the Host, keep <strong>Settings → Automatic Wi-Fi audio · Bluetooth backup</strong> enabled. On the iPhone, allow <strong>Local Network</strong> access and keep <strong>Wi-Fi primary</strong> enabled if you want Wi-Fi preferred.</li>\n        <li>Wait for Gateway to report the Wi-Fi connection. Normal automatic setup needs no manual IP address, Wi-Fi-name selection or Location permission on the iPhone.</li>\n      </ol>\n      <p>Keep Bluetooth enabled for discovery and backup. Wi-Fi loss can fall back to a live Bluetooth link; losing both paths can end the session. Guest-network isolation, hotspot behavior and OS background limits can prevent local reachability. Wi-Fi can improve the local audio link, but call quality also depends on the carrier and the Host's supported audio path.</p>\n<details><summary>Control the Host hotspot and connect directly</summary><div class=\"disclosure-body\"><ol><li>On the Android Host, enable <strong>Settings → Allow paired clients to control hotspot</strong>. Prepare the authorized helper and keep Host access active. Remote control supports Host Android 11–16.</li><li>With the devices paired and no call in progress, open <strong>Gateway → Host hotspot</strong> on your iPhone or Android Client. Tap <strong>Turn on</strong> and confirm. Some phones need to pause the Host’s current Wi-Fi connection; approve that separately only when you want it.</li><li>Wait for the Host to confirm that the hotspot is on. BlueCall then starts the direct join flow. If needed, tap <strong>Join Host Wi-Fi</strong>. Approve your phone’s system prompt and check Wi-Fi settings to confirm the actual connection.</li><li>Android 11+ clients use the system add-network flow; Android 8–10 clients show the network details and open Wi-Fi settings. On iPhone, the signed app needs Hotspot Configuration support; if joining is unavailable, connect through iOS Wi-Fi settings.</li><li>Use <strong>Turn off</strong> in Gateway when finished, outside a call. Windows can join the Host hotspot through Windows Wi-Fi settings; the mobile remote-control buttons described here are for iOS and Android.</li></ol><p>No router is needed for this direct local link. Internet sharing depends on the Host’s mobile-data service and carrier/device settings. Saving the Wi-Fi configuration is not proof that the phone has connected or has internet access.</p></div></details>"
       },
       {
         "id": "verify",
         "title": "9. Verify the complete setup",
-        "html": "<ol>\n        <li>Confirm <strong>Everything is ready</strong> on the Host and <strong>Connected</strong> with the correct SIMs on the iPhone. Use <strong>Test connection</strong> to check the encrypted link.</li>\n        <li>Place a test call from BlueCall using the intended Host SIM. After the other person answers, confirm <strong>you can both hear each other</strong>. Check mute, the DTMF keypad and ending the call.</li>\n        <li>Call the Host's SIM from another phone. Answer in BlueCall and check two-way audio. Repeat with the iPhone locked and BlueCall left running in the background.</li>\n        <li>If using Wi-Fi, finish the first test, then separately check Bluetooth-only operation and Wi-Fi reconnection. Confirm the actual route shown by Gateway.</li>\n        <li>If SMS forwarding is enabled, send and receive a test SMS with the intended SIM. An Android send result does not confirm recipient delivery.</li>\n      </ol>\n      <p class=\"note\">A successful connection test measures the link; it does not validate cellular audio, call latency or every phone model. Use the call tests above before relying on background incoming calls.</p>"
+        "html": "<ol>\n        <li>Confirm <strong>Everything is ready</strong> on the Host and <strong>Connected</strong> with the correct SIMs on the iPhone. Use <strong>Test connection</strong> to check the encrypted link.</li>\n        <li>Place a test call from BlueCall using the intended Host SIM. After the other person answers, confirm <strong>you can both hear each other</strong>. Check mute, the DTMF keypad and ending the call.</li>\n        <li>Call the Host's SIM from another phone. Answer in BlueCall and check two-way audio. Repeat with the iPhone locked and BlueCall left running in the background.</li>\n        <li>If using Wi-Fi, finish the first test, then separately check Bluetooth-only operation and Wi-Fi reconnection. Confirm the actual route shown by Gateway.</li>\n        <li>If SMS forwarding is enabled, send and receive a test SMS with the intended SIM. An Android send result does not confirm recipient delivery.</li>\n      </ol>\n      <p class=\"note\">A successful connection test measures the link; it does not validate cellular audio, call latency or every phone model. Use the call tests above before relying on background incoming calls.</p>\n<details><summary>Send and receive regular SMS</summary><div class=\"disclosure-body\"><ol><li>On the Host, open <strong>Settings → System Readiness</strong>, enable <strong>Forward text messages</strong>, and allow reading, receiving and sending SMS.</li><li>Reconnect the companion if needed so it refreshes the Host’s capabilities, then open <strong>Messages</strong> on iPhone, Android or Windows to read incoming messages.</li><li>Start a message or open a conversation, choose the intended Host SIM where offered, enter the recipient and message, then tap <strong>Send</strong>. The SMS is sent through that SIM’s carrier.</li><li>Check the message status and test an incoming reply. Carrier SMS charges apply. A send result is not a recipient-delivery confirmation; check an unconfirmed message on the Host before sending it again.</li></ol></div></details>"
       },
       {
         "id": "recovery",

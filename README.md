@@ -19,6 +19,10 @@ Edit only `assets/js/config.js` to change public download URLs, versions, builds
 
 Both binaries were compared byte-for-byte by SHA-256 to the receipts. The shared production certificate is pinned in the config; a file checksum is not an independent security audit. Keep `downloads/SHA256SUMS.txt` current when replacing files. Never publish keys, signing passwords, private mappings or activation credentials.
 
+`releases.json` is the public, machine-readable release manifest, ready to be served at `https://bluecall.store/releases.json` after deployment. Schema version 1 contains `website`, `support_email` and `releases`, keyed by `ios`, `host`, `android` and `windows`. Each entry includes platform, role, channel, version, build, download status, absolute download URL, byte size, file SHA-256 and Android signer certificate SHA-256. `null` means unavailable or not applicable. The listed iOS/Windows versions identify the prepared releases; their public download URLs remain unpublished. `ready` means the download is configured in this prepared site, not proof that the domain is already live.
+
+After editing `config.js`, run `node quality/website-2026-12-11/releases.mjs` from the development workspace to refresh the manifest and verify included APK hashes. The existing `generate.mjs` utility also refreshes it. The deployed website still needs no build step. Changing this manifest does not enable automatic updates in any app.
+
 The English HTML is a readable fallback for disabled/failed JavaScript. When changing config or English content, refresh that fallback from the development workspace with `node quality/website-2026-12-11/generate.mjs` (outside this publish folder). This is an optional authoring utility, not a deployment build. It also verifies and stages the current APKs. Changing live config works directly when scripts load; keep the fallback synchronized before release.
 
 ## Content and languages
@@ -32,6 +36,8 @@ Privacy copy reflects the audited iOS store client and distinguishes online Host
 The device visuals are labeled interface illustrations made with HTML/CSS and the real production logo. They contain no real phone numbers, contact names, QR credentials or diagnostic data. Exact dominant logo colors: cyan `#00E5FF`, orange `#FF9F0A`, ink `#090C10`, slate `#374250`.
 
 The hero shows one Android Host connected through thin cyan lines to separate iOS, Android and Windows devices. The note explains that one client controls call audio at a time. Transport buttons illustrate Bluetooth/Wi-Fi without implying a live connection.
+
+The home page explicitly covers sending and receiving regular SMS through the Host SIM, plus remote Host hotspot on/off and direct joining from iOS/Android. The setup guide explains Host opt-in, ready helper, Android 11–16 Host support, idle-only changes, separate Wi-Fi-pause approval, system join confirmation and manual fallback. Windows hotspot joining uses Windows Wi-Fi settings. Local-link connection does not establish internet availability.
 
 ## Local review
 

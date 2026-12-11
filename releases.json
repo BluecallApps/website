@@ -1,19 +1,55 @@
 {
-  "schemaVersion": 1,
-  "host": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/bluecallapps/website/releases/latest/download/bluecall-host.apk",
-    "sha256": "",
-    "releaseNotes": "Latest stable BlueCall Host release.",
-    "minSupportedVersionCode": 1
-  },
-  "client": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/bluecallapps/website/releases/latest/download/bluecall-client.apk",
-    "sha256": "",
-    "releaseNotes": "Latest stable BlueCall Client release.",
-    "minSupportedVersionCode": 1
+  "schema_version": 1,
+  "website": "https://bluecall.store",
+  "support_email": "barbar.support@outlook.com",
+  "releases": {
+    "ios": {
+      "platform": "ios",
+      "role": "client",
+      "channel": "production",
+      "version": "2.0.73",
+      "build": 159,
+      "download_status": "unpublished",
+      "download_url": null,
+      "size_bytes": null,
+      "sha256": null,
+      "signer_certificate_sha256": null
+    },
+    "host": {
+      "platform": "android",
+      "role": "host",
+      "channel": "production",
+      "version": "2.0.73",
+      "build": 149,
+      "download_status": "ready",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-2.0.73-149.apk",
+      "size_bytes": 10195056,
+      "sha256": "7d76839ccf97ed09e43f55e5340a1ed3d9ed92f5ca9f865a091bbc91115a2e1a",
+      "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
+    },
+    "android": {
+      "platform": "android",
+      "role": "client",
+      "channel": "production",
+      "version": "2.0.73",
+      "build": 159,
+      "download_status": "ready",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Android-2.0.73-159.apk",
+      "size_bytes": 1011387,
+      "sha256": "66f5a723f6455ab1931952d4c71c307ebc58e93a55db9006bd2101353980142c",
+      "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
+    },
+    "windows": {
+      "platform": "windows",
+      "role": "client",
+      "channel": "preview",
+      "version": "0.3.16",
+      "build": null,
+      "download_status": "unpublished",
+      "download_url": null,
+      "size_bytes": null,
+      "sha256": null,
+      "signer_certificate_sha256": null
+    }
   }
 }

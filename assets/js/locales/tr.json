@@ -44,7 +44,7 @@
   "home": {
     "eyebrow": "SIM'İNİZ YANINIZDA",
     "title": "Tek SIM.\nDaha çok imkân.",
-    "intro": "İkinci Android telefonunuzdaki hücresel SIM'i iPhone'unuzdan, Android telefonunuzdan veya Windows bilgisayarınızdan kullanın. Aramalar ve ses, şifreli yerel Bluetooth veya Wi-Fi bağlantısıyla iletilir.",
+    "intro": "İkinci Android telefonunuzdaki SIM’i iPhone, Android telefon veya Windows bilgisayarınızdan kullanın. Şifreli yerel Bluetooth veya Wi-Fi bağlantısıyla arama yapın, SMS gönderin ve alın.",
     "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
     "host": "Android Host",
     "hostSub": "SIM'iniz burada kalır",
@@ -77,7 +77,7 @@
       ],
       [
         "Alıştığınız rahatlıkla kullanın",
-        "Yardımcı cihazınızda arama yapın, aramaları yanıtlayın ve isterseniz SMS gönderip alın. Platforma özgü özellikler için yayımlanan sürüm notlarına bakın."
+        "Host SIM’iniz üzerinden arama yapın ve gelen aramaları yanıtlayın; SMS gönderin ve gelen mesajları doğrudan yardımcı cihazınızdan okuyun."
       ]
     ],
     "featuresLabel": "GÜNLÜK KULLANIM İÇİN TASARLANDI",
@@ -107,6 +107,16 @@
         "Doğru SIM. Tam kontrol.",
         "Host SIM'ini seçin, görüşme sırasında DTMF tuş takımını kullanın, mikrofonunuzu sessize alın ve istediğinizde SMS iletmeyi açın.",
         "Günlük ihtiyaçlar"
+      ],
+      [
+        "Mesajlarınız. İki yönlü.",
+        "Host SIM’inizi kullanarak iPhone, Android telefon veya Windows istemcinizden normal SMS gönderin ve alın. Host üzerinde SMS yönlendirmesini ve izinlerini açın; operatör ücretleri geçerlidir.",
+        "SMS gönderme ve alma"
+      ],
+      [
+        "Erişim noktası sizin kontrolünüzde.",
+        "iPhone veya Android istemcinizden Host erişim noktasını açıp kapatın, ardından doğrudan bağlanın; yönlendirici gerekmez. Desteklenen bir Host kurulumu gerekir; telefonunuz bağlantı onayı isteyebilir.",
+        "Erişim noktası kontrolü + doğrudan bağlantı"
       ]
     ],
     "trustTitle": "Görüşmeleriniz\ncihazlarınızın arasında kalır.",
@@ -152,6 +162,14 @@
       [
         "Aynı anda birden fazla istemci kullanabilir miyim?",
         "Eşleştirme türleri platformlara göre farklıdır. Arama sesinin kontrolü aynı anda yalnızca bir istemcide olabilir. Başka cihaza geçmeden önce mevcut denetleyicinin bağlantısını kesin."
+      ],
+      [
+        "SMS gönderip alabilir miyim?",
+        "Evet. Android Host üzerinde Metin mesajlarını yönlendir seçeneğini açın ve SMS izinlerini verin. Ardından istemcide Mesajlar’ı açarak gelen SMS’leri okuyun veya seçtiğiniz Host SIM’i üzerinden yeni mesaj yazıp gönderin. Operatörünüzün normal SMS hizmeti ve ücretleri geçerlidir. Gönderildi durumu, mesajın alıcıya ulaştığını doğrulamaz."
+      ],
+      [
+        "Host erişim noktasını açıp doğrudan bağlanabilir miyim?",
+        "Evet, iOS veya Android istemcisinin Gateway bölümünden. Önce Host üzerinde Eşleştirilmiş istemcilerin erişim noktasını kontrol etmesine izin ver seçeneğini açın ve yardımcısını hazırlayın. Uzaktan kontrol şu anda Android 11–16 Host gerektirir ve aramalar sırasında kullanılamaz. Host açıldığını doğruladığında BlueCall katılma işlemini başlatır; yeniden denemek için Host Wi-Fi ağına katıl’ı kullanın. Sistem istemini onaylayın ve Wi-Fi bağlantısını kontrol edin. Android 8–10 istemcileri Wi-Fi ayarlarını kullanır; iOS’ta imzalı uygulamanın Hotspot Configuration desteği gerekir. İnternet erişimi Host mobil verisine, operatöre ve cihaz ayarlarına bağlıdır."
       ]
     ],
     "supportTitle": "Doğrudan kaynağından\nbiraz yardım.",
@@ -201,12 +219,12 @@
       {
         "id": "wifi",
         "title": "8. İsteğe bağlı: yerel Wi-Fi sesini kullanın",
-        "html": "<ol>\n        <li>İki telefonu aynı erişilebilir Wi-Fi ağına bağlayın veya telefonların Wi-Fi ayarlarını kullanarak iPhone'u Android Host'un erişim noktasına bağlayın.</li>\n        <li>Host'ta <strong>Ayarlar → Otomatik Wi-Fi sesi · Bluetooth yedeği (Settings → Automatic Wi-Fi audio · Bluetooth backup)</strong> açık kalsın. iPhone'da <strong>Yerel Ağ</strong> erişimine izin verin; Wi-Fi'nin tercih edilmesini istiyorsanız <strong>Öncelikli Wi-Fi (Wi-Fi primary)</strong> seçeneğini açık tutun.</li>\n        <li>Ağ geçidinin Wi-Fi bağlantısını bildirmesini bekleyin. Normal otomatik kurulumda iPhone üzerinde elle IP adresi girmeniz, Wi-Fi adı seçmeniz veya Konum izni vermeniz gerekmez.</li>\n      </ol>\n      <p>Keşif ve yedek bağlantı için Bluetooth'u açık tutun. Wi-Fi kaybolduğunda kullanılabilir durumdaki Bluetooth bağlantısına geçilebilir; iki yolun da kaybolması oturumu sonlandırabilir. Misafir ağı yalıtımı, erişim noktasının davranışı ve işletim sisteminin arka plan kısıtlamaları yerel erişimi engelleyebilir. Wi-Fi yerel ses bağlantısını iyileştirebilir; ancak arama kalitesi operatöre ve Host'un desteklenen ses yoluna da bağlıdır.</p>"
+        "html": "<ol>\n        <li>İki telefonu aynı erişilebilir Wi-Fi ağına bağlayın veya telefonların Wi-Fi ayarlarını kullanarak iPhone'u Android Host'un erişim noktasına bağlayın.</li>\n        <li>Host'ta <strong>Ayarlar → Otomatik Wi-Fi sesi · Bluetooth yedeği (Settings → Automatic Wi-Fi audio · Bluetooth backup)</strong> açık kalsın. iPhone'da <strong>Yerel Ağ</strong> erişimine izin verin; Wi-Fi'nin tercih edilmesini istiyorsanız <strong>Öncelikli Wi-Fi (Wi-Fi primary)</strong> seçeneğini açık tutun.</li>\n        <li>Ağ geçidinin Wi-Fi bağlantısını bildirmesini bekleyin. Normal otomatik kurulumda iPhone üzerinde elle IP adresi girmeniz, Wi-Fi adı seçmeniz veya Konum izni vermeniz gerekmez.</li>\n      </ol>\n      <p>Keşif ve yedek bağlantı için Bluetooth'u açık tutun. Wi-Fi kaybolduğunda kullanılabilir durumdaki Bluetooth bağlantısına geçilebilir; iki yolun da kaybolması oturumu sonlandırabilir. Misafir ağı yalıtımı, erişim noktasının davranışı ve işletim sisteminin arka plan kısıtlamaları yerel erişimi engelleyebilir. Wi-Fi yerel ses bağlantısını iyileştirebilir; ancak arama kalitesi operatöre ve Host'un desteklenen ses yoluna da bağlıdır.</p>\n<details><summary>Host erişim noktasını kontrol edin ve doğrudan bağlanın</summary><div class=\"disclosure-body\"><ol><li>Android Host üzerinde <strong>Ayarlar → Eşleştirilmiş istemcilerin erişim noktasını kontrol etmesine izin ver</strong> seçeneğini açın. Yetkilendirilmiş yardımcıyı hazırlayın ve Host erişimini etkin tutun. Uzaktan kontrol, Android 11–16 Host sürümlerini destekler.</li><li>Cihazlar eşleştirilmişken ve arama yokken iPhone veya Android istemcisinde <strong>Gateway → Host erişim noktası</strong> bölümünü açın. <strong>Aç</strong> düğmesine dokunup onaylayın. Bazı telefonlarda Host’un mevcut Wi-Fi bağlantısını duraklatmak gerekir; bunu yalnızca istiyorsanız ayrıca onaylayın.</li><li>Host’un erişim noktasının açık olduğunu doğrulamasını bekleyin. Ardından BlueCall doğrudan katılma işlemini başlatır. Gerekirse <strong>Host Wi-Fi ağına katıl</strong> düğmesine dokunun. Telefonunuzun sistem istemini onaylayın ve gerçek bağlantıyı Wi-Fi ayarlarından kontrol edin.</li><li>Android 11+ istemcileri sistemin ağ ekleme işlemini kullanır; Android 8–10 istemcileri ağ bilgilerini gösterip Wi-Fi ayarlarını açar. iPhone’da imzalı uygulamanın Hotspot Configuration desteği gerekir; uygulamadan katılma kullanılamıyorsa iOS Wi-Fi ayarlarından bağlanın.</li><li>İşiniz bitince, arama dışında Gateway’de <strong>Kapat</strong> seçeneğini kullanın. Windows, kendi Wi-Fi ayarlarıyla Host erişim noktasına katılabilir; burada anlatılan mobil uzaktan kontrol düğmeleri iOS ve Android içindir.</li></ol><p>Bu doğrudan yerel bağlantı için yönlendirici gerekmez. İnternet paylaşımı Host’un mobil veri hizmetine, operatöre ve cihaz ayarlarına bağlıdır. Wi-Fi yapılandırmasının kaydedilmesi, telefonun bağlandığını veya internet erişimi olduğunu kanıtlamaz.</p></div></details>"
       },
       {
         "id": "verify",
         "title": "9. Kurulumun tamamını doğrulayın",
-        "html": "<ol>\n        <li>Host'ta <strong>Her şey hazır</strong> yazdığını, iPhone'da doğru SIM'lerle birlikte <strong>Bağlandı</strong> durumunun göründüğünü doğrulayın. Şifreli bağlantıyı kontrol etmek için <strong>Bağlantıyı test et (Test connection)</strong> seçeneğini kullanın.</li>\n        <li>BlueCall'dan istediğiniz Host SIM'ini kullanarak bir test araması yapın. Karşı taraf yanıtladıktan sonra <strong>birbirinizi duyabildiğinizi</strong> doğrulayın. Sessize almayı, DTMF tuş takımını ve aramayı sonlandırmayı kontrol edin.</li>\n        <li>Başka bir telefondan Host'un SIM'ini arayın. BlueCall'da yanıtlayıp iki yönlü sesi kontrol edin. iPhone kilitli ve BlueCall arka planda çalışır durumdayken testi tekrarlayın.</li>\n        <li>Wi-Fi kullanıyorsanız ilk testi bitirin; ardından yalnızca Bluetooth ile çalışmayı ve Wi-Fi'ye yeniden bağlanmayı ayrı ayrı kontrol edin. Ağ geçidinin gösterdiği gerçek ses yolunu doğrulayın.</li>\n        <li>SMS iletme açıksa istediğiniz SIM ile bir test SMS'i gönderip alın. Android'in gönderim sonucu, mesajın alıcıya teslim edildiğini doğrulamaz.</li>\n      </ol>\n      <p class=\"note\">Başarılı bir bağlantı testi bağlantıyı ölçer; hücresel sesi, arama gecikmesini veya her telefon modelini doğrulamaz. Arka plandaki gelen aramalara güvenmeden önce yukarıdaki arama testlerini yapın.</p>"
+        "html": "<ol>\n        <li>Host'ta <strong>Her şey hazır</strong> yazdığını, iPhone'da doğru SIM'lerle birlikte <strong>Bağlandı</strong> durumunun göründüğünü doğrulayın. Şifreli bağlantıyı kontrol etmek için <strong>Bağlantıyı test et (Test connection)</strong> seçeneğini kullanın.</li>\n        <li>BlueCall'dan istediğiniz Host SIM'ini kullanarak bir test araması yapın. Karşı taraf yanıtladıktan sonra <strong>birbirinizi duyabildiğinizi</strong> doğrulayın. Sessize almayı, DTMF tuş takımını ve aramayı sonlandırmayı kontrol edin.</li>\n        <li>Başka bir telefondan Host'un SIM'ini arayın. BlueCall'da yanıtlayıp iki yönlü sesi kontrol edin. iPhone kilitli ve BlueCall arka planda çalışır durumdayken testi tekrarlayın.</li>\n        <li>Wi-Fi kullanıyorsanız ilk testi bitirin; ardından yalnızca Bluetooth ile çalışmayı ve Wi-Fi'ye yeniden bağlanmayı ayrı ayrı kontrol edin. Ağ geçidinin gösterdiği gerçek ses yolunu doğrulayın.</li>\n        <li>SMS iletme açıksa istediğiniz SIM ile bir test SMS'i gönderip alın. Android'in gönderim sonucu, mesajın alıcıya teslim edildiğini doğrulamaz.</li>\n      </ol>\n      <p class=\"note\">Başarılı bir bağlantı testi bağlantıyı ölçer; hücresel sesi, arama gecikmesini veya her telefon modelini doğrulamaz. Arka plandaki gelen aramalara güvenmeden önce yukarıdaki arama testlerini yapın.</p>\n<details><summary>Normal SMS gönderin ve alın</summary><div class=\"disclosure-body\"><ol><li>Host üzerinde <strong>Ayarlar → Sistem Hazırlığı</strong> bölümünü açın, <strong>Metin mesajlarını yönlendir</strong> seçeneğini etkinleştirin ve SMS okuma, alma ve gönderme izinlerini verin.</li><li>Host yeteneklerinin yenilenmesi için gerekirse istemciyi yeniden bağlayın; ardından gelen mesajları okumak için iPhone, Android veya Windows üzerinde <strong>Mesajlar</strong> bölümünü açın.</li><li>Yeni mesaj başlatın veya bir konuşma açın; seçim sunuluyorsa istediğiniz Host SIM’ini seçin, alıcıyı ve mesajı girip <strong>Gönder</strong> düğmesine dokunun. SMS, bu SIM’in operatörü üzerinden gönderilir.</li><li>Mesaj durumunu kontrol edin ve gelen bir yanıtla test edin. Operatörün SMS ücretleri geçerlidir. Gönderim sonucu alıcıya teslim onayı değildir; doğrulanmamış mesajı yeniden göndermeden önce Host üzerinde kontrol edin.</li></ol></div></details>"
       },
       {
         "id": "recovery",
