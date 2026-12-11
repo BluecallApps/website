@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bluecall.store/sitemap.xml

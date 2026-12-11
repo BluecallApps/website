@@ -1,0 +1,280 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "features": "Özellikler",
+    "setup": "Kurulum rehberi",
+    "privacy": "Gizlilik",
+    "support": "Destek",
+    "download": "İndir",
+    "language": "Dil",
+    "theme": "Renk temasını değiştir",
+    "menu": "Gezinme menüsünü aç",
+    "skip": "İçeriğe geç"
+  },
+  "common": {
+    "brand": "BlueCall",
+    "local": "Yakınınızda. Size özel.",
+    "learn": "BlueCall'u keşfedin",
+    "guide": "Kurulum rehberi",
+    "download": "BlueCall'u indirin",
+    "copy": "SHA-256 değerini kopyala",
+    "copied": "Kopyalandı",
+    "copyFail": "Aşağıdaki özet değerini seçip kopyalayın.",
+    "unavailable": "Bağlantı henüz yayımlanmadı",
+    "soon": "App Store bağlantısı yakında",
+    "preview": "Windows önizleme sürümü",
+    "updated": "Güncelleme: 11 Aralık 2026",
+    "toc": "Bu sayfada",
+    "top": "Başa dön",
+    "email": "Desteğe e-posta gönderin",
+    "source": "Resmî kararlı sürümler",
+    "requirements": "Yüklemeden önce uyumluluğu kontrol edin.",
+    "illustration": "Arayüz çizimi · canlı cihaz bağlantısı yoktur",
+    "version": "Sürüm",
+    "build": "Derleme",
+    "verify": "İndirdiğiniz dosyayı doğrulayın",
+    "supportText": "Host telefonunuzun modelini, Android sürümünü, istemcinin işletim sistemi ve uygulama sürümlerini, seçtiğiniz yardımcıyı ve hata mesajını eksiksiz paylaşın. Ekran görüntülerinden telefon numaralarını, mesaj içeriklerini, eşleştirme QR kodlarını, hata ayıklama kodlarını ve parolaları kaldırın.",
+    "footer": "SIM'iniz. Cihazlarınız. Bağlantınız.",
+    "footerNote": "BarBar tarafından geliştirilmiştir. Operatör ücretleri ve cihaz kısıtlamaları geçerlidir.",
+    "rights": "© 2026 BarBar · BlueCall",
+    "system": "Sistem görünümü",
+    "languageError": "Dil yüklenemedi. Lütfen tekrar deneyin.",
+    "diagramNote": "Arama sesini aynı anda yalnızca bir istemci kontrol eder."
+  },
+  "home": {
+    "eyebrow": "SIM'İNİZ YANINIZDA",
+    "title": "Tek SIM.\nDaha çok imkân.",
+    "intro": "İkinci Android telefonunuzdaki hücresel SIM'i iPhone'unuzdan, Android telefonunuzdan veya Windows bilgisayarınızdan kullanın. Aramalar ve ses, şifreli yerel Bluetooth veya Wi-Fi bağlantısıyla iletilir.",
+    "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
+    "host": "Android Host",
+    "hostSub": "SIM'iniz burada kalır",
+    "client": "Ana cihazınız",
+    "clientSub": "iPhone · Android · Windows",
+    "link": "Şifreli yerel bağlantı",
+    "bluetooth": "Bluetooth",
+    "wifi": "Yerel Wi-Fi",
+    "deviceTitle": "Numaranız aynı. Aramak her zamanki kadar tanıdık.",
+    "deviceSub": "BlueCall, Host telefonunuzun hücresel aramalarını sade bir yardımcı uygulama arayüzüne taşır.",
+    "connected": "Eşleştirilmiş Host",
+    "sim": "SIM 1",
+    "keypad": "Tuş takımı",
+    "recents": "Son aramalar",
+    "contacts": "Kişiler",
+    "gateway": "Ağ geçidi",
+    "settings": "Ayarlar",
+    "call": "Ara",
+    "howLabel": "KONTROLÜ SİZDE OLAN BAĞLANTI",
+    "howTitle": "İki cihaz.\nTek, kolay bağlantı.",
+    "howIntro": "Android Host'u bir kez hazırlayın. Ardından her gün kullandığınız cihazı bağlayın.",
+    "steps": [
+      [
+        "SIM telefonunuzu hazırlayın",
+        "BlueCall Host'u yükleyin, erişimi etkinleştirin, izinleri ve arama sesi yardımcısının kurulumunu tamamlayın."
+      ],
+      [
+        "Size özel eşleştirme yapın",
+        "iPhone veya Android'de istemciye özel Host QR kodunu tarayın. Windows için ayrı, kısa süre geçerli bir kod kullanılır."
+      ],
+      [
+        "Alıştığınız rahatlıkla kullanın",
+        "Yardımcı cihazınızda arama yapın, aramaları yanıtlayın ve isterseniz SMS gönderip alın. Platforma özgü özellikler için yayımlanan sürüm notlarına bakın."
+      ]
+    ],
+    "featuresLabel": "GÜNLÜK KULLANIM İÇİN TASARLANDI",
+    "featuresTitle": "Kullanırken tanıdık.\nİletişimde size özel.",
+    "features": [
+      [
+        "Alıştığınız gibi bir arama.",
+        "CallKit, iOS'un izin verdiği durumlarda Kilitli Ekran da dâhil olmak üzere gelen aramaları ve sistem arama denetimlerini iPhone'a getirir.",
+        "iPhone'da CallKit"
+      ],
+      [
+        "Daha iyi bir yerel ses yolu.",
+        "Uygun koşullarda yüksek çözünürlüklü ses için yerel Wi-Fi'yi tercih edin; Bluetooth bağlantısı kullanılabilir kaldığı sürece yedek olarak devreye girer. Geçiş sırasında kısa bir kesinti olabilir.",
+        "Wi-Fi + Bluetooth"
+      ],
+      [
+        "Cihazlarınız bir arada.",
+        "Aramalar ve isteğe bağlı mesajlar için iPhone ve Android istemcileri, ayrıca Windows yardımcı uygulamasının önizleme sürümü.",
+        "Üç platform"
+      ],
+      [
+        "Gizlilik yakınınızda başlar.",
+        "Kimliği doğrulanmış, şifreli cihazlar arası aktarım. Bulut üzerinden ses aktarımı veya otomatik ses yükleme yoktur. iOS istemcisinde arama kaydı bulunmaz.",
+        "Temelinde yerel bağlantı"
+      ],
+      [
+        "Doğru SIM. Tam kontrol.",
+        "Host SIM'ini seçin, görüşme sırasında DTMF tuş takımını kullanın, mikrofonunuzu sessize alın ve istediğinizde SMS iletmeyi açın.",
+        "Günlük ihtiyaçlar"
+      ]
+    ],
+    "trustTitle": "Görüşmeleriniz\ncihazlarınızın arasında kalır.",
+    "trustText": "Ses bağlantısı yerel kalır. Host hesabının etkinleştirilmesi ve düzenli erişim kontrolleri interneti ayrı olarak kullanır. Bu web sitesinde reklam veya analiz betikleri çalışmaz.",
+    "trustLink": "Gizlilik politikamızı okuyun",
+    "downloadsLabel": "RESMÎ İNDİRMELER",
+    "downloadsTitle": "Önce Host.\nSonra kullanacağınız istemci.",
+    "downloadsText": "Host'u SIM'inizin takılı olduğu Android telefona yükleyin. İstemciyi her gün kullandığınız cihaza yükleyin.",
+    "ios": "iOS için BlueCall",
+    "iosText": "iPhone'unuz için yardımcı uygulama. iOS 16 veya üzeri gerekir.",
+    "hostDownload": "BlueCall Host",
+    "hostText": "SIM'in takılı olduğu Android telefon için. Android 8 ve üzeri. Etkinleştirme ve yetkilendirilmiş ses yardımcısı gerekir.",
+    "android": "Android için BlueCall",
+    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8 veya üzeri.",
+    "windows": "Windows için BlueCall",
+    "windowsText": "Windows 11 x64 yardımcı uygulama önizlemesi · sürüm 0.3.16. Uygulamayı açık, bilgisayarı uyanık tutun. Yükleyici bağlantısı henüz yayımlanmadı.",
+    "apk": "APK'yı indir",
+    "availability": "iOS ve Windows bağlantıları yayımlandığında burada görünecek. Aşağıdaki APK'lar doğrulanmış kararlı sürüm dosyalarıdır.",
+    "hashHelp": "İndirdiğiniz dosyanın SHA-256 değerini bu değerle bire bir karşılaştırın. İki Android APK'sı da aynı üretim imza sertifikasını kullanır.",
+    "faqLabel": "BAĞLANMADAN ÖNCE",
+    "faqTitle": "Aklınızdaki sorulara\naçık yanıtlar.",
+    "faq": [
+      [
+        "Aramalarım bulut üzerinden mi geçiyor?",
+        "Hayır. Arama denetimi ve ses, cihazlarınız arasındaki kimliği doğrulanmış yerel bağlantıyı kullanır. Android Host; oturum açma, etkinleştirme ve düzenli erişim kontrolleri için ayrıca internete ihtiyaç duyar. Normal operatör ücretleri geçerlidir."
+      ],
+      [
+        "Wi-Fi gerekli mi?",
+        "Kurulum, keşif ve yedek bağlantı için Bluetooth gerekir. Erişilebilir bir yerel Wi-Fi ağı veya Host'un erişim noktası, tercih edilen ses yolunu sağlayabilir. Bluetooth'u açık tutun. İki bağlantının da kaybolması oturumu sonlandırabilir; yedek bağlantıya geçişin duyulmadan gerçekleşeceği garanti edilmez."
+      ],
+      [
+        "Android APK'sını neden doğrudan indiriyorum?",
+        "Bu imzalı kararlı sürüm APK'ları doğrudan BlueCall tarafından dağıtılır. Sürümü ve SHA-256 değerini kontrol edin, Google Play Protect'i açık tutun. Kurulum rehberimiz tarama istemlerini ve isteğe bağlı kısa süreli duraklatmanın ardından korumayı hemen yeniden açma adımlarını açıklar. Tek başına sağlama toplamı, bağımsız bir güvenlik denetimi değildir."
+      ],
+      [
+        "Her Android telefon çalışır mı?",
+        "Tüm modeller için garanti verilemez. Host için Android 8 veya üzeri, uyumlu hücresel ses yolu ve kurulmuş bir yardımcı gerekir. Android 8–10'da yardımcıyı tamamen uygulama içinden kurmak için telefonun önceden Root yapılmış olması gerekir; Android 11–16 dahili Kablosuz hata ayıklama yardımcısını destekler. Kendi modelinizde iki yönlü sesi deneyin."
+      ],
+      [
+        "iPhone'um kilitliyken çalar mı?",
+        "BlueCall, CallKit ile bütünleşir; ancak izinler, Odak, uygulamanın zorla kapatılması, Bluetooth durumu ve iOS'un arka plan politikası gelen aramaları etkiler. Arka plan modunu açık tutun ve bu özelliğe güvenmeden önce telefon kilitliyken gelen aramayı test edin."
+      ],
+      [
+        "Aynı anda birden fazla istemci kullanabilir miyim?",
+        "Eşleştirme türleri platformlara göre farklıdır. Arama sesinin kontrolü aynı anda yalnızca bir istemcide olabilir. Başka cihaza geçmeden önce mevcut denetleyicinin bağlantısını kesin."
+      ]
+    ],
+    "supportTitle": "Doğrudan kaynağından\nbiraz yardım.",
+    "supportBody": "Eksiksiz kurulum rehberini izleyin veya gördüğünüz durumu özel bilgileri çıkartarak bize anlatın."
+  },
+  "setup": {
+    "title": "İyi bir bağlantı\nburada başlar.",
+    "eyebrow": "EKSİKSİZ KURULUM REHBERİ",
+    "intro": "BlueCall Yardımcı Host Kurulumu · Android için BlueCall Host · Geliştirici: BarBar",
+    "summary": "iPhone'unuz, ayrı bir Android Host'taki SIM'i kullanır. Android izinleri ve arama denetiminin YANI SIRA yetkilendirilmiş bir ses yardımcısını da hazırlayın: yalnızca eşleştirme yapmak arama sesinin çalıştığı anlamına gelmez. iPhone istemcisi BlueCall hesabı gerektirmez; Host için oturum açılması, etkin bir deneme veya abonelik ve internet üzerinden etkinleştirme kontrolleri gerekir.",
+    "sections": [
+      {
+        "id": "requirements",
+        "title": "1. Telefonlarınızı kontrol edin",
+        "html": "<ul>\n        <li><strong>Android Host:</strong> Android 8.0 veya üzeri, çalışan bir hücresel SIM ve Bluetooth Low Energy desteği gerekir. Önce bu telefonda normal bir SIM aramasının çalıştığını doğrulayın.</li>\n        <li><strong>iPhone:</strong> iOS 16 veya üzeri olmalı, BlueCall yüklü ve Bluetooth açık olmalıdır.</li>\n        <li><strong>İlk yardımcı kurulumu:</strong> Android 11–16'da Kablosuz hata ayıklama için Wi-Fi bağlantısı veya Root yardımcısı için önceden Root yapılmış bir Host gerekir.</li>\n        <li><strong>Host'ta internet:</strong> Host erişimini etkinleştirmek ve kontrol etmek için gereklidir. Bu işlem, aramaları ve sesi taşıyan yerel bağlantıdan ayrıdır.</li>\n      </ul>\n      <table>\n        <caption>Android sürümünüze uygun yardımcıyı seçin</caption>\n        <thead><tr><th scope=\"col\">Host sürümü</th><th scope=\"col\">Telefondan kurulum</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">Android 8–10</th><td><strong>Kurulumu tamamen BlueCall içinden yapmak için Root gerekir.</strong> Uygulama bunu kendi <strong>Root</strong> yardımcısıyla doğrudan destekler. Bu sürümlerde dahili Kablosuz hata ayıklama yardımcısı kullanılamaz.</td></tr>\n          <tr><th scope=\"row\">Android 11–16</th><td>Root gerekmeden Kablosuz hata ayıklama üzerinden <strong>Dahili yardımcıyı (Shizuku uygulaması gerekmez)</strong> kullanın. Önceden Root yapılmış bir telefonda bunun yerine Root yardımcısı kullanılabilir.</td></tr>\n        </tbody>\n      </table>\n      <p class=\"note\">Haricî Shizuku, ileri düzey kullanıcılar için ayrı bir seçenektir; eski Android sürümlerinde bilgisayar/ADB üzerinden başlatılması gerekir. Yalnızca APK yüklemek, standart izinleri vermek veya Root erişimine sahip olmak, hücresel arama sesinin çalıştığını göstermez. Uyumluluk telefon modeline ve Android ses uygulamasına da bağlıdır. Android 16'dan yeni sürümler bu yardımcı rehberinin kapsamında değildir.</p>"
+      },
+      {
+        "id": "install",
+        "title": "2. BlueCall Host'u yükleyin ve etkinleştirin",
+        "html": "<ol>\n        <li>SIM'in takılı olduğu Android telefona imzalı <strong>BlueCall Host</strong> APK'sını indirin.</li>\n        <li>Android isterse, bu APK'yı açan tarayıcı veya dosya yöneticisi için <strong>Bilinmeyen uygulamaları yükle / Bu kaynaktan izin ver</strong> seçeneğini açın ve yüklemeyi tamamlayın.</li>\n        <li>BlueCall Host'u açın. Host hesabınızla oturum açın veya hesap oluşturun, istenirse e-posta doğrulamasını tamamlayın ve <strong>Etkinleştirmeyi kontrol et (Check activation)</strong> seçeneğini kullanın. <strong>Ağ geçidi erişimi etkin (Gateway access is active)</strong> göründüğünde devam edin.</li>\n        <li>Hesap ekranı SIM'inizi doğrulamak için yardımcıyı hazırlamanızı isterse SIM'i takılı tutun ve <strong>Ses yardımcısı ve izin kurulumu (Audio helper and permission setup)</strong> seçeneğine dokunun. Telefon izinlerini, arama denetimi seçimini ve sesin başlatılmasını tamamladıktan sonra <strong>Etkinleştirmeyi kontrol et</strong> seçeneğine dönün. Gerektiğinde aşağıdaki izin/yardımcı adımlarını izleyin.</li>\n        <li>Etkinleştirme kullanılamıyorsa veya süresi dolmuşsa destekle iletişime geçin. Eski bir telefonda hesap erişim ekranı <strong>Root</strong> yardımcısı seçeneklerine ulaşmanızı engelliyorsa önce destekten Host erişimini etkinleştirmesini isteyin; ardından 4. adımda açıklanan yardımcı menüsünü açın.</li>\n      </ol>\n      \n      <p><a class=\"btn\" href=\"{{HOST_APK_URL}}\">BlueCall Host APK'sını indir</a></p>\n      <p class=\"note\">Mevcut kurulumu resmî imzalı APK ile güncellemek, normalde kayıtlı ayarlarınızı korur. Android güncellemeyi reddederse uygulamayı kaldırmadan veya verileri temizlemeden önce doğru Host paketini kullandığınızı kontrol edin.</p>\n    <details><summary>Google Play Protect ve doğrudan APK kurulumu</summary><div class=\"disclosure-body\"><p>BlueCall Android APK'ları doğrudan buradan dağıtılır. Play Protect, Google Play dışından yüklenen uygulamaları kontrol eder; tanımadığı bir uygulama için tarama isteyebilir veya uyarı gösterebilir. Bir uyarı, uygulamanın güvenli ya da zararlı olduğunun kanıtı değildir. Aşağıdaki paket, sürüm ve SHA-256 bilgilerini kontrol edin; açık bir zararlı uygulama tespitini asla göz ardı etmeyin.</p><p>Play Protect'i açık tutun. Doğrulanmış resmî bir APK yalnızca bilinmeyen uygulama olarak engelleniyorsa ve devam etmeyi seçerseniz korumayı geçici olarak duraklatabilirsiniz:</p><ol><li>Google Play Store'u açın, profil resminize dokunun ve <strong>Play Protect → Ayarlar</strong> yolunu izleyin.</li><li><strong>Uygulamaları Play Protect ile tara</strong> seçeneğini geçici olarak kapatın. Yalnızca taramanın geçici olarak devre dışı kalmasını kabul ediyorsanız onaylayın.</li><li>Doğrulanmış BlueCall APK'sını yükleyin. Tarama duraklatılmışken başka uygulama yüklemeyin.</li><li>Hemen aynı ayarlara dönüp <strong>Uygulamaları Play Protect ile tara</strong> seçeneğini yeniden açın. Bir tarama çalıştırın ve tarayıcının <strong>Bu kaynaktan izin ver</strong> yetkisini kaldırın.</li></ol><p>Seçenek adları ve kullanılabilirliği cihaza göre değişir. Yönetilen telefonlarda bu değişiklikler engellenebilir. Play Protect APK'yı zararlı olarak bildirir veya kaldırırsa korumayı tekrar tekrar devre dışı bırakmak yerine işlemi durdurup destekle iletişime geçin. <a href=\"https://support.google.com/googleplay/answer/2812853?hl=en\">Google'ın Play Protect rehberi</a>.</p></div></details>"
+      },
+      {
+        "id": "permissions",
+        "title": "3. Android izinlerini verin",
+        "html": "<p>BlueCall Host içinde <strong>Ayarlar → Sistem Hazırlığı (Settings → System Readiness)</strong> bölümünü açın, Ana sayfadaki kurulum bandına dokunun veya hesap ekranındaki <strong>Ses yardımcısı ve izin kurulumu</strong> seçeneğini kullanın. <strong>Telefon erişimine izin ver (Allow phone access)</strong> ile başlayın. Android art arda birkaç izin iletişim kutusu gösterebilir.</p>\n      <table>\n        <caption>Android Host üzerindeki izinler</caption>\n        <thead><tr><th scope=\"col\">İzin</th><th scope=\"col\">Neye, neden izin vermelisiniz?</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">Yakındaki cihazlar / Bluetooth</th><td>Android 12 ve üzerinde Host'un kendini duyurabilmesi ve istemcinize bağlanabilmesi için yakındaki cihazlara erişime izin verin.</td></tr>\n          <tr><th scope=\"row\">Telefon</th><td>Telefon durumuna erişmeye ve arama yapmaya/yönetmeye izin verin. İstendiğinde telefon numarası/SIM erişimine de izin verin; Android 12 ve üzerinde mevcut Telefon uygulamanızı kullanmaya devam ederken doğru SIM hesabının belirlenmesi için bu erişim gerekir.</td></tr>\n          <tr><th scope=\"row\">Mikrofon</th><td>Arama sesi için istendiğinde erişime izin verin. Bu standart izin, ses yardımcısının yerini tutmaz.</td></tr>\n          <tr><th scope=\"row\">Kişiler ve arama kayıtları</th><td>Kişi adları ve arama geçmişi için istenir. Reddedilirse bu özellikler sınırlanır ve ilgili Sistem Hazırlığı öğesi tamamlanmamış kalır.</td></tr>\n          <tr><th scope=\"row\">Bildirimler</th><td>Android 13 ve üzerinde izin verin, Android Ayarları'nda Host bildirimlerini açık tutun. Dahili yardımcı, eşleştirme kodunu bir bildirim üzerinden alır.</td></tr>\n          <tr><th scope=\"row\">SMS — isteğe bağlı</th><td>Mesajları kullanmak istiyorsanız Sistem Hazırlığı bölümünde <strong>Metin mesajlarını ilet (Forward text messages)</strong> seçeneğini açın; ardından SMS gönderme, alma ve okuma izinlerini verin. Yalnızca arama istiyorsanız anahtarı kapalı bırakın.</td></tr>\n        </tbody>\n      </table>\n      <p>Bir izni reddettiyseniz ve iletişim kutusu artık görünmüyorsa Sistem Hazırlığı'nda <strong>Android izinlerini gözden geçir (Review Android permissions)</strong> seçeneğine dokunun, <strong>İzinler</strong> bölümünü açın, ilgili erişimi verin ve BlueCall'a dönün.</p>"
+      },
+      {
+        "id": "helper",
+        "title": "4. Arama sesi yardımcısını kurun",
+        "html": "<p><strong>Önce tüm aramaları sonlandırın.</strong> <strong>Ayarlar → Gelişmiş ve Tanılama → Arama sesi yardımcısı seçenekleri (Settings → Advanced &amp; Diagnostics → Call audio helper options)</strong> yolunu açın. Sonraki menünün adı <strong>Arama sesi kurulumu (Call audio setup)</strong> olacaktır. Aşağıdaki yöntemlerden birini seçin.</p>\n      <div class=\"highlight\">\n        <p><strong>Eski Android sürümleri (8–10):</strong> uygulama içinden kurulum için <a href=\"#root-helper\">aşağıdaki Root yardımcısını</a> kullanın. Telefonunuz önceden Root yapılmış olmalı ve süper kullanıcı yöneticisinde BlueCall Host'a izin vermelisiniz. BlueCall desteklenen yardımcıyı başlatır; telefonunuza Root yapmaz.</p>\n      </div>\n\n      <h3 id=\"internal-helper\">A. Dahili yardımcı — Android 11–16, Root gerekmez</h3>\n      <ol>\n        <li><strong>Android Host'u</strong> Wi-Fi'ye bağlayın. Android'de <strong>Ayarlar → Telefon hakkında</strong> bölümünü açın ve Geliştirici seçeneklerini etkinleştirmek için <strong>Derleme numarası</strong> alanına yedi kez dokunun. Xiaomi telefonlarda bu alan <strong>İşletim sistemi sürümü</strong> olarak görünebilir. Telefonun onay istemlerini izleyin. Root yapılmış bir telefonda bunun yerine B yöntemi kullanılabilir.</li>\n        <li><strong>Geliştirici seçenekleri → Kablosuz hata ayıklama</strong> bölümünü açın, özelliği etkinleştirin ve istenirse mevcut ağınız için erişimi onaylayın.</li>\n        <li>BlueCall'un <strong>Arama sesi kurulumu</strong> menüsüne dönüp <strong>Dahili yardımcı (Shizuku uygulaması gerekmez)</strong> seçeneğini seçin. İstenirse telefon durumu ve bildirim erişimine izin verin. İlk etkinleştirmede hesabın kurulum kısayolundaki önceki izin ve arama denetimi öğelerini tamamlayın; haricî Shizuku uygulaması yüklü değilse <strong>Arama sesini başlat (Start call audio)</strong> dahili kurulumu açar.</li>\n        <li><strong>Bildirimle eşleştir (Pair using notification)</strong> seçeneğine dokunun. Android Ayarları açıldığında <strong>Kablosuz hata ayıklama → Cihazı eşleştirme koduyla eşleştir</strong> seçeneğini seçin.</li>\n        <li><strong>Android'in bu eşleştirme iletişim kutusunu açık tutun.</strong> Bildirim perdesini aşağı çekin, BlueCall'un <strong>Eşleştirme kodu bekleniyor (Waiting for pairing code)</strong> bildirimini genişletin ve <strong>Eşleştirme kodunu gir (Enter pairing code)</strong> seçeneğine dokunun. Android'in gösterdiği güncel <strong>altı haneli kodu</strong> girip bildirim yanıtını gönderin.</li>\n        <li>BlueCall yerel bağlantıyı bulur ve yardımcıyı otomatik olarak başlatır. Uygulamaya dönüp <strong>Dahili yardımcı hazır (Internal helper is ready.)</strong> mesajını bekleyin. Eşleştirme başarılı olduğu hâlde başlatma tamamlanmadıysa <strong>Yardımcıyı başlat (Start helper)</strong> seçeneğini kullanın.</li>\n      </ol>\n      <p class=\"note\">Bu altı haneli kod, Android telefonun kendi üzerindeki yardımcıyı yetkilendirir. iPhone'unuzun 6. adımda taradığı BlueCall Host QR kodundan farklıdır.</p>\n      <p>Bildirim görünmüyorsa Android'in BlueCall bildirim ayarlarını kontrol edip hem <strong>Arama sesi yardımcısı kurulumu (Call audio helper setup)</strong> hem de <strong>Eşleştirme kodu girişi (Pairing code input)</strong> bildirim kategorilerini açın. Uygulamaya dönüp yeniden deneyin. Kodun süresi dolduysa yeni bir <strong>Cihazı eşleştirme koduyla eşleştir</strong> iletişim kutusu açın ve yeni kodu kullanın.</p>\n\n      <h3 id=\"root-helper\">B. Root yardımcısı — önceden Root yapılmış Android 8–16</h3>\n      <ol>\n        <li>BlueCall Host'u telefonun <strong>ana/sahip Android kullanıcı hesabında</strong> kullanın.</li>\n        <li><strong>Arama sesi kurulumu</strong> bölümünde <strong>Root (süper kullanıcı onayı gerekir)</strong> seçeneğini seçin.</li>\n        <li>Yüklü süper kullanıcı yöneticiniz istediğinde <strong>BlueCall Host'a</strong> onay verin. Daha önce erişimi reddettiyseniz yöneticide bu uygulamaya özel kararı değiştirip yeniden deneyin.</li>\n        <li><strong>Root yardımcısı hazır (Root helper ready)</strong> mesajını bekleyin. Ardından <strong>Sistem Hazırlığı</strong> bölümüne dönüp kalan öğeleri tamamlayın.</li>\n      </ol>\n      <p class=\"note\">BlueCall bu Root altyapısını doğrudan destekler. Shizuku uygulaması veya Kablosuz hata ayıklama gerekmez. Yetkilendirme reddedilirse, süresi dolarsa veya desteklenmiyorsa uygulama hata bildirir; kullanmak istediğiniz yardımcıyı yeniden seçip yetkilendirin.</p>\n\n      <details>\n        <summary>C. Haricî Shizuku — ileri düzey alternatif</summary>\n        <ol>\n          <li>Shizuku'yu resmî dağıtım kaynağından yükleyin ve <a href=\"https://shizuku.rikka.app/guide/setup/\">resmî Shizuku kurulum rehberini</a> izleyin. Android 11 ve üzerinde Kablosuz hata ayıklamayı kullanın; eski Android sürümlerinde bilgisayar/ADB üzerinden başlatma gerekir.</li>\n          <li>Shizuku'yu <strong>kabuk modunda ADB / Kablosuz hata ayıklama</strong> üzerinden başlatın. BlueCall'un haricî Shizuku seçeneği kabuk modu gerektirir. Süper kullanıcı erişimi için yukarıdaki ayrı BlueCall <strong>Root</strong> yardımcısını seçin.</li>\n          <li>BlueCall'un <strong>Arama sesi kurulumu</strong> bölümüne dönün, <strong>Haricî Shizuku (External Shizuku)</strong> seçeneğini seçin ve Shizuku izin iletişim kutusunda BlueCall'a izin verin. Daha önce reddettiyseniz Shizuku'nun yetkili uygulamalarında BlueCall'u gözden geçirip yeniden deneyin.</li>\n          <li><strong>Sistem Hazırlığı → Arama sesini başlat</strong> bölümüne dönüp öğenin tamamlanmasını bekleyin. Yalnızca Shizuku'nun çalışıyor olması BlueCall yardımcısının hazır olduğunu göstermez.</li>\n        </ol>\n      </details>"
+      },
+      {
+        "id": "call-control",
+        "title": "5. Arama denetimi ve arka plan kurulumunu tamamlayın",
+        "html": "<p><strong>Ayarlar → Sistem Hazırlığı</strong> bölümüne dönün. <strong>Arama denetimine izin ver (Allow call control)</strong> için telefonunuza uygun yolu seçin:</p>\n      <ul>\n        <li><strong>Android 8–11:</strong> Android'in uygulama rolü isteminde BlueCall'u <strong>varsayılan Telefon uygulaması</strong> olarak seçin. Uzaktan arama sesi için Root/yardımcı erişimi ayrıca gereklidir.</li>\n        <li><strong>Android 12–16:</strong> BlueCall'u varsayılan Telefon uygulaması olarak seçin veya yardımcı hazır olduktan sonra <strong>Mevcut Telefon uygulamamı koru (Keep my current Phone app)</strong> seçeneğine dokunun. İkinci seçenek, yardımcıyı kullanarak yardımcı uygulamanın arama denetimini yetkilendirir. <strong>Arama denetimi yetkilendirildi. Telefon uygulamanız varsayılan kalabilir. (Call control authorized. Your Phone app can stay default.)</strong> mesajını bekleyin.</li>\n      </ul>\n      <p>Varsayılan uygulama istemini daha önce kapattıysanız <strong>Arama denetimi seçenekleri → Varsayılan Telefon uygulamasını seç (Call control options → Choose default Phone app)</strong> yolunu kullanın. Yardımcı uygulama denetimini yapılandırmak için <strong>Yardımcı arama denetimini etkinleştir / devre dışı bırak (Enable / disable companion call control)</strong> seçeneğini kullanın; bu seçenek ayarı değiştirir, bu yüzden başarılı olduktan sonra tekrar tekrar dokunmayın. Sistemin reddetmesi, adımın henüz tamamlanmadığı anlamına gelir.</p>\n      <ol>\n        <li><strong>BlueCall'u kullanılabilir tut (Keep BlueCall available)</strong> seçeneğine dokunun ve uygulamanın pil optimizasyonundan muaf tutulmasını onaylayın. Ek uygulama pili veya otomatik başlatma denetimleri bulunan telefonlarda BlueCall Host'un arka planda çalışmasına izin verin.</li>\n        <li><strong>Arama bildirimlerine izin ver (Allow call notifications)</strong> adımını tamamlayın. İlgili gelen arama bildirimlerini açık tutun.</li>\n        <li><strong>Gelen aramaları göster (Show incoming calls)</strong> adımını tamamlayın. Android 14 ve üzerinde Android Ayarları sayfasında BlueCall'un tam ekran gelen arama erişimine izin verin, ardından uygulamaya dönün.</li>\n        <li>Haricî Shizuku izin istemi görünürse <strong>Ses yardımcısına izin ver (Allow the audio helper)</strong> adımını, seçtiğiniz yardımcı için de <strong>Arama sesini başlat</strong> adımını tamamlayın.</li>\n      </ol>\n      <p>Sistem Hazırlığı bölümünde <strong>Her şey hazır (Everything is ready)</strong> yazdığını kontrol edin. Kurulum onay işaretleri erişimi ve yardımcının durumunu doğrular; telefonun ses yolunu doğrulayan işlem 9. adımdaki gerçek iki yönlü arama testidir.</p>"
+      },
+      {
+        "id": "host-pairing",
+        "title": "6. Host'u başlatın ve eşleştirme QR kodunu açın",
+        "html": "<ol>\n        <li>Android Host'ta Bluetooth'u açık tutun. Host'u başlatmak için BlueCall'un <strong>Ana sayfa (Home)</strong> ekranında <strong>Arama iletme (Call forwarding)</strong> seçeneğini açın. <strong>Yardımcı cihazınız için hazır (Ready for your companion)</strong> mesajını bekleyin.</li>\n        <li><strong>Cihazları yönet → Cihaz ekle → iPhone · özel QR kodunu tara (Manage devices → Add device → iPhone · scan a private QR)</strong> yoluna dokunun. QR kodunu görünür tutun ve telefonları birbirine yakın yerleştirin.</li>\n        <li>iPhone'unuzdaki BlueCall ile kodu <strong>beş dakika</strong> içinde tarayın. Süresi dolarsa yeni bir QR kodu oluşturun. Bu QR kodunu gizli eşleştirme bilgisi olarak koruyun.</li>\n      </ol>\n      <p class=\"note\">iPhone için iPhone QR kodunu seçin. Android istemcisinin QR kodu ve Windows kodu farklı kayıt türleridir. Bir iPhone zaten kayıtlıysa yeniden bağlanmak için kayıtlı eşleştirmeyi koruyun; değiştirmek için önce o cihazın yetkisini açıkça kaldırmanız gerekir.</p>"
+      },
+      {
+        "id": "iphone",
+        "title": "7. iPhone'unuzu eşleştirin ve erişime izin verin",
+        "html": "<ol>\n        <li><strong>BlueCall → Ağ geçidi (Gateway)</strong> bölümünü açın. <strong>Host QR kodunu tara (Scan Host QR code)</strong> seçeneğine dokunun. Zaten kayıtlı bir Host varsa bu seçeneği görmek için <strong>Host ekle / değiştir (Add / Switch Host)</strong> bölümünü genişletin.</li>\n        <li>Kamera erişimine izin verin ve Android Host'un gösterdiği <strong>iPhone eşleştirme QR kodunu</strong> tarayın.</li>\n        <li>Bağlantı otomatik başlamazsa <strong>Host'a bağlan (Connect to Host)</strong> seçeneğine dokunun. Ağ geçidi bölümünde <strong>Bağlandı (Connected)</strong> yazısı görünene ve Host'un SIM bilgileri hazır olana kadar iki uygulamayı da açık tutun.</li>\n        <li>İlgili özellikleri kullanırken gösterilen iOS izin istemlerine izin verin. Aramaları test etmeden önce aşağıdaki erişimleri gözden geçirin.</li>\n      </ol>\n      <table>\n        <caption>iPhone'unuzdaki izinler</caption>\n        <thead><tr><th scope=\"col\">İzin</th><th scope=\"col\">Amaç</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">Kamera</th><td>Host QR kodunu taramak.</td></tr>\n          <tr><th scope=\"row\">Bluetooth</th><td>Bluetooth yedek yolu da dâhil olmak üzere eşleştirilmiş Host'u keşfetmek ve ona bağlanmak.</td></tr>\n          <tr><th scope=\"row\">Mikrofon</th><td>Arama sırasında sesinizi göndermek.</td></tr>\n          <tr><th scope=\"row\">Yerel Ağ</th><td>Yerel Wi-Fi veya Host'un erişim noktası üzerinden Host'a ulaşmak. Yerel kanal bağlanırken iOS sorduğunda izin verin.</td></tr>\n          <tr><th scope=\"row\">Bildirimler</th><td>BlueCall uyarılarına, seslere ve Kilitli Ekran bildirimlerine izin verin. Odak, sessiz mod ve sistem politikası uyarıların gösterimini etkileyebilir.</td></tr>\n          <tr><th scope=\"row\">Kişiler — isteğe bağlı</th><td>iPhone kişi adlarını göstermek ve kişi özelliklerini kullanmak. Bu izin, Android Host'un kişi erişiminden ayrıdır.</td></tr>\n        </tbody>\n      </table>\n      <p>Reddedilen erişimi yeniden vermek için iPhone'da <strong>Ayarlar → Uygulamalar → BlueCall</strong> bölümünü açın (eski iOS sürümlerinde <strong>Ayarlar → BlueCall</strong>). Bluetooth, Yerel Ağ, Kamera, Mikrofon ve Kişiler erişimleri <strong>Gizlilik ve Güvenlik</strong> altında da bulunabilir; bildirimler <strong>Bildirimler → BlueCall</strong> bölümündedir.</p>\n      <p>Telefon kilitliyken yeniden bağlanma denemeleri istiyorsanız BlueCall'da <strong>Arka plan modu (Background mode)</strong> açık kalsın. Bluetooth'u açık tutun ve BlueCall'u uygulama değiştiriciden kaydırarak kapatmayın: zorla kapatma, uygulamayı yeniden açana kadar arka planda geri yüklemeyi engelleyebilir. Gelen aramalar, iOS izin verdiğinde CallKit'i kullanır; kendi telefonunuz kilitliyken gelen aramaları doğrulayın.</p>\n    <details><summary>Android İstemcisi ve Windows eşleştirmesi</summary><div class=\"disclosure-body\"><p><strong>Android İstemcisi:</strong> ayrı İstemci APK'sını ana telefonunuza yükleyin (Android 8 ve üzeri). Host'ta Android istemcisi kayıt QR kodunu seçin. İstemcinin Ağ geçidi bölümünde bu QR kodunu tarayıp bağlanın. Bluetooth/yakındaki cihazlar, mikrofon ve bildirim erişimlerine izin verin; kamera QR taraması için kullanılır, kişiler ise isteğe bağlıdır. Arka plan erişimini açık tutun ve her iki yöndeki aramaları doğrulayın. Host izinleri ve ses yardımcısı kurulumu yine gereklidir.</p><p><strong>Windows:</strong> Host'ta <strong>Cihazları yönet → Cihaz ekle → Windows</strong> yolunu, bilgisayarda ise <strong>Host eşleştir (Pair a Host)</strong> seçeneğini kullanıp altı haneli kodu girin. Kod iki dakika sonra sona erer ve en fazla beş denemeye izin verir. Bilgisayarı uyanık, Bluetooth'u ve uygulamayı açık tutun. Windows 0.3.16; arama, SIM seçimi ve yerel Wi-Fi sesi sunan bir yardımcı uygulama önizlemesidir. Belirli özellikler ve sınırlamalar için sürüm notlarına bakın. Arama sesinin kontrolü aynı anda yalnızca bir istemcide olabilir.</p></div></details>"
+      },
+      {
+        "id": "wifi",
+        "title": "8. İsteğe bağlı: yerel Wi-Fi sesini kullanın",
+        "html": "<ol>\n        <li>İki telefonu aynı erişilebilir Wi-Fi ağına bağlayın veya telefonların Wi-Fi ayarlarını kullanarak iPhone'u Android Host'un erişim noktasına bağlayın.</li>\n        <li>Host'ta <strong>Ayarlar → Otomatik Wi-Fi sesi · Bluetooth yedeği (Settings → Automatic Wi-Fi audio · Bluetooth backup)</strong> açık kalsın. iPhone'da <strong>Yerel Ağ</strong> erişimine izin verin; Wi-Fi'nin tercih edilmesini istiyorsanız <strong>Öncelikli Wi-Fi (Wi-Fi primary)</strong> seçeneğini açık tutun.</li>\n        <li>Ağ geçidinin Wi-Fi bağlantısını bildirmesini bekleyin. Normal otomatik kurulumda iPhone üzerinde elle IP adresi girmeniz, Wi-Fi adı seçmeniz veya Konum izni vermeniz gerekmez.</li>\n      </ol>\n      <p>Keşif ve yedek bağlantı için Bluetooth'u açık tutun. Wi-Fi kaybolduğunda kullanılabilir durumdaki Bluetooth bağlantısına geçilebilir; iki yolun da kaybolması oturumu sonlandırabilir. Misafir ağı yalıtımı, erişim noktasının davranışı ve işletim sisteminin arka plan kısıtlamaları yerel erişimi engelleyebilir. Wi-Fi yerel ses bağlantısını iyileştirebilir; ancak arama kalitesi operatöre ve Host'un desteklenen ses yoluna da bağlıdır.</p>"
+      },
+      {
+        "id": "verify",
+        "title": "9. Kurulumun tamamını doğrulayın",
+        "html": "<ol>\n        <li>Host'ta <strong>Her şey hazır</strong> yazdığını, iPhone'da doğru SIM'lerle birlikte <strong>Bağlandı</strong> durumunun göründüğünü doğrulayın. Şifreli bağlantıyı kontrol etmek için <strong>Bağlantıyı test et (Test connection)</strong> seçeneğini kullanın.</li>\n        <li>BlueCall'dan istediğiniz Host SIM'ini kullanarak bir test araması yapın. Karşı taraf yanıtladıktan sonra <strong>birbirinizi duyabildiğinizi</strong> doğrulayın. Sessize almayı, DTMF tuş takımını ve aramayı sonlandırmayı kontrol edin.</li>\n        <li>Başka bir telefondan Host'un SIM'ini arayın. BlueCall'da yanıtlayıp iki yönlü sesi kontrol edin. iPhone kilitli ve BlueCall arka planda çalışır durumdayken testi tekrarlayın.</li>\n        <li>Wi-Fi kullanıyorsanız ilk testi bitirin; ardından yalnızca Bluetooth ile çalışmayı ve Wi-Fi'ye yeniden bağlanmayı ayrı ayrı kontrol edin. Ağ geçidinin gösterdiği gerçek ses yolunu doğrulayın.</li>\n        <li>SMS iletme açıksa istediğiniz SIM ile bir test SMS'i gönderip alın. Android'in gönderim sonucu, mesajın alıcıya teslim edildiğini doğrulamaz.</li>\n      </ol>\n      <p class=\"note\">Başarılı bir bağlantı testi bağlantıyı ölçer; hücresel sesi, arama gecikmesini veya her telefon modelini doğrulamaz. Arka plandaki gelen aramalara güvenmeden önce yukarıdaki arama testlerini yapın.</p>"
+      },
+      {
+        "id": "recovery",
+        "title": "10. Yeniden başlatma, sorun giderme ve eşleştirmeyi kaldırma",
+        "html": "<h3>Android Host yeniden başlatıldıktan sonra</h3>\n      <ol>\n        <li>Host'un kilidini açın, internete bağlayın ve <strong>Hesap → Etkinleştirmeyi kontrol et (Account → Check activation)</strong> seçeneğini kullanın. Başarılı bir sunucu kontrolünden sonra, etkin deneme/abonelik süresi içinde kalmak koşuluyla Host erişimi en fazla 24 saat kullanılabilir. Bu çevrimdışı kullanım izni telefon yeniden başlatıldığında geçerli kalmaz; başarılı bir çevrimiçi kontrol gerekir.</li>\n        <li><strong>Dahili yardımcı:</strong> Host'u yeniden Wi-Fi'ye bağlayın, Kablosuz hata ayıklamayı açın, yardımcı kurulumunu yeniden açıp <strong>Yardımcıyı başlat</strong> seçeneğine dokunun. Yalnızca Android hata ayıklama yetkisini unuttuysa/iptal ettiyse veya başlatma sırasında isteniyorsa yeniden eşleştirin.</li>\n        <li><strong>Root yardımcısı:</strong> <strong>Arama sesi yardımcısı seçenekleri → Root (süper kullanıcı onayı gerekir)</strong> bölümünü yeniden açın, istenirse erişimi onaylayın ve <strong>Root yardımcısı hazır</strong> mesajını bekleyin.</li>\n        <li><strong>Haricî Shizuku:</strong> Shizuku'yu ADB/Kablosuz hata ayıklama üzerinden yeniden başlatın, ardından BlueCall'a dönüp ses yardımcısını yetkilendirin/başlatın.</li>\n        <li>Sistem Hazırlığı'nı gözden geçirin, durmuşsa Host'un iletme anahtarını açın; ardından iPhone'da BlueCall'u yeniden açıp kayıtlı Host ile tekrar bağlanın. Olağan bir yeniden başlatma, yeni iPhone QR kodu gerektirmez.</li>\n      </ol>\n      <table>\n        <caption>Kurulum çalışmıyorsa</caption>\n        <thead><tr><th scope=\"col\">Gördüğünüz durum</th><th scope=\"col\">Sonraki kontrol</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">Android 8–10'da Kablosuz hata ayıklama yok</th><td>Uygulama içinden kurulum için önceden Root yapılmış bir telefonda BlueCall'un <strong>Root</strong> yardımcısını kullanın. Dahili yardımcı Android 11–16 gerektirir. Bilgisayar/ADB üzerinden haricî Shizuku ayrı, ileri düzey bir yoldur.</td></tr>\n          <tr><th scope=\"row\">Yardımcı kod bekliyor veya zaman aşımına uğruyor</th><td>Android eşleştirme kodu iletişim kutusunu açık tutun, yeni altı haneli kodu BlueCall bildirimi üzerinden girin; Wi-Fi'yi ve yardımcının iki bildirim kategorisini kontrol edin. Yardımcı menüsünden yeniden deneyin.</td></tr>\n          <tr><th scope=\"row\">Root erişimi reddedildi / yardımcı hazır değil</th><td>Süper kullanıcı yöneticisinde BlueCall Host'un yetkisini kontrol edin, sahip Android kullanıcısını kullanın, tüm aramaları bitirin ve Root'u yeniden seçin. Yalnızca Root'u seçmiş olmak, başlatmanın başarılı olduğu anlamına gelmez.</td></tr>\n          <tr><th scope=\"row\">Bağlı, ancak arama veya ses yok</th><td>Telefon/SIM izinlerini, varsayılan Telefon uygulamasını veya yetkili yardımcı arama denetimini ve seçili yardımcıyı gözden geçirin. Bluetooth eşleştirmesi, yardımcının hücresel ses erişimini sağlayamaz. Hazırlık tamamsa destek için telefon modelini, işletim sistemini ve hangi ses yönünün çalışmadığını açıkça not edin.</td></tr>\n          <tr><th scope=\"row\">QR reddedildi / kayıt süresi doldu</th><td>Host'un <strong>iPhone</strong> kayıt türünü seçip yeni QR kodunu beş dakika içinde tarayın. Kablosuz hata ayıklama kodunu iPhone ile taramayın.</td></tr>\n          <tr><th scope=\"row\">Host bulunamadı / bağlantı kesildi</th><td>Host etkinleştirmesini, iletme ve Bluetooth'un açık olduğunu, yakındaki cihaz iznini ve arka plan erişimini doğrulayın. Eşleştirmeyi değiştirmeden önce iki uygulamayı yeniden açıp kayıtlı Host'a tekrar bağlanın.</td></tr>\n          <tr><th scope=\"row\">Kilitliyken gelen arama uyarısı yok</th><td>iPhone bildirim ayarlarını, Odak'ı ve Arka plan modunu kontrol edin; zorla kapatılmış uygulamayı yeniden açın. Host'un arama denetimini, bildirimlerini, pil erişimini ve Android 14 ve üzeri tam ekran erişimini kontrol edin. İki ekran da kilitliyken yeniden deneyin.</td></tr>\n          <tr><th scope=\"row\">Wi-Fi kapalı kalıyor</th><td>Yerel Ağ iznini, Host'un otomatik Wi-Fi seçeneğini ve cihazlar arası erişimi kontrol edin. İstemci yalıtımı olmayan bir ağ deneyin. Bluetooth açık kalmalıdır.</td></tr>\n          <tr><th scope=\"row\">Mesajlar kullanılamıyor</th><td>Host'ta <strong>Metin mesajlarını ilet</strong> seçeneğini açıp SMS izinlerini verin. Host yeteneklerini yenilemesi için istemciyi yeniden bağlayın.</td></tr>\n        </tbody>\n      </table>\n      <h3>Eşleştirmeyi kaldırın veya yerel verileri temizleyin</h3>\n      <p>iPhone'da BlueCall içindeki <strong>Ayarlar → Eşleştirmeyi Kaldır / Yerel Verileri Temizle (Settings → Unpair / Clear Local Data)</strong> bölümünü açıp onaylayın. Bu işlem bağlantıyı keser ve o iPhone'daki kayıtlı eşleştirme anahtarlarını, yerel mesajları, arama geçmişini, önbellekteki kişileri ve ayarları siler. Android Host'u veya sistem kişilerini silmez.</p>\n      <p>Host'un bu istemciye verdiği yetkiyi de kaldırmak için Android Host'ta <strong>Cihazları yönet</strong> bölümünü açın, iPhone'un <strong>⋯</strong> menüsünden <strong>Cihazın yetkisini kaldır (Revoke device)</strong> seçeneğini seçip onaylayın. Yeniden eşleştirmek için yeni bir iPhone kayıt QR kodu gerekir.</p>"
+      }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "GİZLİLİK HAKKINDA",
+    "title": "Bağlantınız.\nBilgileriniz.",
+    "intro": "BlueCall Gizlilik Politikası · Geliştirici: BarBar · Yürürlük tarihi: 11 Aralık 2026",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Kapsam ve önemli ayrım",
+        "html": "<p>BlueCall, size ait ve açıkça eşleştirdiğiniz cihazları hücresel SIM'inizin takılı olduğu ikinci bir Android telefona bağlar. Bu politika; iOS İstemcisini, doğrudan dağıtılan Android uygulamalarını, Windows önizleme sürümünü ve bu web sitesini ayrı ayrı ele alır. Yerel arama aktarımı, Android Host hesabından ve etkinleştirme hizmetinden ayrıdır.</p>"
+      },
+      {
+        "id": "ios-privacy",
+        "title": "2. iOS İstemcisi — Veri Toplanmaz",
+        "html": "<p>BarBar, iOS İstemcisinin normal kullanımı sırasında kişisel veri toplamaz. iOS İstemcisi çevrimiçi BlueCall hesabı gerektirmez, reklam veya analiz SDK'ları içermez ve uygulamalar arası takip tanımlayıcıları kullanmaz. Arama denetimi, canlı ses, DTMF, eşleştirme bilgileri ve yardımcı cihaza ait üst veriler, geliştiricinin işlettiği bir bulut ses aktarım hizmeti yerine kimliği doğrulanmış, şifreli yerel bağlantı üzerinden iletilir.</p><p>iOS İstemcisi aramaları kaydetmez, arşivlemez veya yazıya dökmez. Canlı ses, görüşme sırasında geçici bellekte işlenir ve ardından silinir. İsteğe bağlı yerel mesajlar, arama geçmişi ve kişi önbellekleri siz temizleyene kadar cihazda kalabilir.</p>"
+      },
+      {
+        "id": "permissions",
+        "title": "3. İzinler ve yerel işleme",
+        "html": "<ul><li><strong>Kamera:</strong> Host'un özel eşleştirme QR kodunu tarar; takip amacıyla kullanılmaz.</li><li><strong>Bluetooth:</strong> eşleştirilmiş Host'u keşfeder, kimliğini doğrular ve bağlantı kurar; arama denetimini iletir ve yedek ses yolunu taşır. Coğrafi konumunuzu belirlemek için kullanılmaz.</li><li><strong>Mikrofon:</strong> devam eden veya bağlanmakta olan aramalar için canlı sesinizi alır; iOS İstemcisi bu sesi dosyaya kaydetmez veya arama oturumları dışında kullanmaz.</li><li><strong>Yerel Ağ:</strong> yerel Wi-Fi veya erişim noktası üzerinden eşleştirilmiş Host'a ulaşır.</li><li><strong>Kişiler — isteğe bağlı:</strong> adları gösterir; yerel kişi aramasını, numara çevirmeyi ve kişi özelliklerini destekler. iOS İstemcisi kişileri sunucuya yüklemez.</li><li><strong>Bildirimler ve sistem arama bütünleşmesi:</strong> işletim sistemi politikasına bağlı olarak gelen aramaları ve denetimleri gösterir.</li></ul>"
+      },
+      {
+        "id": "storage",
+        "title": "4. Yerel depolama ve güvenlik",
+        "html": "<p>Eşleştirme anahtarları, iOS Anahtar Zinciri veya Android'in güvenli uygulama depolaması gibi korumalı alanlar kullanılarak cihazlarınızda oluşturulur ve saklanır. Yerel oturumlar BLE ve Wi-Fi üzerinden karşılıklı kimlik doğrulaması ve şifreli aktarım kullanır. İsteğe bağlı SMS'ler, arama geçmişi ve kişiler eşleştirilmiş Host'unuzla paylaşılır; İstemcinin yerel veritabanında veya önbelleğinde saklanabilir. BarBar sunucularına otomatik olarak yüklenmezler.</p><p>Cihazlarınızı koruyun ve eşleştirme QR kodlarını gizli tutun. Yerel şifreleme, kilidi açık veya güvenliği ihlal edilmiş bir cihazda zaten görülebilen bilgileri korumaz.</p>"
+      },
+      {
+        "id": "android-privacy",
+        "title": "5. Android Host ve web sitesinden dağıtılan Android İstemcisi",
+        "html": "<p>Android Host ayrı bir uygulamadır. Bir hesap, istendiğinde e-posta doğrulaması ve deneme süresi veya abonelik gerektirir. Oturum açma ve etkinleştirme için Google Firebase Authentication ve yapılandırılmış Host erişim hizmeti kullanılır. Hesap tanımlayıcıları, e-posta, bir cihaz tanımlayıcısı, üretici/model ve etkinleştirme/erişim hakkı bilgileri çevrimiçi işlenir. İlk denemede SIM doğrulaması, SIM'den türetilerek özetlenmiş uygunluk tanımlayıcılarını erişim hizmetine gönderir. iOS için belirtilen “Veri Toplanmaz” açıklaması, bu Host hesap hizmetini kapsamaz.</p><p>Host, verdiğiniz izinlerle hücresel aramalara ve etkinleştirilmişse SMS'e erişir. Ses yardımcısının erişimi ayrıca yetkilendirilir. Bu yetenekler, her Android modelinin hücresel sesi desteklediği anlamına gelmez.</p><p>Web sitesinden dağıtılan Android derlemelerinde, desteklenen ve açıkça etkinleştirilen durumlarda isteğe bağlı yerel arama kaydı özelliği bulunur. iOS İstemcisinde kayıt özelliği yoktur. Android kayıtları seçimlerinize, cihaz desteğine ve geçerli rıza gerekliliklerine bağlıdır; BlueCall bunları otomatik olarak sunucuya yüklemez. Kayıtları oluşturduğunuz cihazdan yönetin. iOS İstemcisinin temizlenmesi Android verilerini silmez.</p>"
+      },
+      {
+        "id": "windows-privacy",
+        "title": "6. Windows önizleme sürümü",
+        "html": "<p>Windows yardımcı uygulamasının önizleme sürümü, Host'un kısa süre geçerli Windows koduyla eşleştirilir. Kaydedilen kimlik, geçerli Windows kullanıcısının DPAPI korumasıyla saklanır. Arama denetimi ve canlı ses, eşleştirilmiş şifreli yerel bağlantıyı kullanır. Sürüm 0.3.16'da isteğe bağlı, açıkça etkinleştirilen yerel şifreli kayıtlar bulunur. iOS için belirtilen kayıt yapılmaması açıklaması bu Windows önizleme sürümünü kapsamaz. Kayıtları ve yerel verileri Windows uygulamasından yönetin.</p>"
+      },
+      {
+        "id": "diagnostics",
+        "title": "7. Göndermeyi seçtiğiniz tanılama bilgileri ve destek",
+        "html": "<p>İstemciler, bağlantı durumu ve ses performansı için kapsamı sınırlı yerel teknik sayaçlar tutar. Bu tanılama bilgilerini BarBar'a otomatik olarak göndermezler. Bir destek raporu dışa aktarırsanız veya bize e-posta gönderirseniz, göndermeyi seçtiğiniz bilgiler ve e-posta adresiniz destek ekibine ulaşır. Arama sesi, anahtarlar, eşleştirme kodları, telefon numaraları, mesaj içerikleri veya kişi listeleri eklemekten kaçının. <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a> adresine yazarak destek yazışmalarınızın silinmesini isteyebilirsiniz.</p>"
+      },
+      {
+        "id": "deletion",
+        "title": "8. Saklama, eşleştirmeyi kaldırma ve silme",
+        "html": "<p>iPhone'da BlueCall içindeki <strong>Ayarlar → Eşleştirmeyi Kaldır / Yerel Verileri Temizle (Settings → Unpair / Clear Local Data)</strong> seçeneğini kullanıp onaylayarak o iPhone'daki eşleştirme bilgilerini, mesajları, arama geçmişini, önbellekteki kişileri ve ayarları kaldırın. Bu işlem sistem kişilerini veya Android Host'u silmez. İstemcinin yetkisini Host'taki <strong>Cihazları yönet → cihaz menüsü → Cihazın yetkisini kaldır (Manage devices → device menu → Revoke device)</strong> yolundan ayrıca kaldırın.</p><p>Android/Windows yerel verilerini ilgili cihazdan yönetin. Host hesabının veya destek verilerinin silinmesini istemek için destekle iletişime geçin; yerel eşleştirmenin kaldırılması çevrimiçi Host hesabını silmez. Bu politika, sunucuda doğrulanmamış sabit bir saklama süresi taahhüt etmez.</p>"
+      },
+      {
+        "id": "website-privacy",
+        "title": "9. Bu web sitesi",
+        "html": "<p>Bu statik web sitesinde reklam, analiz, hesap formu veya takip çerezi bulunmaz. Dil ve görünüm tercihleriniz tarayıcınızda yerel olarak saklanır. Barındırma hizmeti ve haricî indirme/destek sağlayıcıları, IP adresi ve istek günlükleri gibi olağan bağlantı bilgilerini kendi politikaları kapsamında işleyebilir. App Store, Google, Shizuku veya e-posta bağlantılarını izlediğinizde ilgili sağlayıcıya geçersiniz. Yazı tipleri ve görsel dosyalar bu siteyle birlikte sunulur.</p>"
+      },
+      {
+        "id": "children",
+        "title": "10. Çocuklar ve politika değişiklikleri",
+        "html": "<p>BlueCall genel amaçlı bir yardımcı uygulamadır; 13 yaşından küçük çocuklara veya bulunduğunuz yerdeki asgari yaşın altındakilere yönelik değildir. Çocukların kişisel bilgilerini bilerek toplamayız. Teknik veya hukuki değişiklikler nedeniyle bu politikayı güncelleyebiliriz; bu durumda sayfadaki yürürlük tarihini de değiştiririz.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "11. İletişim",
+        "html": "<p>Geliştirici: BarBar. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a> adresine e-posta gönderin.</p>"
+      }
+    ]
+  }
+}
