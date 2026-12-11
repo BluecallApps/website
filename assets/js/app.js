@@ -31,4 +31,22 @@ function mount(d){
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('menu')?.setAttribute('aria-expanded','false');document.getElementById('navigation')?.classList.remove('is-open');}});
 async function change(lang,initial=false){if(!languages.includes(lang))lang='en';const generation=++request;const select=document.getElementById('language');try{const d=await dictionary(lang);if(generation!==request)return;const focused=select===document.activeElement;const animate=!initial&&!reduce();if(animate)await document.getElementById('site').animate([{opacity:1},{opacity:0}],{duration:120,easing:'cubic-bezier(0.4,0,0.2,1)'}).finished;if(generation!==request)return;active=lang;document.documentElement.lang=lang;document.documentElement.dir=['ar','ur'].includes(lang)?'rtl':'ltr';document.getElementById('site').innerHTML=render(d,page);document.title=`BlueCall · ${page==='home'?d.home.title.replace('\n',' '):page==='setup'?d.nav.setup:d.nav.privacy}`;document.querySelector('meta[name="description"]').content=page==='home'?d.home.intro:d[page].intro;const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState({},'',url);save('bluecall-language',lang);mount(d);if(focused)document.getElementById('language').focus();if(animate)document.getElementById('site').animate([{opacity:0},{opacity:1}],{duration:180,easing:'cubic-bezier(0.4,0,0.2,1)'});if(initial&&location.hash)requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());}catch{if(select)select.value=active;const status=document.getElementById('site-status');status.textContent=cache.get(active)?.common.languageError||'Language could not load. Please retry.';}}
 const chosen=new URLSearchParams(location.search).get('lang')||stored('bluecall-language')||'en';
+// Read the current static catalog on each page load, even if module files are cached.
+// Offline or invalid catalogs retain the bundled, verified release configuration.
+async function refreshReleaseCatalog(){
+ try{
+  const response=await fetch('releases.json',{cache:'no-store',signal:AbortSignal.timeout(4000)});
+  if(!response.ok)return;
+  const catalog=await response.json();if(catalog.schema_version!==1)return;
+  const updates={};
+  for(const id of ['host','android']){
+   const r=catalog.releases?.[id],role=id==='host'?'host':'client';
+   if(!r||r.platform!=='android'||r.role!==role||r.channel!=='production'||r.download_status!=='ready'||!Number.isSafeInteger(r.build)||r.build<config[id].build||typeof r.version!=='string'||!r.version.trim()||typeof r.sha256!=='string'||!/^[a-f0-9]{64}$/.test(r.sha256)||r.signer_certificate_sha256!==config.certificateSha256)return;
+   const url=new URL(r.download_url);if(url.protocol!=='https:'||url.username||url.password||url.port&&url.port!=='443'||!['bluecall.store','github.com','objects.githubusercontent.com'].includes(url.hostname))return;
+   updates[id]={url:url.origin===config.origin?url.pathname+url.search:url.href,version:r.version,build:r.build,sha256:r.sha256};
+  }
+  for(const [id,release]of Object.entries(updates))Object.assign(config[id],release);
+ }catch{}
+}
+await refreshReleaseCatalog();
 change(languages.includes(chosen)?chosen:'en',true);

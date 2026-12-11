@@ -1,2 +1,2 @@
-05c59888c739950990358bc9bd323c5ff889d7d647ccf0ce9220efd16156b550  BlueCall-Host-v2.0.73-build150-direct-updater-release.apk
-1663a94253b3a4e0d1045d94296bd8d4906b180bba65ad4cc23d93a4e5131e55  BlueCall-Android-Client-v2.0.73-build160-direct-updater-release.apk
+05c59888c739950990358bc9bd323c5ff889d7d647ccf0ce9220efd16156b550  BlueCall-Host-2.0.73-150.apk
+1663a94253b3a4e0d1045d94296bd8d4906b180bba65ad4cc23d93a4e5131e55  BlueCall-Android-2.0.73-160.apk

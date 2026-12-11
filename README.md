@@ -10,20 +10,24 @@ Set the Pages custom domain to `bluecall.store`, configure the domain's DNS usin
 
 ## Update releases
 
-Edit only `assets/js/config.js` to change public download URLs, versions, builds or SHA-256 values. iOS App Store and Windows installer URLs are deliberately `null`; the page displays a localized unpublished status. Replace them with verified public URLs when ready. Android URLs currently resolve to the two included unchanged production APKs:
+For Android releases, copy the new signed production APKs into `downloads/`, then run `node website/tools/sync-releases.mjs` from the workspace root (or `node tools/sync-releases.mjs` from this folder). This reads the actual APK package/versionCode/versionName, picks the highest build per app, verifies the mandatory production signer, and updates config, manifest, checksums and English Home/Setup fallback together. Filenames and modification dates do not determine versions. Old APKs are preserved. Different bytes with the same build or a downgrade stop the update. See [the Arabic step-by-step guide](UPDATE_GUIDE_AR.md).
+
+iOS App Store and Windows installer URLs remain deliberately `null`; edit those entries in `assets/js/config.js` when verified public URLs are ready. Current Android downloads:
 
 | App | Version/build | Receipt |
 | --- | --- | --- |
-| Android Host | 2.0.73 / 149 | `store-release/release/host-production149/receipt.json` |
-| Android Client | 2.0.73 / 159 | `store-release/release/artifact-receipt.json` |
+| Android Host | 2.0.73 / 150 | `store-release/quality/direct-updater-2026-12-11/delivery/android-verification.json` |
+| Android Client | 2.0.73 / 160 | Same verified delivery receipt |
 
 Both binaries were compared byte-for-byte by SHA-256 to the receipts. The shared production certificate is pinned in the config; a file checksum is not an independent security audit. Keep `downloads/SHA256SUMS.txt` current when replacing files. Never publish keys, signing passwords, private mappings or activation credentials.
 
 `releases.json` is the public, machine-readable release manifest, ready to be served at `https://bluecall.store/releases.json` after deployment. Schema version 1 contains `website`, `support_email` and `releases`, keyed by `ios`, `host`, `android` and `windows`. Each entry includes platform, role, channel, version, build, download status, absolute download URL, byte size, file SHA-256 and Android signer certificate SHA-256. `null` means unavailable or not applicable. The listed iOS/Windows versions identify the prepared releases; their public download URLs remain unpublished. `ready` means the download is configured in this prepared site, not proof that the domain is already live.
 
-After editing `config.js`, run `node quality/website-2026-12-11/releases.mjs` from the development workspace to refresh the manifest and verify included APK hashes. The existing `generate.mjs` utility also refreshes it. The deployed website still needs no build step. Changing this manifest does not enable automatic updates in any app.
+The sync command needs Node.js and Android SDK build-tools (`aapt2`, `apksigner.jar`) plus Java. It auto-discovers this workspace's toolchain, `ANDROID_SDK_ROOT`/`ANDROID_HOME` and `JAVA_HOME`; use `--aapt2`, `--java`, `--apksigner` with explicit paths on a different computer. Add `--check` to verify synchronization without writing. A PowerShell wrapper is available as `Update-Releases.ps1` where scripts are already allowed; the Node command also works when PowerShell execution policy blocks scripts, without changing that policy.
 
-The English HTML is a readable fallback for disabled/failed JavaScript. When changing config or English content, refresh that fallback from the development workspace with `node quality/website-2026-12-11/generate.mjs` (outside this publish folder). This is an optional authoring utility, not a deployment build. It also verifies and stages the current APKs. Changing live config works directly when scripts load; keep the fallback synchronized before release.
+The site requests `releases.json` without browser caching on each page load and uses validated Android entries for displayed versions/links/hashes. Invalid/offline catalogs retain bundled config. Upload the updated manifest, config, HTML, app.js and APKs to your existing GitHub Pages publishing location after every sync. A static website cannot discover a file merely uploaded into its downloads directory. This does not build apps or dispatch CI. The production Android updater reads the same catalog; no app source is changed by this command.
+
+The English HTML is a readable fallback for disabled/failed JavaScript. The sync command refreshes Home and Setup when releases change. For separate content-authoring work, `node quality/website-2026-12-11/generate.mjs` remains available; it now validates configured downloads and never copies historical APKs back into the website. These are optional local authoring tools, not a deployment build step.
 
 ## Content and languages
 
