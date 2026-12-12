@@ -302,7 +302,7 @@
       {
         "id": "diagnostics",
         "title": "7. Diagnostics and support you choose to send",
-        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to BarBar. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a>.</p>"
+        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to BarBar. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
       },
       {
         "id": "deletion",
@@ -322,7 +322,7 @@
       {
         "id": "contact",
         "title": "11. Contact",
-        "html": "<p>Developer: BarBar. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a>.</p>"
+        "html": "<p>Developer: BarBar. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
       }
     ]
   }
