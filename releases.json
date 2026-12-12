@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "website": "https://bluecall.store",
-  "support_email": "bluecallapp@outlook.com",
+  "support_email": "barbar.support@outlook.com",
   "releases": {
     "ios": {
       "platform": "ios",
@@ -32,11 +32,11 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 161,
+      "build": 163,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build161-channel-production-release.apk",
-      "size_bytes": 1022851,
-      "sha256": "2aeab934095b3448c41888d58c261a43f273520b4a630034859f4a9a007b941f",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build163-channel-production-release.apk",
+      "size_bytes": 1023819,
+      "sha256": "a75854414e52cbc082590c5e6e091c2cd5c69489a300c38bef681fe7aa5c265d",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
