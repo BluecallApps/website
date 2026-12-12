@@ -42,7 +42,8 @@
     "diagramNote": "Arama sesini aynı anda yalnızca bir istemci kontrol eder."
   },
   "home": {
-    "eyebrow": "SIM'İNİZ YANINIZDA",
+    "eyebrow": "7 günlük ücretsiz deneme",
+    "trialNote": "Kart gerekmez.",
     "title": "Tek SIM.\nDaha çok imkân.",
     "intro": "İkinci Android telefonunuzdaki SIM’i iPhone, Android telefon veya Windows bilgisayarınızdan kullanın. Şifreli yerel Bluetooth veya Wi-Fi bağlantısıyla arama yapın, SMS gönderin ve alın.",
     "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
@@ -124,7 +125,7 @@
     "trustLink": "Gizlilik politikamızı okuyun",
     "downloadsLabel": "RESMÎ İNDİRMELER",
     "downloadsTitle": "Önce Host.\nSonra kullanacağınız istemci.",
-    "downloadsText": "Host'u SIM'inizin takılı olduğu Android telefona yükleyin. İstemciyi her gün kullandığınız cihaza yükleyin.",
+    "downloadsText": "7 günlük ücretsiz deneme ile başlayın. Kart gerekmez. Host'u SIM'inizin takılı olduğu Android telefona yükleyin. İstemciyi her gün kullandığınız cihaza yükleyin.",
     "ios": "iOS için BlueCall",
     "iosText": "iPhone'unuz için yardımcı uygulama. iOS 16 veya üzeri gerekir.",
     "hostDownload": "BlueCall Host",

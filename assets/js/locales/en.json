@@ -42,7 +42,8 @@
     "diagramNote": "One client controls call audio at a time."
   },
   "home": {
-    "eyebrow": "YOUR SIM, WITH YOU",
+    "eyebrow": "7-day free trial",
+    "trialNote": "No card needed.",
     "title": "One SIM.\nMore possibilities.",
     "intro": "Use the cellular SIM in your secondary Android phone on your iPhone, Android phone or Windows PC. Make calls and send and receive SMS over an encrypted local Bluetooth or Wi-Fi link.",
     "note": "No cloud call relays. Android Host setup required.",
@@ -124,7 +125,7 @@
     "trustLink": "Read our privacy policy",
     "downloadsLabel": "THE OFFICIAL DOWNLOADS",
     "downloadsTitle": "Start with the Host.\nChoose your companion.",
-    "downloadsText": "Install Host on the Android phone with your SIM. Install a Client on the device you use every day.",
+    "downloadsText": "Start with a 7-day free trial. No card needed. Install Host on the Android phone with your SIM. Install a Client on the device you use every day.",
     "ios": "BlueCall for iOS",
     "iosText": "Your companion for iPhone. Requires iOS 16 or later.",
     "hostDownload": "BlueCall Host",

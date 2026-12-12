@@ -42,7 +42,8 @@
     "diagramNote": "ایک وقت میں ایک ہی کلائنٹ کال آڈیو کو کنٹرول کرتا ہے۔"
   },
   "home": {
-    "eyebrow": "آپ کی SIM، آپ کے ساتھ",
+    "eyebrow": "7 دن کا مفت ٹرائل",
+    "trialNote": "کارڈ کی ضرورت نہیں۔",
     "title": "ایک SIM۔\nمزید امکانات۔",
     "intro": "اپنے ثانوی Android فون کی SIM کو iPhone، Android فون یا Windows کمپیوٹر سے استعمال کریں۔ مقامی خفیہ Bluetooth یا Wi-Fi رابطے پر کال کریں اور SMS بھیجیں اور وصول کریں۔",
     "note": "کالز کے لیے کوئی کلاؤڈ ریلے نہیں۔ Android Host کا سیٹ اپ ضروری ہے۔",
@@ -124,7 +125,7 @@
     "trustLink": "ہماری رازداری پالیسی پڑھیں",
     "downloadsLabel": "آفیشل ڈاؤن لوڈز",
     "downloadsTitle": "Host سے آغاز کریں۔\nاپنا کمپینین منتخب کریں۔",
-    "downloadsText": "SIM والے Android فون پر Host انسٹال کریں۔ جس ڈیوائس کو آپ روز استعمال کرتے ہیں اس پر Client انسٹال کریں۔",
+    "downloadsText": "7 دن کے مفت ٹرائل سے شروع کریں۔ کارڈ کی ضرورت نہیں۔ SIM والے Android فون پر Host انسٹال کریں۔ جس ڈیوائس کو آپ روز استعمال کرتے ہیں اس پر Client انسٹال کریں۔",
     "ios": "iOS کے لیے BlueCall",
     "iosText": "آپ کے iPhone کا کمپینین۔ iOS 16 یا بعد کا ورژن درکار ہے۔",
     "hostDownload": "BlueCall Host",
