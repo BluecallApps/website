@@ -149,6 +149,10 @@
         "Kurulum, keşif ve yedek bağlantı için Bluetooth gerekir. Erişilebilir bir yerel Wi-Fi ağı veya Host'un erişim noktası, tercih edilen ses yolunu sağlayabilir. Bluetooth'u açık tutun. İki bağlantının da kaybolması oturumu sonlandırabilir; yedek bağlantıya geçişin duyulmadan gerçekleşeceği garanti edilmez."
       ],
       [
+        "Aracımın Bluetooth sistemi veya Bluetooth kulaklık üzerinden arama yapabilir miyim?",
+        "Evet. Aracınızın eller serbest sistemini veya aramaları destekleyen bir Bluetooth kulaklığı BlueCall Client çalışan telefonla eşleştirin, ardından arama sesi için Bluetooth seçin. Bunları kullanırken Android Host erişim noktasını her zaman açık tutmanızı ve Client telefonunu arama boyunca bu ağa bağlı tutmanızı öneririz. Aramadan önce BlueCall Gateway ekranında Wi-Fi durumunun ON veya PRIMARY olduğunu doğrulayın; telefonun Wi-Fi simgesi tek başına yeterli değildir. Araç veya kulaklık ses için Bluetooth kullanırken iki telefon arasındaki bağlantıyı Wi-Fi üzerinden taşımak gecikmeyi ve Bluetooth yoğunluğunu azaltmaya yardımcı olabilir. Bluetooth açık kalsın. Her iki telefon da destekliyorsa paraziti azaltmak için 5 GHz erişim noktasını tercih edin."
+      ],
+      [
         "Android APK'sını neden doğrudan indiriyorum?",
         "Bu imzalı kararlı sürüm APK'ları doğrudan BlueCall tarafından dağıtılır. Sürümü ve SHA-256 değerini kontrol edin, Google Play Protect'i açık tutun. Kurulum rehberimiz tarama istemlerini ve isteğe bağlı kısa süreli duraklatmanın ardından korumayı hemen yeniden açma adımlarını açıklar. Tek başına sağlama toplamı, bağımsız bir güvenlik denetimi değildir."
       ],

@@ -149,6 +149,10 @@
         "Bluetooth is required for setup, discovery and backup. Reachable local Wi-Fi or the Host hotspot can provide a preferred audio path. Keep Bluetooth on. Losing both paths may end the session; fallback is not guaranteed to be inaudible."
       ],
       [
+        "Can I make calls through my car’s Bluetooth or a Bluetooth headset?",
+        "Yes. Pair your car’s hands-free system or a call-capable Bluetooth headset with the phone running the BlueCall Client, then select Bluetooth for call audio. Whenever you use either, we recommend keeping the Android Host hotspot on and the Client phone connected to it throughout the call. In BlueCall’s Gateway, confirm Wi-Fi is ON or PRIMARY before calling; the phone’s Wi-Fi icon alone is not enough. Carrying the link between the phones over Wi-Fi can help reduce delay and Bluetooth congestion while the car or headset uses Bluetooth for audio. Keep Bluetooth enabled. If both phones support it, prefer a 5 GHz hotspot to reduce interference."
+      ],
+      [
         "Why download an Android APK directly?",
         "These signed production APKs are distributed directly by BlueCall. Check the version and SHA-256, and keep Google Play Protect on. Our setup guide explains scanning prompts and the optional temporary pause with immediate re-enabling. A checksum alone is not an independent security audit."
       ],
