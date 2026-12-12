@@ -43,12 +43,12 @@
       "platform": "windows",
       "role": "client",
       "channel": "preview",
-      "version": "0.3.16",
+      "version": "0.3.18",
       "build": null,
-      "download_status": "unpublished",
-      "download_url": null,
-      "size_bytes": null,
-      "sha256": null,
+      "download_status": "ready",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.18-x64-native.zip",
+      "size_bytes": 22585044,
+      "sha256": "d48cd4406bf780ad0751525417ac014f21d05bf2691003d1e4f04e85984a93a8",
       "signer_certificate_sha256": null
     }
   }

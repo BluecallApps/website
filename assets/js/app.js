@@ -45,6 +45,12 @@ async function refreshReleaseCatalog(){
    const url=new URL(r.download_url);if(url.protocol!=='https:'||url.username||url.password||url.port&&url.port!=='443'||!['bluecall.store','github.com','objects.githubusercontent.com'].includes(url.hostname))return;
    updates[id]={url:url.origin===config.origin?url.pathname+url.search:url.href,version:r.version,build:r.build,sha256:r.sha256};
   }
+  const w=catalog.releases?.windows;
+  if(w?.platform==='windows'&&w.role==='client'&&w.channel==='preview'&&w.download_status==='ready'&&/^\d+\.\d+\.\d+$/.test(w.version)&&/^[a-f0-9]{64}$/.test(w.sha256)&&Number.isSafeInteger(w.size_bytes)&&w.size_bytes>0&&w.size_bytes<=200*1024*1024){
+   const url=new URL(w.download_url),old=config.windows.version.split('.').map(Number),next=w.version.split('.').map(Number);
+   const newer=next[0]>old[0]||next[0]===old[0]&&(next[1]>old[1]||next[1]===old[1]&&next[2]>=old[2]);
+   if(newer&&url.origin===config.origin&&!url.username&&!url.password&&url.pathname.endsWith('.zip'))updates.windows={url:url.pathname+url.search,version:w.version,sha256:w.sha256,build:null};
+  }
   for(const [id,release]of Object.entries(updates))Object.assign(config[id],release);
  }catch{}
 }

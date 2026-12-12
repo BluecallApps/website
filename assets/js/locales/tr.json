@@ -132,9 +132,9 @@
     "android": "Android için BlueCall",
     "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8 veya üzeri.",
     "windows": "Windows için BlueCall",
-    "windowsText": "Windows 11 x64 yardımcı uygulama önizlemesi · sürüm 0.3.16. Uygulamayı açık, bilgisayarı uyanık tutun. Yükleyici bağlantısı henüz yayımlanmadı.",
+    "windowsText": "Windows 11 x64 yardımcı uygulama önizlemesi. Uygulamayı açık, bilgisayarı uyanık tutun. ZIP paketinin tamamını indirin.",
     "apk": "APK'yı indir",
-    "availability": "iOS ve Windows bağlantıları yayımlandığında burada görünecek. Aşağıdaki APK'lar doğrulanmış kararlı sürüm dosyalarıdır.",
+    "availability": "Kullanılabilir sürümlerin bağlantıları aşağıdadır. iOS yayımlandığında görünecek; Android APK dosyaları doğrulanmış kararlı sürümlerdir.",
     "hashHelp": "İndirdiğiniz dosyanın SHA-256 değerini bu değerle bire bir karşılaştırın. İki Android APK'sı da aynı üretim imza sertifikasını kullanır.",
     "faqLabel": "BAĞLANMADAN ÖNCE",
     "faqTitle": "Aklınızdaki sorulara\naçık yanıtlar.",
@@ -302,7 +302,7 @@
       {
         "id": "diagnostics",
         "title": "7. Göndermeyi seçtiğiniz tanılama bilgileri ve destek",
-        "html": "<p>İstemciler, bağlantı durumu ve ses performansı için kapsamı sınırlı yerel teknik sayaçlar tutar. Bu tanılama bilgilerini BarBar'a otomatik olarak göndermezler. Bir destek raporu dışa aktarırsanız veya bize e-posta gönderirseniz, göndermeyi seçtiğiniz bilgiler ve e-posta adresiniz destek ekibine ulaşır. Arama sesi, anahtarlar, eşleştirme kodları, telefon numaraları, mesaj içerikleri veya kişi listeleri eklemekten kaçının. <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine yazarak destek yazışmalarınızın silinmesini isteyebilirsiniz.</p>"
+        "html": "<p>İstemciler, bağlantı durumu ve ses performansı için kapsamı sınırlı yerel teknik sayaçlar tutar. Bu tanılama bilgilerini BarBar'a otomatik olarak göndermezler. Bir destek raporu dışa aktarırsanız veya bize e-posta gönderirseniz, göndermeyi seçtiğiniz bilgiler ve e-posta adresiniz destek ekibine ulaşır. Arama sesi, anahtarlar, eşleştirme kodları, telefon numaraları, mesaj içerikleri veya kişi listeleri eklemekten kaçının. <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a> adresine yazarak destek yazışmalarınızın silinmesini isteyebilirsiniz.</p>"
       },
       {
         "id": "deletion",
@@ -322,7 +322,7 @@
       {
         "id": "contact",
         "title": "11. İletişim",
-        "html": "<p>Geliştirici: BarBar. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine e-posta gönderin.</p>"
+        "html": "<p>Geliştirici: BarBar. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:barbar.support@outlook.com\">barbar.support@outlook.com</a> adresine e-posta gönderin.</p>"
       }
     ]
   }

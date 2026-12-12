@@ -21,8 +21,9 @@ export const config = Object.freeze({
     "sha256": "a75854414e52cbc082590c5e6e091c2cd5c69489a300c38bef681fe7aa5c265d"
   },
   "windows": {
-    "url": null,
-    "version": "0.3.16",
-    "build": null
+    "url": "downloads/BlueCall-Windows-v0.3.18-x64-native.zip",
+    "version": "0.3.18",
+    "build": null,
+    "sha256": "d48cd4406bf780ad0751525417ac014f21d05bf2691003d1e4f04e85984a93a8"
   }
 });
