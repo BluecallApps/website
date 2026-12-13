@@ -9,16 +9,16 @@ export const config = Object.freeze({
     "build": 159
   },
   "host": {
-    "url": "downloads/BlueCall-Host-v2.0.73-build155-channel-production-release.apk",
+    "url": "downloads/BlueCall-Host-v2.0.73-build157-channel-production-release.apk",
     "version": "2.0.73",
-    "build": 155,
-    "sha256": "e3c93a7756c9b99b7bbfa523dfa86cce4c94eedcb2722769f237ba25d3130c1d"
+    "build": 157,
+    "sha256": "0f3f53a54c22c9ed9ba177be0db57f61d8acdeb81ce0ea03ed63ce8497ae949e"
   },
   "android": {
-    "url": "downloads/BlueCall-Android-Client-v2.0.73-build167-channel-production-release.apk",
+    "url": "downloads/BlueCall-Android-Client-v2.0.73-build169-channel-production-release.apk",
     "version": "2.0.73",
-    "build": 167,
-    "sha256": "8d3baab290679127b428ce4a064f40b8f5ef56c0eee5ead90b3d13ce5fd72457"
+    "build": 169,
+    "sha256": "05b072ed8f05c80a397f43c7fd8f2fb8fc163c3353e7ac9471c9636ca142876f"
   },
   "windows": {
     "url": "downloads/BlueCall-Windows-v0.3.18-x64-native.zip",
