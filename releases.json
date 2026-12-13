@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "website": "https://bluecall.store",
-  "support_email": "barbar.support@outlook.com",
+  "support_email": "bluecallapp@outlook.com",
   "releases": {
     "ios": {
       "platform": "ios",
