@@ -1,3 +1,3 @@
 6082b75680c4015d24f4efb823ce3c75256e89681d5dd60af2929676c1f511ef  BlueCall-Host-v2.0.73-build163-channel-production-release.apk
-037c47678895dc4df02c7f4dd3287bba3330854e674298806414e5b7e43f00c2  BlueCall-Android-Client-v2.0.73-build176-LanguageFix.apk
-d48cd4406bf780ad0751525417ac014f21d05bf2691003d1e4f04e85984a93a8  BlueCall-Windows-v0.3.18-x64-native.zip
+fad2c579f8d2bc69c63caadb2efb496db41c73d62339475f1c3f9ffdc0e22aa5  BlueCall-Client-2.0.73-177.apk
+1309afdcc5de547aebcb5fd9c1163a89a9afaaff9d4fb6fd801d2fd5e8d6d48c  BlueCall-Windows-v0.3.20-x64-native.zip

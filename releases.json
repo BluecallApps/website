@@ -32,23 +32,23 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 176,
+      "build": 177,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build176-LanguageFix.apk",
-      "size_bytes": 1029011,
-      "sha256": "037c47678895dc4df02c7f4dd3287bba3330854e674298806414e5b7e43f00c2",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Client-2.0.73-177.apk",
+      "size_bytes": 1031971,
+      "sha256": "fad2c579f8d2bc69c63caadb2efb496db41c73d62339475f1c3f9ffdc0e22aa5",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
       "platform": "windows",
       "role": "client",
       "channel": "preview",
-      "version": "0.3.18",
+      "version": "0.3.20",
       "build": null,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.18-x64-native.zip",
-      "size_bytes": 22585044,
-      "sha256": "d48cd4406bf780ad0751525417ac014f21d05bf2691003d1e4f04e85984a93a8",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.20-x64-native.zip",
+      "size_bytes": 22812363,
+      "sha256": "1309afdcc5de547aebcb5fd9c1163a89a9afaaff9d4fb6fd801d2fd5e8d6d48c",
       "signer_certificate_sha256": null
     }
   }
