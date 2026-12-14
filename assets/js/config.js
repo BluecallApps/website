@@ -15,10 +15,10 @@ export const config = Object.freeze({
     "sha256": "6082b75680c4015d24f4efb823ce3c75256e89681d5dd60af2929676c1f511ef"
   },
   "android": {
-    "url": "downloads/BlueCall-Client-2.0.73-177.apk",
+    "url": "downloads/BlueCall-Client-2.0.73-178.apk",
     "version": "2.0.73",
-    "build": 177,
-    "sha256": "fad2c579f8d2bc69c63caadb2efb496db41c73d62339475f1c3f9ffdc0e22aa5"
+    "build": 178,
+    "sha256": "f44438c99c344d09423d6ae729afb1a0bbb7a0d20e84ef7015b15b27efbb5f08"
   },
   "windows": {
     "url": "downloads/BlueCall-Windows-v0.3.20-x64-native.zip",

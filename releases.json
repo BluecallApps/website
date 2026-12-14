@@ -32,11 +32,11 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 177,
+      "build": 178,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Client-2.0.73-177.apk",
-      "size_bytes": 1031971,
-      "sha256": "fad2c579f8d2bc69c63caadb2efb496db41c73d62339475f1c3f9ffdc0e22aa5",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Client-2.0.73-178.apk",
+      "size_bytes": 1032679,
+      "sha256": "f44438c99c344d09423d6ae729afb1a0bbb7a0d20e84ef7015b15b27efbb5f08",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
