@@ -1,6 +1,7 @@
-import {render} from './render.js?v=20261215b';
+import { bidiText } from './bidi.js?v=20261215c';
+import {render} from './render.js?v=20261215c';
 import {config} from './config.js';
-import {mountPricing} from './pricing.js?v=20261215b';
+import {mountPricing} from './pricing.js?v=20261215c';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
 const cache=new Map();
@@ -8,14 +9,14 @@ let active='en', request=0, observer, scrollCleanup;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function stored(key){try{return localStorage.getItem(key);}catch{return null;}}
 function save(key,value){try{localStorage.setItem(key,value);}catch{}}
-async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=20261215b`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
+async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=20261215c`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
 function localizedLinks(){document.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(!raw||/^(https?:|mailto:|tel:)/.test(raw)||a.hasAttribute('download'))return;const u=new URL(raw,location.href);if(u.pathname.endsWith('.html')||raw.startsWith('#')){u.searchParams.set('lang',active);a.href=u.pathname+u.search+u.hash;}});}
 function mount(d){
   observer?.disconnect();scrollCleanup?.();
   document.getElementById('language').value=active;
   document.getElementById('language').addEventListener('change',e=>change(e.target.value));
   document.getElementById('theme').addEventListener('click',()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=dark?'light':'dark';save('bluecall-theme',dark?'light':'dark');});
-  document.querySelectorAll('[data-demo]').forEach(button=>button.addEventListener('click',()=>{const isSelected=button.getAttribute('aria-pressed')==='true';document.querySelectorAll('[data-demo]').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed',String(!isSelected));document.querySelector('.diagram-transport>span').textContent=isSelected?d.home.link:d.home[button.dataset.demo];}));
+  document.querySelectorAll('[data-demo]').forEach(button=>button.addEventListener('click',()=>{const isSelected=button.getAttribute('aria-pressed')==='true';document.querySelectorAll('[data-demo]').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed',String(!isSelected));document.querySelector('.diagram-transport>span').textContent=bidiText(isSelected?d.home.link:d.home[button.dataset.demo], ['ar','ur'].includes(active));}));
   document.getElementById('menu').addEventListener('click',e=>{const button=e.currentTarget;const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));document.getElementById('navigation').classList.toggle('is-open',open);});
   const tabs=[...document.querySelectorAll('[data-platform]')];
   const selectTab=(tab,focus=false)=>{tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.getElementById('panel-'+t.dataset.platform).hidden=!selected;});const index=tabs.indexOf(tab);document.querySelector('.tab-indicator').style.transform=`translateX(${(document.dir==='rtl'?-1:1)*index*100}%)`;if(focus)tab.focus();};

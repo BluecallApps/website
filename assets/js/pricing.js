@@ -1,3 +1,4 @@
+import { bidiHtml, bidiText } from './bidi.js?v=20261215c';
 // Currency estimates are display-only. BlueCall has no checkout on this page.
 const COUNTRY_CURRENCY = Object.freeze({
   USD:'US,AS,EC,FM,GU,IO,MH,MP,PR,PW,TC,TL,UM,VG,VI',
@@ -91,7 +92,7 @@ export function mountPricing(d){
   const root=document.getElementById('pricing');if(!root)return;
   const countrySelect=root.querySelector('[data-pricing-country]'),currencySelect=root.querySelector('[data-pricing-currency]');
   countrySelect.disabled=false;currencySelect.disabled=false;
-  const locale=pageLocale(d);
+  const locale=pageLocale(d), rtl=['ar','ur'].includes(locale);
   let touched=false;
   const update=()=>{
     const currency=currencySelect.value||'USD';
@@ -99,8 +100,8 @@ export function mountPricing(d){
     root.querySelector('[data-monthly-price]').textContent=rate?format(2*rate,currency,locale):currency==='USD'?'$2.00':`— ${currency}`;
     root.querySelector('[data-annual-price]').textContent=rate?format(20*rate,currency,locale):currency==='USD'?'$20.00':`— ${currency}`;
     const status=root.querySelector('[data-pricing-status]');
-    if(available&&rate)status.innerHTML=`${escText(copy(d,'rateUpdated'))} ${escText(dateLabel(available.updated,locale))} · <a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener noreferrer">ExchangeRate-API</a>`;
-    else status.textContent=!ratesSettled?copy(d,'estimateLoading'):currency==='USD'?copy(d,'referencePrices'):copy(d,'estimateUnavailable');
+    if(available&&rate)status.innerHTML=bidiHtml(`${escText(copy(d,'rateUpdated'))} ${escText(dateLabel(available.updated,locale))} · <a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener noreferrer">ExchangeRate-API</a>`,rtl);
+    else status.textContent=bidiText(!ratesSettled?copy(d,'estimateLoading'):currency==='USD'?copy(d,'referencePrices'):copy(d,'estimateUnavailable'),rtl);
   };
   countrySelect.value=COUNTRIES.includes(safeStored(COUNTRY_KEY))?safeStored(COUNTRY_KEY):detectedCountry;
   currencySelect.value=currencyCodes().includes(safeStored(CURRENCY_KEY))?safeStored(CURRENCY_KEY):(countrySelect.value?COUNTRY_TO_CURRENCY[countrySelect.value]:'USD');

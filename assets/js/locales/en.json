@@ -50,7 +50,7 @@
     "eyebrow": "7-day free trial",
     "trialNote": "No card needed.",
     "title": "Up to four SIMs.\nOne phone in hand.",
-    "intro": "Keep two SIMs in your main phone and reach two more in your second Android phone through BlueCall. After setup, leave that second phone nearby in your pocket and handle its supported calls and SMS from the phone you prefer to use.",
+    "intro": "Keep two SIMs in your main phone and reach two more in your second Android phone through BlueCall. After setup, leave that second phone nearby in your pocket and handle its supported calls and SMS from your main phone—or make and receive calls from your personal Windows PC using the companion preview.",
     "note": "No cloud call relays. Android Host setup required.",
     "host": "Android Host",
     "hostSub": "Your extra SIMs stay here",
@@ -227,7 +227,10 @@
     "nativeSims": "2 SIMs · native calls",
     "hostSims": "2 SIMs · via BlueCall",
     "fourSimTotal": "Up to 4 SIMs across two phones",
-    "pocketNote": "After setup, keep your second Android phone nearby in your pocket."
+    "pocketNote": "After setup, keep your second Android phone nearby in your pocket.",
+    "pcLabel": "On your personal PC, too",
+    "pcTitle": "Your calls. On your computer.",
+    "pcText": "Make and receive calls through your Android Host from your Windows PC. After setup, leave the phone nearby in your pocket. Keep the Windows companion preview open and the PC awake."
   },
   "setup": {
     "title": "A good connection\nstarts here.",
@@ -404,7 +407,7 @@
       {
         "id": "contact",
         "title": "10. Contact",
-        "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },
@@ -427,7 +430,7 @@
       {
         "id": "how-to-request",
         "title": "3. How to request a refund or cancel",
-        "html": "<p>Send your request within the applicable period to <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Include the account email used for the Host subscription, your order or payment reference if available, the amount and currency paid, and payment date. Never send a full card number, security code, password or one-time sign-in code.</p><p>We will confirm receipt and handle an eligible refund through the original payment method where the payment provider supports it. The provider or bank may affect when a credit appears. Cancel separately in the purchase channel if its instructions require that to stop a future renewal; a refund request alone does not necessarily cancel future renewal. Follow the purchase confirmation and channel for available renewal and cancellation controls.</p>"
+        "html": "<p>Send your request within the applicable period to <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Include the account email used for the Host subscription, your order or payment reference if available, the amount and currency paid, and payment date. Never send a full card number, security code, password or one-time sign-in code.</p><p>We will confirm receipt and handle an eligible refund through the original payment method where the payment provider supports it. The provider or bank may affect when a credit appears. Cancel separately in the purchase channel if its instructions require that to stop a future renewal; a refund request alone does not necessarily cancel future renewal. Follow the purchase confirmation and channel for available renewal and cancellation controls.</p>"
       },
       {
         "id": "exchange-support",
@@ -442,7 +445,7 @@
       {
         "id": "contact",
         "title": "6. Contact",
-        "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },

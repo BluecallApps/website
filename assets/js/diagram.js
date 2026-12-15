@@ -7,5 +7,6 @@ export function diagram(d,logo,icon,esc){
     <div class="four-sim-device"><div class="diagram-phone host-silhouette"><span class="camera-dot"></span>${logo()}${sims()}<span class="home-line"></span></div><strong>${esc(d.home.host)}</strong><span>${esc(d.home.hostSims)}</span></div>
     </div><p class="four-sim-pocket">${esc(d.home.pocketNote)}</p>
     <div class="diagram-transport"><button class="demo-path" data-demo="bluetooth" aria-label="${esc(d.home.bluetooth)}" aria-pressed="false">${icon('bluetooth')}</button><span>${esc(d.home.link)}</span><button class="demo-path" data-demo="wifi" aria-label="${esc(d.home.wifi)}" aria-pressed="false">${icon('wifi')}</button></div>
+    <div class="pc-companion"><div class="pc-companion-icon" aria-hidden="true">${icon('laptop')}</div><div><p class="eyebrow">${esc(d.home.pcLabel)}</p><strong>${esc(d.home.pcTitle)}</strong><p>${esc(d.home.pcText)}</p></div></div>
     <figcaption>${esc(d.home.twoPlusTwoNote)}<br>${esc(d.common.diagramNote)}</figcaption></figure>`;
 }

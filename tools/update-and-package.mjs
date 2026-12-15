@@ -17,7 +17,7 @@ execFileSync(process.execPath,[sync,'--check',...syncArgs],{stdio:'inherit',wind
 // has not been uploaded yet. Shared content and policy assets travel together so release updates remain complete.
 const catalog=JSON.parse(fs.readFileSync(path.join(website,'releases.json'),'utf8'));
 const names=['assets/js/config.js','assets/js/app.js','releases.json','downloads/SHA256SUMS.txt','index.html','setup.html','privacy.html','terms.html','refunds.html','sitemap.xml',
- 'assets/js/render.js','assets/js/diagram.js','assets/js/pricing.js','assets/css/site.css','assets/css/pricing.css',
+ 'assets/js/render.js','assets/js/bidi.js','assets/js/diagram.js','assets/js/pricing.js','assets/css/site.css','assets/css/pricing.css',
  ...['en','ar','ur','tr'].map(lang=>'assets/js/locales/'+lang+'.json')];
 for(const role of ['host','android',...(catalog.releases.windows?.download_status==='ready'?['windows']:[])]){
  const release=catalog.releases[role];

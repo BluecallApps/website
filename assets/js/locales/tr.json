@@ -50,7 +50,7 @@
     "eyebrow": "7 günlük ücretsiz deneme",
     "trialNote": "Kart gerekmez.",
     "title": "Dört SIM’e kadar.\nElinizde tek telefon.",
-    "intro": "Ana telefonunuzda iki SIM bulundurun ve ikinci Android telefonunuzdaki iki SIM’e daha BlueCall üzerinden erişin. Kurulumdan sonra ikinci telefonunuzu yakında, cebinizde tutun; desteklenen aramalarını ve SMS’lerini kullanmayı tercih ettiğiniz telefondan yönetin.",
+    "intro": "Ana telefonunuzda iki SIM bulundurun ve ikinci Android telefonunuzdaki iki SIM’e daha BlueCall üzerinden erişin. Kurulumdan sonra ikinci telefonunuzu yakında, cebinizde tutun; desteklenen aramalarını ve SMS’lerini ana telefonunuzdan yönetin veya yardımcı uygulamanın önizleme sürümüyle kişisel Windows bilgisayarınızdan arama yapıp yanıtlayın.",
     "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
     "host": "Android Host",
     "hostSub": "Ek SIM kartlarınız burada kalır",
@@ -227,7 +227,10 @@
     "nativeSims": "2 SIM · normal aramalar",
     "hostSims": "2 SIM · BlueCall üzerinden",
     "fourSimTotal": "İki telefonda toplam 4 SIM’e kadar",
-    "pocketNote": "Kurulumdan sonra ikinci Android telefonunuzu yakında, cebinizde tutun."
+    "pocketNote": "Kurulumdan sonra ikinci Android telefonunuzu yakında, cebinizde tutun.",
+    "pcLabel": "Kişisel bilgisayarınızda da",
+    "pcTitle": "Aramalarınız bilgisayarınızda.",
+    "pcText": "Kişisel Windows bilgisayarınızdan Android Host üzerinden arama yapın ve gelen aramaları yanıtlayın. Kurulumdan sonra telefonunuz yakında, cebinizde kalsın. Windows yardımcı uygulama önizlemesini açık, bilgisayarı uyanık tutun."
   },
   "setup": {
     "title": "İyi bir bağlantı\nburada başlar.",
@@ -404,7 +407,7 @@
       {
         "id": "contact",
         "title": "10. İletişim",
-        "html": "<p>Geliştirici: Ahmed Barbary. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+        "html": "<p>Geliştirici: Ahmed Barbary. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>+201555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]
   },
@@ -427,7 +430,7 @@
       {
         "id": "how-to-request",
         "title": "3. İade veya iptal talebi",
-        "html": "<p>Talebinizi süre içinde <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine gönderin veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Host aboneliğinde kullandığınız e-postayı, varsa sipariş/ödeme referansını, tutarı, para birimini ve ödeme tarihini ekleyin. Tam kart numaranızı, güvenlik kodunu, parolanızı veya tek kullanımlık giriş kodunu göndermeyin.</p><p>Talebinizi aldığımızı doğrular ve ödeme sağlayıcısının desteklediği ölçüde iadeyi ilk ödeme yöntemine işleriz. Tutarın yansıma zamanını sağlayıcı veya banka etkileyebilir. Gelecek yenilemeyi durdurmak için satın alma kanalı ayrıca iptal gerektiriyorsa oradan da iptal edin; iade talebi gelecekteki yenilemeyi kendiliğinden iptal etmeyebilir. Yenileme ve iptal kontrolleri için satın alma onayınızı ve kanalınızı izleyin.</p>"
+        "html": "<p>Talebinizi süre içinde <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine gönderin veya <a href='tel:+201555959555' dir='ltr'>+201555959555</a> numarasını arayın. Host aboneliğinde kullandığınız e-postayı, varsa sipariş/ödeme referansını, tutarı, para birimini ve ödeme tarihini ekleyin. Tam kart numaranızı, güvenlik kodunu, parolanızı veya tek kullanımlık giriş kodunu göndermeyin.</p><p>Talebinizi aldığımızı doğrular ve ödeme sağlayıcısının desteklediği ölçüde iadeyi ilk ödeme yöntemine işleriz. Tutarın yansıma zamanını sağlayıcı veya banka etkileyebilir. Gelecek yenilemeyi durdurmak için satın alma kanalı ayrıca iptal gerektiriyorsa oradan da iptal edin; iade talebi gelecekteki yenilemeyi kendiliğinden iptal etmeyebilir. Yenileme ve iptal kontrolleri için satın alma onayınızı ve kanalınızı izleyin.</p>"
       },
       {
         "id": "exchange-support",
@@ -442,7 +445,7 @@
       {
         "id": "contact",
         "title": "6. İletişim",
-        "html": "<p>Geliştirici: Ahmed Barbary. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+        "html": "<p>Geliştirici: Ahmed Barbary. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>+201555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]
   },
