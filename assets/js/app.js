@@ -1,6 +1,6 @@
-import {render} from './render.js?v=20261215';
+import {render} from './render.js?v=20261215b';
 import {config} from './config.js';
-import {mountPricing} from './pricing.js?v=20261215';
+import {mountPricing} from './pricing.js?v=20261215b';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
 const cache=new Map();
@@ -8,7 +8,7 @@ let active='en', request=0, observer, scrollCleanup;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function stored(key){try{return localStorage.getItem(key);}catch{return null;}}
 function save(key,value){try{localStorage.setItem(key,value);}catch{}}
-async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=20261215`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
+async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=20261215b`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
 function localizedLinks(){document.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(!raw||/^(https?:|mailto:|tel:)/.test(raw)||a.hasAttribute('download'))return;const u=new URL(raw,location.href);if(u.pathname.endsWith('.html')||raw.startsWith('#')){u.searchParams.set('lang',active);a.href=u.pathname+u.search+u.hash;}});}
 function mount(d){
   observer?.disconnect();scrollCleanup?.();

@@ -37,21 +37,23 @@
     "build": "Build",
     "verify": "Verify your download",
     "supportText": "Tell us your Host model, Android version, client OS and app versions, selected helper and exact error. Remove phone numbers, message contents, pairing QR codes, debugging codes and passwords from screenshots.",
-    "footer": "Your SIM. Your devices. Your connection.",
-    "footerNote": "Developed by BarBar. Carrier charges and device restrictions apply.",
-    "rights": "© 2026 BarBar · BlueCall",
+    "footer": "Your SIMs. Your devices. Your connection.",
+    "footerNote": "Ahmed Barbary · Freelance developer. Carrier charges and device restrictions apply.",
+    "rights": "© 2026 Ahmed Barbary · BlueCall",
     "system": "System appearance",
     "languageError": "The language could not load. Please try again.",
-    "diagramNote": "One client controls call audio at a time."
+    "diagramNote": "One client controls call audio at a time.",
+    "developerTitle": "Ahmed Barbary",
+    "developerBio": "Independent freelance developer of BlueCall."
   },
   "home": {
     "eyebrow": "7-day free trial",
     "trialNote": "No card needed.",
-    "title": "One SIM.\nMore possibilities.",
-    "intro": "Use the cellular SIM in your secondary Android phone on your iPhone, Android phone or Windows PC. Make calls and send and receive SMS over an encrypted local Bluetooth or Wi-Fi link.",
+    "title": "Up to four SIMs.\nOne phone in hand.",
+    "intro": "Keep two SIMs in your main phone and reach two more in your second Android phone through BlueCall. After setup, leave that second phone nearby in your pocket and handle its supported calls and SMS from the phone you prefer to use.",
     "note": "No cloud call relays. Android Host setup required.",
     "host": "Android Host",
-    "hostSub": "Your SIM stays here",
+    "hostSub": "Your extra SIMs stay here",
     "client": "Your main device",
     "clientSub": "iPhone · Android · Windows",
     "link": "Encrypted local link",
@@ -69,19 +71,19 @@
     "call": "Call",
     "howLabel": "A CONNECTION YOU CONTROL",
     "howTitle": "Two devices.\nOne simple connection.",
-    "howIntro": "Prepare your Android Host once. Then connect your everyday device.",
+    "howIntro": "Two lines in your main phone. Two more in your nearby Android Host. Set up once, then keep your everyday phone in hand.",
     "steps": [
       [
-        "Set up your SIM phone",
-        "Install BlueCall Host, activate access, and finish permissions and the call audio helper."
+        "Prepare your second phone",
+        "Put up to two SIMs in a compatible dual-SIM Android Host. Install BlueCall Host, activate access, and finish permissions and the call audio helper."
       ],
       [
-        "Pair privately",
-        "Scan the client-specific Host QR on iPhone or Android. Windows uses its own short-lived code."
+        "Connect your main phone",
+        "Pair your iPhone or Android with the Host’s client-specific QR. Your main phone’s own SIMs keep working through its normal phone and messaging apps."
       ],
       [
-        "Make yourself at home",
-        "Make and receive calls, send SMS and read incoming messages using your Host SIM—all from your companion."
+        "Keep the Host in your pocket",
+        "Use BlueCall on your main phone for supported calls and messages through either Host SIM. Keep both phones nearby; Windows can also connect as a companion."
       ]
     ],
     "featuresLabel": "BUILT AROUND YOUR EVERYDAY",
@@ -143,6 +145,10 @@
     "faqLabel": "A FEW THINGS TO KNOW",
     "faqTitle": "Clear answers.\nBefore you connect.",
     "faq": [
+      [
+        "How does the 2 + 2 SIM setup work?",
+        "With two compatible dual-SIM phones, use your main phone’s two lines through its normal calling and messaging apps, and access the second Android Host’s two lines through BlueCall. After setup, the Host can stay nearby in your pocket. Both lines must be enabled on each phone; call availability depends on the phones and carriers."
+      ],
       [
         "Do my calls go through the cloud?",
         "No. Call control and voice use the authenticated local connection between your devices. The Android Host separately needs internet for sign-in, activation and periodic access checks. Normal carrier charges still apply."
@@ -212,12 +218,21 @@
         }
       ],
       "note": "Adapter capabilities vary by model. BlueCall needs a compatible Host and authorized audio helper; HD voice, 5G, VoLTE, reception and fallback depend on the phone, carrier and live connection. Bluetooth can also be used on its own."
-    }
+    },
+    "twoPlusTwoNote": "The 2 + 2 setup requires two compatible phones with two enabled lines each. Your main phone’s lines use its normal apps; BlueCall controls the Host’s lines. Line and call availability depend on the devices, SIM configuration and carriers.",
+    "aboutLabel": "ABOUT THE DEVELOPER",
+    "aboutTitle": "Meet Ahmed Barbary.",
+    "aboutText": "BlueCall is created by Ahmed Barbary, an independent freelance developer, to make using your own phones and SIMs more convenient. Keep your everyday phone in hand and your second Android phone nearby.",
+    "primaryPhone": "Your main phone",
+    "nativeSims": "2 SIMs · native calls",
+    "hostSims": "2 SIMs · via BlueCall",
+    "fourSimTotal": "Up to 4 SIMs across two phones",
+    "pocketNote": "After setup, keep your second Android phone nearby in your pocket."
   },
   "setup": {
     "title": "A good connection\nstarts here.",
     "eyebrow": "THE COMPLETE SETUP GUIDE",
-    "intro": "BlueCall Companion Host Setup · BlueCall Host for Android · Developer: BarBar",
+    "intro": "BlueCall Companion Host Setup · BlueCall Host for Android · Developer: Ahmed Barbary",
     "summary": "Your iPhone uses the SIM in a separate Android Host. Complete Android permissions and call control AND an authorized audio helper: pairing alone does not establish working call audio. The iPhone client needs no BlueCall account; the Host needs sign-in and an active trial or subscription, with internet activation checks.",
     "sections": [
       {
@@ -275,7 +290,7 @@
   "privacy": {
     "eyebrow": "PRIVACY, EXPLAINED",
     "title": "Your connection.\nYour information.",
-    "intro": "BlueCall Privacy Policy · Developer: BarBar · Effective December 15, 2026",
+    "intro": "BlueCall Privacy Policy · Developer: Ahmed Barbary · Effective December 15, 2026",
     "sections": [
       {
         "id": "scope",
@@ -285,7 +300,7 @@
       {
         "id": "ios-privacy",
         "title": "2. iOS Client — Data Not Collected",
-        "html": "<p>For normal iOS Client operation, BarBar does not collect personal data. The iOS Client requires no online BlueCall account, contains no advertising or analytics SDKs, and uses no cross-app tracking identifiers. Call control, live voice, DTMF, pairing credentials and companion metadata travel over the authenticated encrypted local link rather than a developer-operated cloud voice relay.</p><p>The iOS Client does not record, archive or transcribe calls. Live audio is processed in volatile memory during the call and discarded. Optional local messages, call history and contact caches can remain on the device until you clear them.</p>"
+        "html": "<p>For normal iOS Client operation, Ahmed Barbary does not collect personal data. The iOS Client requires no online BlueCall account, contains no advertising or analytics SDKs, and uses no cross-app tracking identifiers. Call control, live voice, DTMF, pairing credentials and companion metadata travel over the authenticated encrypted local link rather than a developer-operated cloud voice relay.</p><p>The iOS Client does not record, archive or transcribe calls. Live audio is processed in volatile memory during the call and discarded. Optional local messages, call history and contact caches can remain on the device until you clear them.</p>"
       },
       {
         "id": "permissions",
@@ -295,7 +310,7 @@
       {
         "id": "storage",
         "title": "4. Local storage and security",
-        "html": "<p>Pairing keys are generated and stored on your devices, using protected storage such as iOS Keychain or Android secure app storage. Local sessions use mutual authentication and encrypted transport over BLE and Wi-Fi. Optional SMS, call history and contacts are exchanged with your paired Host and may be stored in the Client’s local database or cache. They are not automatically uploaded to BarBar servers.</p><p>Keep devices protected and pairing QR codes private. Local encryption does not protect information already visible on an unlocked or compromised device.</p>"
+        "html": "<p>Pairing keys are generated and stored on your devices, using protected storage such as iOS Keychain or Android secure app storage. Local sessions use mutual authentication and encrypted transport over BLE and Wi-Fi. Optional SMS, call history and contacts are exchanged with your paired Host and may be stored in the Client’s local database or cache. They are not automatically uploaded to Ahmed Barbary servers.</p><p>Keep devices protected and pairing QR codes private. Local encryption does not protect information already visible on an unlocked or compromised device.</p>"
       },
       {
         "id": "android-privacy",
@@ -310,7 +325,7 @@
       {
         "id": "diagnostics",
         "title": "7. Diagnostics and support you choose to send",
-        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to BarBar. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
+        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to Ahmed Barbary. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
       },
       {
         "id": "deletion",
@@ -330,7 +345,7 @@
       {
         "id": "contact",
         "title": "11. Contact",
-        "html": "<p>Developer: BarBar. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
+        "html": "<p>Developer: Ahmed Barbary. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
       }
     ],
     "updated": "Updated December 15, 2026"
@@ -338,65 +353,65 @@
   "terms": {
     "eyebrow": "SERVICE TERMS",
     "title": "Clear terms for using BlueCall",
-    "intro": "BlueCall Service Terms · Developer: BarBar · Effective December 15, 2026",
+    "intro": "BlueCall Service Terms · Developer: Ahmed Barbary · Effective December 15, 2026",
     "updated": "Updated December 15, 2026",
     "sections": [
       {
         "id": "purpose",
         "title": "1. Who provides BlueCall",
-        "html": "<p>BlueCall is software developed by BarBar. It connects your own nearby devices so a companion can control supported calls and messages through your Android Host. BlueCall is not a mobile network operator, does not provide a SIM or cellular service, and does not pay device taxes or duties on your behalf.</p>"
-      },
-      {
-        "id": "device-dues",
-        "title": "2. Imported-mobile taxes, customs and registration",
-        "html": "<p>BlueCall is not a substitute for registering a mobile phone or paying any customs duty, tax, registration fee or other amount required by law. These amounts are obligations owed to the competent state authorities. This includes applicable imported-mobile taxes and registration fees in Egypt. BlueCall does not waive, reduce, pay, settle or help bypass them. Consult the official <a href='https://www.telephony.gov.eg/'>Telephony service</a> for mobile-registration requirements and amounts due. BlueCall is not affiliated with that service and does not issue tax-payment verification.</p><p>To use BlueCall, your Android Host must be your own phone, legally permitted to operate, properly registered where required, and have all applicable taxes and duties paid. You must separately meet legal requirements for each companion device. Paying dues on the Host does not satisfy or waive an obligation applying to another device.</p>"
+        "html": "<p>BlueCall is created by Ahmed Barbary, an independent freelance developer. It connects your own nearby devices so a companion can control supported calls and messages through your Android Host. BlueCall is software, not a mobile network operator; you provide your own phones, SIMs and carrier service.</p>"
       },
       {
         "id": "devices-sim",
-        "title": "3. Your devices and SIM",
+        "title": "2. Your devices and SIM",
         "html": "<p>Use your own devices and your own SIM, registered in your name. Use the SIM in accordance with applicable law and your carrier agreement. You are responsible for securing your devices and accounts and for activity authorized through them. Do not use the service for unlawful communications, impersonation, or unauthorized resale of telecommunications.</p>"
       },
       {
         "id": "cellular-calls",
-        "title": "4. Calls come from the Android Host",
+        "title": "3. Calls come from the Android Host",
         "html": "<p>A cellular call placed through BlueCall is actually made by your Android Host, using the SIM installed in that phone and your carrier's cellular network. The companion device is a local control and audio interface; it does not replace the Host as the phone placing the cellular call.</p><p>Your carrier may charge normally for calls, SMS, data, roaming and other usage under your plan and tariff. These charges are separate from BlueCall and are not included in its subscription. Check your plan with your carrier if you are unsure of the rates.</p>"
       },
       {
         "id": "proximity",
-        "title": "5. Devices must be together",
+        "title": "4. Devices must be together",
         "html": "<p>The Android Host and companion device must be in the same physical place and within supported local Bluetooth or Wi-Fi range while using the service. BlueCall is intended for nearby personal use; it is not a remote calling service or cloud call relay.</p>"
       },
       {
         "id": "compatibility",
-        "title": "6. Requirements and trial",
+        "title": "5. Requirements and trial",
         "html": "<p>An Android Host is required. Call and audio capabilities vary with phone model, Android version, carrier, permissions, helper configuration and local conditions. Some devices or carriers may not support every feature. Review setup and compatibility information and use the free trial to confirm the service works with your setup before paying. Do not rely on BlueCall for emergency calls; use your phone's native dialer and emergency service.</p>"
       },
       {
         "id": "price",
-        "title": "7. Subscription price and currency",
-        "html": "<p>The subscription pays for access to the BlueCall software service only. The reference price is USD $20 per year or USD $2 per month. In Egypt, the equivalent price is displayed in Egyptian pounds (EGP). In other supported countries, the site displays the applicable local currency. Converted prices are estimates; exchange rates and amounts can change. The price and currency confirmed in the purchase flow before payment govern your purchase. Carrier charges and device taxes or duties are separate. Any tax on the subscription itself is shown or handled as stated in the purchase flow.</p>"
+        "title": "6. Subscription price and currency",
+        "html": "<p>The subscription pays for access to the BlueCall software service only. The reference price is USD $20 per year or USD $2 per month. In Egypt, the equivalent price is displayed in Egyptian pounds (EGP). In other supported countries, the site displays the applicable local currency. Converted prices are estimates; exchange rates and amounts can change. The final amount and currency confirmed before payment govern your purchase. Carrier charges under your plan are separate.</p>"
       },
       {
         "id": "trial-refund",
-        "title": "8. Free trial, refunds and cancellation",
+        "title": "7. Free trial, refunds and cancellation",
         "html": "<p>The service includes a seven-day free trial to check that it works with your devices and setup. A paid subscription is activated after the trial only as described in the purchase flow. The <a href='refunds.html'>Refund and cancellation policy</a> explains how to request a refund within seven days after paid activation. If paid activation follows the trial immediately, that is normally seven free days plus seven paid days, or 14 days from the trial start.</p>"
       },
       {
+        "id": "device-dues",
+        "title": "8. Mobile-device registration and dues",
+        "html": "<p>Your Android Host must be your own phone, registered where required, with all applicable mobile-device taxes and duties paid. Each companion device remains subject to its own requirements. These dues are owed to the competent state authorities; BlueCall is not a substitute for registering a phone or paying its dues, and does not settle, waive or bypass them.</p>"
+      },
+      {
         "id": "rights",
-        "title": "9. Responsible use and your legal rights",
-        "html": "<p>You are responsible for using devices, SIMs and the service lawfully and for paying charges imposed by your carrier or by law. These terms do not make BlueCall a tax service and do not promise immunity from government requirements. Nothing here excludes or limits a consumer right or remedy that applicable law does not allow us to exclude or limit.</p><p>We aim to keep the service available, but connectivity, cellular service, device support and operating-system behavior are outside our full control. Features may be interrupted by your carrier, device, network or local conditions. These terms do not remove any responsibility that applicable law places on BarBar.</p>"
+        "title": "9. Service availability and your rights",
+        "html": "<p>Connectivity, cellular service, device support and operating-system behavior can affect availability. We remain responsible for obligations that applicable law places on us. Nothing in these terms excludes or limits a consumer right or remedy that cannot lawfully be excluded or limited.</p>"
       },
       {
         "id": "contact",
         "title": "10. Contact",
-        "html": "<p>Developer: BarBar. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },
   "refunds": {
     "eyebrow": "CANCELLATION & REFUNDS",
     "title": "Try it first. Know where you stand.",
-    "intro": "BlueCall Refund and Cancellation Policy · Developer: BarBar · Effective December 15, 2026",
+    "intro": "BlueCall Refund and Cancellation Policy · Developer: Ahmed Barbary · Effective December 15, 2026",
     "updated": "Updated December 15, 2026",
     "sections": [
       {
@@ -422,12 +437,12 @@
       {
         "id": "legal-rights",
         "title": "5. Rights required by law",
-        "html": "<p>This policy describes the refund offered by BarBar. It does not waive, restrict or replace any cancellation, refund or consumer right required by applicable law. Where the law gives you a longer period or stronger remedy, that right continues to apply.</p>"
+        "html": "<p>This policy describes the refund offered by Ahmed Barbary. It does not waive, restrict or replace any cancellation, refund or consumer right required by applicable law. Where the law gives you a longer period or stronger remedy, that right continues to apply.</p>"
       },
       {
         "id": "contact",
         "title": "6. Contact",
-        "html": "<p>Developer: BarBar. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },
@@ -435,7 +450,7 @@
     "eyebrow": "Host subscription",
     "title": "Try it first. Choose your plan.",
     "intro": "7 days free to test setup, calls and messages on your own devices. No card needed for the trial.",
-    "legalNote": "Use your own lawfully registered Android Host and SIM, with all applicable mobile-device taxes and fees paid. Both devices must be in the same place. Calls originate from the Android Host and carrier charges apply under your plan. BlueCall does not replace or waive mobile-device taxes.",
+    "legalNote": "Two SIMs in your everyday phone, and up to two more in your nearby Android Host. Keep the Host in your pocket after setup and use your main phone for its supported calls and messages. Normal carrier charges apply under your plan.",
     "noScript": "JavaScript is needed for country detection and currency estimates. USD reference prices remain visible below. This page has no checkout.",
     "countryLabel": "Your country",
     "chooseCountry": "Choose your country",
@@ -451,6 +466,6 @@
     "estimateLoading": "Loading the current exchange-rate estimate…",
     "referencePrices": "USD reference prices are shown. Choose your country or display currency for a local estimate.",
     "estimateUnavailable": "Local estimate unavailable. The reference price remains USD 2 monthly or USD 20 annually. Please try again later or contact support for the current local amount.",
-    "disclaimer": "Local amounts are estimates, not a payment quote. The final amount, payment currency, applicable taxes and any renewal terms must be disclosed before you pay. This page does not process a payment or activate a subscription. Normal carrier charges apply separately under your plan."
+    "disclaimer": "Local amounts are estimates, not a payment quote. The final amount, payment currency and any renewal terms must be disclosed before you pay. This page does not process a payment or activate a subscription. Normal carrier charges apply separately under your plan."
   }
 }

@@ -64,3 +64,25 @@ html[dir=rtl] .comparison-card-heading h3,html[dir=rtl] .comparison-entry h4{let
 /* Business contact stays quiet, readable and keyboard accessible. */
 .footer-contact{display:flex;flex-wrap:wrap;gap:6px 16px;margin-block-start:14px;font-size:.75rem;line-height:1.6;font-style:normal;color:var(--muted)}
 .footer-contact a{color:inherit}.footer-links{flex-wrap:wrap}
+
+/* The everyday setup: two SIMs on each of the user's two phones. */
+.four-sim-visual{height:auto;min-height:560px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-block:28px;gap:25px;max-width:100%}
+.four-sim-total{font-size:1rem;font-weight:650;text-align:center;color:var(--text);padding-block-end:8px}
+.four-sim-phones{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);align-items:center;gap:15px;width:100%;max-width:470px}
+.four-sim-device{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;gap:5px}
+.four-sim-device>.diagram-phone{width:140px;height:250px;border-radius:27px;margin-block-end:14px}
+.four-sim-device .brand-mark{width:62px;height:56px;margin:0}
+.four-sim-device>strong{font-size:.95rem;line-height:1.5}
+.four-sim-device>span{font-size:.8rem;line-height:1.6;color:var(--muted)}
+.four-sim-plus{font-size:2rem;font-weight:350;color:var(--muted);text-align:center;padding-block-end:70px}
+.four-sim-pair{display:flex;gap:9px;margin-block-start:20px;color:#006b7a}
+.four-sim-pair>span{display:flex;align-items:center;gap:2px;font-size:.75rem;font-weight:650}
+.four-sim-pair .icon{width:18px;height:20px}.host-silhouette .four-sim-pair{color:#00e5ff}
+.four-sim-pocket{font-size:.875rem;text-align:center;color:var(--muted);max-width:390px;margin:0}
+.four-sim-visual .diagram-transport{position:static;transform:none;white-space:normal;text-align:center;justify-content:center;font-size:.75rem}
+.four-sim-visual figcaption{position:static;inset:auto;font-size:.75rem;color:var(--muted);text-align:center;line-height:1.7;max-width:450px}
+.developer-section{border-block-start:1px solid var(--line);padding-block:64px}
+.developer-layout{display:grid;grid-template-columns:1fr 2fr;gap:35px}.developer-layout .eyebrow{margin:6px 0}
+.developer-layout h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.3}.developer-layout p:not(.eyebrow){color:var(--muted);max-width:680px;margin:0}
+@media(max-width:760px){.four-sim-visual{min-height:0;padding-block:32px;gap:24px}.four-sim-phones{gap:7px;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)}.four-sim-device>.diagram-phone{width:112px;height:206px}.four-sim-device>strong{font-size:.875rem}.four-sim-device>span{font-size:.75rem}.developer-layout{grid-template-columns:1fr;gap:18px}.developer-section{padding-block:44px}}
+@media(max-width:360px){.four-sim-device>.diagram-phone{width:94px;height:178px}.four-sim-device .brand-mark{width:48px;height:44px}.four-sim-pair{gap:4px;margin-block-start:14px}.four-sim-pair .icon{width:15px}.four-sim-visual{gap:20px}.four-sim-device .diagram-call{margin-top:12px}}

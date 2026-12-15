@@ -37,21 +37,23 @@
     "build": "Derleme",
     "verify": "İndirdiğiniz dosyayı doğrulayın",
     "supportText": "Host telefonunuzun modelini, Android sürümünü, istemcinin işletim sistemi ve uygulama sürümlerini, seçtiğiniz yardımcıyı ve hata mesajını eksiksiz paylaşın. Ekran görüntülerinden telefon numaralarını, mesaj içeriklerini, eşleştirme QR kodlarını, hata ayıklama kodlarını ve parolaları kaldırın.",
-    "footer": "SIM'iniz. Cihazlarınız. Bağlantınız.",
-    "footerNote": "BarBar tarafından geliştirilmiştir. Operatör ücretleri ve cihaz kısıtlamaları geçerlidir.",
-    "rights": "© 2026 BarBar · BlueCall",
+    "footer": "SIM kartlarınız. Cihazlarınız. Bağlantınız.",
+    "footerNote": "Ahmed Barbary · Bağımsız serbest yazılım geliştiricisi. Operatör ücretleri ve cihaz kısıtlamaları geçerlidir.",
+    "rights": "© 2026 Ahmed Barbary · BlueCall",
     "system": "Sistem görünümü",
     "languageError": "Dil yüklenemedi. Lütfen tekrar deneyin.",
-    "diagramNote": "Arama sesini aynı anda yalnızca bir istemci kontrol eder."
+    "diagramNote": "Arama sesini aynı anda yalnızca bir istemci kontrol eder.",
+    "developerTitle": "Ahmed Barbary",
+    "developerBio": "BlueCall’ın bağımsız serbest yazılım geliştiricisi."
   },
   "home": {
     "eyebrow": "7 günlük ücretsiz deneme",
     "trialNote": "Kart gerekmez.",
-    "title": "Tek SIM.\nDaha çok imkân.",
-    "intro": "İkinci Android telefonunuzdaki SIM’i iPhone, Android telefon veya Windows bilgisayarınızdan kullanın. Şifreli yerel Bluetooth veya Wi-Fi bağlantısıyla arama yapın, SMS gönderin ve alın.",
+    "title": "Dört SIM’e kadar.\nElinizde tek telefon.",
+    "intro": "Ana telefonunuzda iki SIM bulundurun ve ikinci Android telefonunuzdaki iki SIM’e daha BlueCall üzerinden erişin. Kurulumdan sonra ikinci telefonunuzu yakında, cebinizde tutun; desteklenen aramalarını ve SMS’lerini kullanmayı tercih ettiğiniz telefondan yönetin.",
     "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
     "host": "Android Host",
-    "hostSub": "SIM'iniz burada kalır",
+    "hostSub": "Ek SIM kartlarınız burada kalır",
     "client": "Ana cihazınız",
     "clientSub": "iPhone · Android · Windows",
     "link": "Şifreli yerel bağlantı",
@@ -69,19 +71,19 @@
     "call": "Ara",
     "howLabel": "KONTROLÜ SİZDE OLAN BAĞLANTI",
     "howTitle": "İki cihaz.\nTek, kolay bağlantı.",
-    "howIntro": "Android Host'u bir kez hazırlayın. Ardından her gün kullandığınız cihazı bağlayın.",
+    "howIntro": "Ana telefonunuzda iki hat, yakındaki Android Host’ta iki hat daha. Bir kez kurun, ardından günlük telefonunuz elinizde kalsın.",
     "steps": [
       [
-        "SIM telefonunuzu hazırlayın",
-        "BlueCall Host'u yükleyin, erişimi etkinleştirin, izinleri ve arama sesi yardımcısının kurulumunu tamamlayın."
+        "İkinci telefonunuzu hazırlayın",
+        "Uyumlu çift SIM’li Android Host’a iki SIM’e kadar takın. BlueCall Host’u yükleyin, erişimi etkinleştirin, izinleri ve arama sesi yardımcısının kurulumunu tamamlayın."
       ],
       [
-        "Size özel eşleştirme yapın",
-        "iPhone veya Android'de istemciye özel Host QR kodunu tarayın. Windows için ayrı, kısa süre geçerli bir kod kullanılır."
+        "Ana telefonunuzu bağlayın",
+        "iPhone veya Android’inizi Host’un istemciye özel QR koduyla eşleştirin. Ana telefonun kendi SIM’leri, normal telefon ve mesaj uygulamalarında çalışmaya devam eder."
       ],
       [
-        "Alıştığınız rahatlıkla kullanın",
-        "Host SIM’iniz üzerinden arama yapın ve gelen aramaları yanıtlayın; SMS gönderin ve gelen mesajları doğrudan yardımcı cihazınızdan okuyun."
+        "Host cebinizde kalsın",
+        "Ana telefonunuzdaki BlueCall ile Host’un iki SIM’inden desteklenen aramaları ve mesajları yönetin. İki telefonu da yakınınızda tutun; Windows da eşlikçi cihaz olarak bağlanabilir."
       ]
     ],
     "featuresLabel": "GÜNLÜK KULLANIM İÇİN TASARLANDI",
@@ -143,6 +145,10 @@
     "faqLabel": "BAĞLANMADAN ÖNCE",
     "faqTitle": "Aklınızdaki sorulara\naçık yanıtlar.",
     "faq": [
+      [
+        "2 + 2 SIM düzeni nasıl çalışır?",
+        "İki uyumlu çift SIM’li telefonla, ana telefonunuzun iki hattını normal arama ve mesaj uygulamalarından kullanırken ikinci Android Host’un iki hattına BlueCall üzerinden erişin. Kurulumdan sonra Host yakında, cebinizde kalabilir. Her telefonda iki hat da etkin olmalıdır; arama kullanılabilirliği telefonlara ve operatörlere bağlıdır."
+      ],
       [
         "Aramalarım bulut üzerinden mi geçiyor?",
         "Hayır. Arama denetimi ve ses, cihazlarınız arasındaki kimliği doğrulanmış yerel bağlantıyı kullanır. Android Host; oturum açma, etkinleştirme ve düzenli erişim kontrolleri için ayrıca internete ihtiyaç duyar. Normal operatör ücretleri geçerlidir."
@@ -212,12 +218,21 @@
         }
       ],
       "note": "Adaptörlerin özellikleri modele göre değişir. BlueCall, uyumlu bir Host ve yetkilendirilmiş ses yardımcısı gerektirir; HD ses, 5G, VoLTE, çekim ve yedek bağlantı telefona, operatöre ve mevcut bağlantıya bağlıdır. Bluetooth tek başına da kullanılabilir."
-    }
+    },
+    "twoPlusTwoNote": "2 + 2 düzeni, her birinde iki etkin hat bulunan iki uyumlu telefon gerektirir. Ana telefonunuzun hatları normal uygulamalarını kullanır; BlueCall, Host’un hatlarını kontrol eder. Hat ve arama kullanılabilirliği cihazlara, SIM yapılandırmasına ve operatörlere bağlıdır.",
+    "aboutLabel": "GELİŞTİRİCİ HAKKINDA",
+    "aboutTitle": "Ahmed Barbary ile tanışın.",
+    "aboutText": "BlueCall, kendi telefonlarınızı ve SIM kartlarınızı daha rahat kullanabilmeniz için bağımsız serbest yazılım geliştiricisi Ahmed Barbary tarafından geliştirilmiştir. Günlük telefonunuz elinizde, ikinci Android telefonunuz yakınınızda kalsın.",
+    "primaryPhone": "Ana telefonunuz",
+    "nativeSims": "2 SIM · normal aramalar",
+    "hostSims": "2 SIM · BlueCall üzerinden",
+    "fourSimTotal": "İki telefonda toplam 4 SIM’e kadar",
+    "pocketNote": "Kurulumdan sonra ikinci Android telefonunuzu yakında, cebinizde tutun."
   },
   "setup": {
     "title": "İyi bir bağlantı\nburada başlar.",
     "eyebrow": "EKSİKSİZ KURULUM REHBERİ",
-    "intro": "BlueCall Yardımcı Host Kurulumu · Android için BlueCall Host · Geliştirici: BarBar",
+    "intro": "BlueCall Yardımcı Host Kurulumu · Android için BlueCall Host · Geliştirici: Ahmed Barbary",
     "summary": "iPhone'unuz, ayrı bir Android Host'taki SIM'i kullanır. Android izinleri ve arama denetiminin YANI SIRA yetkilendirilmiş bir ses yardımcısını da hazırlayın: yalnızca eşleştirme yapmak arama sesinin çalıştığı anlamına gelmez. iPhone istemcisi BlueCall hesabı gerektirmez; Host için oturum açılması, etkin bir deneme veya abonelik ve internet üzerinden etkinleştirme kontrolleri gerekir.",
     "sections": [
       {
@@ -275,7 +290,7 @@
   "privacy": {
     "eyebrow": "GİZLİLİK HAKKINDA",
     "title": "Bağlantınız.\nBilgileriniz.",
-    "intro": "BlueCall Gizlilik Politikası · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
+    "intro": "BlueCall Gizlilik Politikası · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 15 Aralık 2026",
     "sections": [
       {
         "id": "scope",
@@ -285,7 +300,7 @@
       {
         "id": "ios-privacy",
         "title": "2. iOS İstemcisi — Veri Toplanmaz",
-        "html": "<p>BarBar, iOS İstemcisinin normal kullanımı sırasında kişisel veri toplamaz. iOS İstemcisi çevrimiçi BlueCall hesabı gerektirmez, reklam veya analiz SDK'ları içermez ve uygulamalar arası takip tanımlayıcıları kullanmaz. Arama denetimi, canlı ses, DTMF, eşleştirme bilgileri ve yardımcı cihaza ait üst veriler, geliştiricinin işlettiği bir bulut ses aktarım hizmeti yerine kimliği doğrulanmış, şifreli yerel bağlantı üzerinden iletilir.</p><p>iOS İstemcisi aramaları kaydetmez, arşivlemez veya yazıya dökmez. Canlı ses, görüşme sırasında geçici bellekte işlenir ve ardından silinir. İsteğe bağlı yerel mesajlar, arama geçmişi ve kişi önbellekleri siz temizleyene kadar cihazda kalabilir.</p>"
+        "html": "<p>Ahmed Barbary, iOS İstemcisinin normal kullanımı sırasında kişisel veri toplamaz. iOS İstemcisi çevrimiçi BlueCall hesabı gerektirmez, reklam veya analiz SDK'ları içermez ve uygulamalar arası takip tanımlayıcıları kullanmaz. Arama denetimi, canlı ses, DTMF, eşleştirme bilgileri ve yardımcı cihaza ait üst veriler, geliştiricinin işlettiği bir bulut ses aktarım hizmeti yerine kimliği doğrulanmış, şifreli yerel bağlantı üzerinden iletilir.</p><p>iOS İstemcisi aramaları kaydetmez, arşivlemez veya yazıya dökmez. Canlı ses, görüşme sırasında geçici bellekte işlenir ve ardından silinir. İsteğe bağlı yerel mesajlar, arama geçmişi ve kişi önbellekleri siz temizleyene kadar cihazda kalabilir.</p>"
       },
       {
         "id": "permissions",
@@ -295,7 +310,7 @@
       {
         "id": "storage",
         "title": "4. Yerel depolama ve güvenlik",
-        "html": "<p>Eşleştirme anahtarları, iOS Anahtar Zinciri veya Android'in güvenli uygulama depolaması gibi korumalı alanlar kullanılarak cihazlarınızda oluşturulur ve saklanır. Yerel oturumlar BLE ve Wi-Fi üzerinden karşılıklı kimlik doğrulaması ve şifreli aktarım kullanır. İsteğe bağlı SMS'ler, arama geçmişi ve kişiler eşleştirilmiş Host'unuzla paylaşılır; İstemcinin yerel veritabanında veya önbelleğinde saklanabilir. BarBar sunucularına otomatik olarak yüklenmezler.</p><p>Cihazlarınızı koruyun ve eşleştirme QR kodlarını gizli tutun. Yerel şifreleme, kilidi açık veya güvenliği ihlal edilmiş bir cihazda zaten görülebilen bilgileri korumaz.</p>"
+        "html": "<p>Eşleştirme anahtarları, iOS Anahtar Zinciri veya Android'in güvenli uygulama depolaması gibi korumalı alanlar kullanılarak cihazlarınızda oluşturulur ve saklanır. Yerel oturumlar BLE ve Wi-Fi üzerinden karşılıklı kimlik doğrulaması ve şifreli aktarım kullanır. İsteğe bağlı SMS'ler, arama geçmişi ve kişiler eşleştirilmiş Host'unuzla paylaşılır; İstemcinin yerel veritabanında veya önbelleğinde saklanabilir. Ahmed Barbary sunucularına otomatik olarak yüklenmezler.</p><p>Cihazlarınızı koruyun ve eşleştirme QR kodlarını gizli tutun. Yerel şifreleme, kilidi açık veya güvenliği ihlal edilmiş bir cihazda zaten görülebilen bilgileri korumaz.</p>"
       },
       {
         "id": "android-privacy",
@@ -310,7 +325,7 @@
       {
         "id": "diagnostics",
         "title": "7. Göndermeyi seçtiğiniz tanılama bilgileri ve destek",
-        "html": "<p>İstemciler, bağlantı durumu ve ses performansı için kapsamı sınırlı yerel teknik sayaçlar tutar. Bu tanılama bilgilerini BarBar'a otomatik olarak göndermezler. Bir destek raporu dışa aktarırsanız veya bize e-posta gönderirseniz, göndermeyi seçtiğiniz bilgiler ve e-posta adresiniz destek ekibine ulaşır. Arama sesi, anahtarlar, eşleştirme kodları, telefon numaraları, mesaj içerikleri veya kişi listeleri eklemekten kaçının. <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine yazarak destek yazışmalarınızın silinmesini isteyebilirsiniz.</p>"
+        "html": "<p>İstemciler, bağlantı durumu ve ses performansı için kapsamı sınırlı yerel teknik sayaçlar tutar. Bu tanılama bilgilerini Ahmed Barbary'a otomatik olarak göndermezler. Bir destek raporu dışa aktarırsanız veya bize e-posta gönderirseniz, göndermeyi seçtiğiniz bilgiler ve e-posta adresiniz destek ekibine ulaşır. Arama sesi, anahtarlar, eşleştirme kodları, telefon numaraları, mesaj içerikleri veya kişi listeleri eklemekten kaçının. <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine yazarak destek yazışmalarınızın silinmesini isteyebilirsiniz.</p>"
       },
       {
         "id": "deletion",
@@ -330,7 +345,7 @@
       {
         "id": "contact",
         "title": "11. İletişim",
-        "html": "<p>Geliştirici: BarBar. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine e-posta gönderin.</p>"
+        "html": "<p>Geliştirici: Ahmed Barbary. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine e-posta gönderin.</p>"
       }
     ],
     "updated": "Güncelleme: 15 Aralık 2026"
@@ -338,65 +353,65 @@
   "terms": {
     "eyebrow": "HİZMET KOŞULLARI",
     "title": "BlueCall kullanım koşulları",
-    "intro": "BlueCall Hizmet Koşulları · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
+    "intro": "BlueCall Hizmet Koşulları · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 15 Aralık 2026",
     "updated": "Güncelleme: 15 Aralık 2026",
     "sections": [
       {
         "id": "purpose",
         "title": "1. BlueCall'ı kim sunar?",
-        "html": "<p>BlueCall, BarBar tarafından geliştirilen bir yazılımdır. Kendi yakınınızdaki cihazları bağlayarak eşlikçi cihazın desteklenen arama ve mesajları Android Host üzerinden yönetmesini sağlar. BlueCall bir mobil operatör değildir; SIM veya hücresel hizmet sunmaz ve cihaz vergisi ya da harcını sizin adınıza ödemez.</p>"
-      },
-      {
-        "id": "device-dues",
-        "title": "2. İthal telefon vergileri, gümrük ve cihaz kaydı",
-        "html": "<p>BlueCall; telefon kaydının veya yasaların gerektirdiği gümrük vergisi, cihaz vergisi, kayıt ücreti ya da başka bir tutarın ödenmesinin yerine geçmez. Bu yükümlülükler yetkili devlet makamlarına karşıdır. Hizmet bunlardan muafiyet sağlamaz, tutarları düşürmez, ödemez veya bunları aşmanıza yardımcı olmaz. Mısır'daki ithal telefon kaydı ve borçlar için resmi <a href='https://www.telephony.gov.eg/'>Telephony hizmetine</a> bakın. BlueCall bu hizmete bağlı değildir ve vergi ödeme doğrulaması vermez.</p><p>Android Host size ait olmalı, yasal olarak kullanılabilmeli, gerekli kaydı tamamlanmış ve geçerli tüm vergi ve harçları ödenmiş olmalıdır. Her eşlikçi cihaz için ayrı yasal gerekliliklere de uymalısınız. Host için ödeme yapılması başka cihaza uygulanan yükümlülüğü karşılamaz veya kaldırmaz.</p>"
+        "html": "<p>BlueCall, bağımsız serbest yazılım geliştiricisi Ahmed Barbary tarafından geliştirilmiştir. Kendi yakınınızdaki cihazları bağlayarak eşlikçi cihazın desteklenen arama ve mesajları Android Host üzerinden yönetmesini sağlar. BlueCall bir yazılımdır, mobil operatör değildir; kendi telefonlarınızı, SIM kartlarınızı ve operatör hizmetinizi kullanırsınız.</p>"
       },
       {
         "id": "devices-sim",
-        "title": "3. Cihazlarınız ve SIM kartınız",
+        "title": "2. Cihazlarınız ve SIM kartınız",
         "html": "<p>Kendi cihazlarınızı ve adınıza kayıtlı kendi SIM kartınızı kullanın. SIM'i mevzuata ve operatör sözleşmenize uygun kullanın. Cihazlarınızı, hesaplarınızı ve bunlar üzerinden izin verdiğiniz işlemleri güvenceye almaktan siz sorumlusunuz. Hizmeti yasa dışı iletişim, kimliğe bürünme veya yetkisiz telekomünikasyon satışı için kullanmayın.</p>"
       },
       {
         "id": "cellular-calls",
-        "title": "4. Aramalar Android Host'tan yapılır",
+        "title": "3. Aramalar Android Host'tan yapılır",
         "html": "<p>BlueCall üzerinden başlatılan hücresel arama, telefondaki SIM kart ve operatörünüzün şebekesi kullanılarak Android Host tarafından yapılır. Eşlikçi cihaz yerel kontrol ve ses arayüzüdür; aramayı yapan telefon olarak Host'un yerini almaz.</p><p>Operatörünüz tarifeniz kapsamında arama, SMS, veri, dolaşım ve diğer kullanımlar için normal ücretleri alabilir. Bunlar BlueCall aboneliğinden ayrıdır ve dahil değildir. Emin değilseniz ücretleri operatörünüzden öğrenin.</p>"
       },
       {
         "id": "proximity",
-        "title": "5. Cihazlar aynı yerde olmalıdır",
+        "title": "4. Cihazlar aynı yerde olmalıdır",
         "html": "<p>Hizmeti kullanırken Android Host ve eşlikçi cihaz aynı fiziksel yerde ve desteklenen yerel Bluetooth veya Wi-Fi menzilinde olmalıdır. BlueCall yakındaki kişisel kullanım içindir; uzaktan arama hizmeti veya bulut arama aktarımı değildir.</p>"
       },
       {
         "id": "compatibility",
-        "title": "6. Gereksinimler ve deneme süresi",
+        "title": "5. Gereksinimler ve deneme süresi",
         "html": "<p>Android Host gerekir. Arama ve ses özellikleri telefon modeline, Android sürümüne, operatöre, izinlere, yardımcı yapılandırmasına ve yerel koşullara göre değişir. Bazı cihazlar tüm özellikleri desteklemeyebilir. Ödeme öncesinde kurulum ve uyumluluk bilgilerini inceleyin ve ücretsiz denemede hizmetin çalıştığını doğrulayın. Acil aramalar için BlueCall'a güvenmeyin; telefonun kendi arama uygulamasını ve acil hizmeti kullanın.</p>"
       },
       {
         "id": "price",
-        "title": "7. Abonelik fiyatı ve para birimi",
-        "html": "<p>Abonelik yalnızca BlueCall yazılım hizmetine erişim içindir. Referans fiyat yıllık 20 ABD doları veya aylık 2 ABD doları karşılığıdır. Mısır'da karşılığı Mısır poundu (EGP) olarak gösterilir. Diğer desteklenen ülkelerde site yerel para birimini gösterir. Dönüştürülen fiyatlar tahminidir; kur ve tutarlar değişebilir. Satın alım için ödeme onayından önce doğrulanan fiyat ve para birimi geçerlidir. Operatör ücretleri ve cihaz vergileri/gümrük harçları ayrıdır. Aboneliğe uygulanan vergiler satın alma akışında belirtildiği şekilde gösterilir veya tahsil edilir.</p>"
+        "title": "6. Abonelik fiyatı ve para birimi",
+        "html": "<p>Abonelik yalnızca BlueCall yazılım hizmetine erişim içindir. Referans fiyat yıllık 20 ABD doları veya aylık 2 ABD doları karşılığıdır. Mısır’da karşılığı Mısır poundu (EGP) olarak gösterilir. Diğer desteklenen ülkelerde site yerel para birimini gösterir. Dönüştürülen fiyatlar tahminidir; kur ve tutarlar değişebilir. Satın alım için ödeme onayından önce doğrulanan nihai tutar ve para birimi geçerlidir. Tarifenize göre operatör ücretleri ayrıdır.</p>"
       },
       {
         "id": "trial-refund",
-        "title": "8. Ücretsiz deneme, iade ve iptal",
+        "title": "7. Ücretsiz deneme, iade ve iptal",
         "html": "<p>Hizmet, cihaz ve kurulumunuzda çalıştığını kontrol etmek için yedi gün ücretsiz deneme sunar. Ücretli abonelik deneme sonrasında yalnızca satın alma akışında açıklanan şekilde etkinleştirilir. Ücretli etkinleştirmeden sonraki yedi günde iade talebi <a href='refunds.html'>İade ve iptal politikasında</a> açıklanır. Etkinleştirme denemenin hemen ardından yapılırsa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün.</p>"
       },
       {
+        "id": "device-dues",
+        "title": "8. Telefon kaydı ve yükümlülükleri",
+        "html": "<p>Android Host size ait olmalı, gerekli kaydı tamamlanmış ve geçerli tüm telefon vergileri ile harçları ödenmiş olmalıdır. Her eşlikçi cihazın kendi gereklilikleri de geçerliliğini korur. Bu tutarlar yetkili devlet makamlarına ödenir; BlueCall telefon kaydının veya borçlarının ödenmesinin yerine geçmez, bunları ödemez, kaldırmaz veya aşma yolu sağlamaz.</p>"
+      },
+      {
         "id": "rights",
-        "title": "9. Sorumlu kullanım ve yasal haklar",
-        "html": "<p>Cihazları, SIM kartları ve hizmeti yasalara uygun kullanmaktan ve operatör veya hukuk kaynaklı ücretleri ödemekten siz sorumlusunuz. Bu koşullar BlueCall'ı vergi hizmeti yapmaz ve devlet gerekliliklerinden muafiyet sağlamaz. Hiçbir hüküm, hukukun hariç tutmamıza veya sınırlamamıza izin vermediği tüketici haklarını ortadan kaldırmaz ya da sınırlamaz.</p><p>Hizmeti sunmaya çalışırız; ancak bağlantı, hücresel hizmet, cihaz desteği ve işletim sistemi davranışı tamamen kontrolümüzde değildir. Özellikler operatör, cihaz, ağ veya yerel koşullar nedeniyle kesilebilir. Bu koşullar BarBar'ın yasal sorumluluklarını kaldırmaz.</p>"
+        "title": "9. Hizmet kullanılabilirliği ve haklarınız",
+        "html": "<p>Bağlantı, hücresel hizmet, cihaz desteği ve işletim sistemi davranışı hizmetin kullanılabilirliğini etkileyebilir. Hukukun bize yüklediği sorumluluklar devam eder. Hiçbir hüküm, hukukun hariç tutmamıza veya sınırlamamıza izin vermediği tüketici haklarını ortadan kaldırmaz ya da sınırlamaz.</p>"
       },
       {
         "id": "contact",
         "title": "10. İletişim",
-        "html": "<p>Geliştirici: BarBar. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+        "html": "<p>Geliştirici: Ahmed Barbary. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]
   },
   "refunds": {
     "eyebrow": "İPTAL VE İADE",
     "title": "Önce deneyin, haklarınızı bilin",
-    "intro": "BlueCall İade ve İptal Politikası · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
+    "intro": "BlueCall İade ve İptal Politikası · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 15 Aralık 2026",
     "updated": "Güncelleme: 15 Aralık 2026",
     "sections": [
       {
@@ -422,12 +437,12 @@
       {
         "id": "legal-rights",
         "title": "5. Yasaların gerektirdiği haklar",
-        "html": "<p>Bu politika BarBar'ın sunduğu iadeyi açıklar. Yürürlükteki hukukun tanıdığı iptal, iade veya tüketici haklarından feragat etmez, bunları kısıtlamaz ya da onların yerine geçmez. Hukuk daha uzun bir süre veya daha güçlü bir çözüm sağlıyorsa hakkınız devam eder.</p>"
+        "html": "<p>Bu politika Ahmed Barbary'ın sunduğu iadeyi açıklar. Yürürlükteki hukukun tanıdığı iptal, iade veya tüketici haklarından feragat etmez, bunları kısıtlamaz ya da onların yerine geçmez. Hukuk daha uzun bir süre veya daha güçlü bir çözüm sağlıyorsa hakkınız devam eder.</p>"
       },
       {
         "id": "contact",
         "title": "6. İletişim",
-        "html": "<p>Geliştirici: BarBar. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+        "html": "<p>Geliştirici: Ahmed Barbary. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]
   },
@@ -435,7 +450,7 @@
     "eyebrow": "Host aboneliği",
     "title": "Önce deneyin. Sonra planınızı seçin.",
     "intro": "Kurulumu, aramaları ve mesajları kendi cihazlarınızda test etmek için 7 gün ücretsiz. Deneme için ödeme kartı gerekmez.",
-    "legalNote": "Yasal olarak kayıtlı, size ait Android Host ve SIM kullanın; geçerli tüm cihaz vergileri ve ücretleri ödenmiş olmalıdır. Her iki cihaz aynı yerde bulunmalıdır. Aramalar Android Host üzerinden yapılır ve operatörünüz tarifenize göre ücretlendirir. BlueCall cihaz vergilerinin yerine geçmez veya vergi muafiyeti sağlamaz.",
+    "legalNote": "Günlük telefonunuzda iki SIM, yakındaki Android Host’unuzda iki SIM’e kadar daha. Kurulumdan sonra Host cebinizde kalsın; desteklenen arama ve mesajlarını ana telefonunuzdan kullanın. Tarifenize göre normal operatör ücretleri uygulanır.",
     "noScript": "Ülke tespiti ve para birimi tahminleri için JavaScript gerekir. ABD doları referans fiyatları aşağıda görünür. Bu sayfada ödeme işlemi yoktur.",
     "countryLabel": "Ülkeniz",
     "chooseCountry": "Ülkenizi seçin",
@@ -451,6 +466,6 @@
     "estimateLoading": "Güncel kur tahmini yükleniyor…",
     "referencePrices": "ABD doları referans fiyatları gösteriliyor. Yerel tahmin için ülkenizi veya para birimini seçin.",
     "estimateUnavailable": "Yerel fiyat tahmini kullanılamıyor. Referans fiyat aylık 2 veya yıllık 20 ABD dolarıdır. Daha sonra tekrar deneyin veya güncel yerel tutar için destekle iletişime geçin.",
-    "disclaimer": "Yerel tutarlar tahminidir; kesin ödeme teklifi değildir. Ödemeden önce nihai tutar, ödeme para birimi, geçerli vergiler ve yenileme koşulları açıklanmalıdır. Bu sayfa ödeme işlemez veya abonelik etkinleştirmez. Operatörünüzün normal ücretleri tarifenize göre ayrıca uygulanır."
+    "disclaimer": "Yerel tutarlar tahminidir; kesin ödeme teklifi değildir. Ödemeden önce nihai tutar, ödeme para birimi ve yenileme koşulları açıklanmalıdır. Bu sayfa ödeme işlemez veya abonelik etkinleştirmez. Operatörünüzün normal ücretleri tarifenize göre ayrıca uygulanır."
   }
 }

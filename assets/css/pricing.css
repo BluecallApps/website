@@ -7,7 +7,7 @@
 .pricing-controls select{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:48px;width:100%;min-width:0;font-size:.95rem;text-overflow:ellipsis}
 .pricing-controls>p{flex-basis:100%;margin:0;max-width:850px;font-size:.8rem;color:var(--muted)}
 .pricing-controls select:disabled{opacity:.7;cursor:default}
-.pricing-legal-note{font-size:.95rem;line-height:1.8;color:var(--text);max-width:1000px;border-inline-start:2px solid #008a9b;padding-inline-start:16px;margin-block-end:28px}
+.pricing-product-note{max-width:850px;font-size:1rem;line-height:1.8;color:var(--muted);margin-block:0 30px}
 .pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block-end:22px}
 .price-option{padding:32px;border:1px solid var(--line);border-radius:22px;background:var(--card);min-width:0;display:flex;align-items:flex-start;flex-direction:column}
 .price-option-featured{background:var(--surface);border-color:#008a9b}
