@@ -356,8 +356,8 @@
   "terms": {
     "eyebrow": "HİZMET KOŞULLARI",
     "title": "BlueCall kullanım koşulları",
-    "intro": "BlueCall Hizmet Koşulları · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 15 Aralık 2026",
-    "updated": "Güncelleme: 15 Aralık 2026",
+    "intro": "BlueCall Hizmet Koşulları · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 16 Aralık 2026",
+    "updated": "Güncelleme: 16 Aralık 2026",
     "sections": [
       {
         "id": "purpose",
@@ -392,7 +392,7 @@
       {
         "id": "trial-refund",
         "title": "7. Ücretsiz deneme, iade ve iptal",
-        "html": "<p>Hizmet, cihaz ve kurulumunuzda çalıştığını kontrol etmek için yedi gün ücretsiz deneme sunar. Ücretli abonelik deneme sonrasında yalnızca satın alma akışında açıklanan şekilde etkinleştirilir. Ücretli etkinleştirmeden sonraki yedi günde iade talebi <a href='refunds.html'>İade ve iptal politikasında</a> açıklanır. Etkinleştirme denemenin hemen ardından yapılırsa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün.</p>"
+        "html": "<p>Hizmet, cihaz ve kurulumunuzda çalıştığını kontrol etmek için yedi gün ücretsiz deneme sunar. Ücretli abonelik deneme sonrasında yalnızca satın alma akışında açıklanan şekilde etkinleştirilir. Ücretli etkinleştirmeden sonraki yedi günde iade talebi <a href='refunds.html'>İade ve iptal politikasında</a> açıklanır. Etkinleştirme denemenin hemen ardından yapılırsa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün.</p><p>Sunulan bu iade, yalnızca hukukun izin verdiği ölçüde <a href='refunds.html#refund-exclusions'>erişimin askıya alınması, ihlaller ve iade istisnalarına</a> tabidir. Emredici hukuktan doğan haklarınız saklıdır.</p>"
       },
       {
         "id": "device-dues",
@@ -400,13 +400,18 @@
         "html": "<p>Android Host size ait olmalı, gerekli kaydı tamamlanmış ve geçerli tüm telefon vergileri ile harçları ödenmiş olmalıdır. Her eşlikçi cihazın kendi gereklilikleri de geçerliliğini korur. Bu tutarlar yetkili devlet makamlarına ödenir; BlueCall telefon kaydının veya borçlarının ödenmesinin yerine geçmez, bunları ödemez, kaldırmaz veya aşma yolu sağlamaz.</p>"
       },
       {
+        "id": "suspension",
+        "title": "9. Erişimin reddi, askıya alınması ve sonlandırılması",
+        "html": "<p>Yürürlükteki hukukun izin verdiği ölçüde, geliştirici Ahmed Barbary kendi takdirine bağlı olarak herhangi bir kişinin hizmete erişimini herhangi bir nedenle, gerekçe açıklayarak veya açıklamaksızın reddedebilir, kısıtlayabilir, askıya alabilir ya da sonlandırabilir. Kanunen zorunlu bildirimler ve diğer yükümlülükler saklıdır.</p><p>Bu nedenlere dolandırıcılık veya dolandırıcılık girişimi; sistemi hackleme, koruma ya da lisanslama sistemini kırma veya aşma; mükerrer hesaplar veya cihaz tanımlayıcılarının kullanılması dahil abonelik, deneme ya da ücretli erişim süresini değiştirme veya bu süreleri hileyle uzatma; yetkisiz erişim; hukuka aykırı kullanım veya kendi yakın cihazlarınız arasındaki kişisel kullanım amacı dışında kullanım; yetkili bir makamın hukuken bağlayıcı talep veya emrinin yerine getirilmesi dahildir.</p><p>Ödenmiş tutarlara etkisi için <a href='refunds.html#refund-exclusions'>iade istisnalarına</a> bakın. Kararın gözden geçirilmesini istemek için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazabilirsiniz; bu talep yasal başvuru yollarınızı sınırlamaz.</p>"
+      },
+      {
         "id": "rights",
-        "title": "9. Hizmet kullanılabilirliği ve haklarınız",
+        "title": "10. Hizmet kullanılabilirliği ve haklarınız",
         "html": "<p>Bağlantı, hücresel hizmet, cihaz desteği ve işletim sistemi davranışı hizmetin kullanılabilirliğini etkileyebilir. Hukukun bize yüklediği sorumluluklar devam eder. Hiçbir hüküm, hukukun hariç tutmamıza veya sınırlamamıza izin vermediği tüketici haklarını ortadan kaldırmaz ya da sınırlamaz.</p>"
       },
       {
         "id": "contact",
-        "title": "10. İletişim",
+        "title": "11. İletişim",
         "html": "<p>Geliştirici: Ahmed Barbary. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>+201555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]
@@ -414,8 +419,8 @@
   "refunds": {
     "eyebrow": "İPTAL VE İADE",
     "title": "Önce deneyin, haklarınızı bilin",
-    "intro": "BlueCall İade ve İptal Politikası · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 15 Aralık 2026",
-    "updated": "Güncelleme: 15 Aralık 2026",
+    "intro": "BlueCall İade ve İptal Politikası · Geliştirici: Ahmed Barbary · Yürürlük tarihi: 16 Aralık 2026",
+    "updated": "Güncelleme: 16 Aralık 2026",
     "sections": [
       {
         "id": "free-trial",
@@ -425,7 +430,7 @@
       {
         "id": "refund-window",
         "title": "2. Ücretli etkinleştirmeden sonraki yedi gün",
-        "html": "<p>Ücretli etkinleştirmeden sonraki yedi takvim günü içinde abonelik ücretinin tamamını iade isteyebilirsiniz. Süre, aboneliğin ücretli olarak etkinleştirildiği anda başlar. Etkinleştirme yedi günlük denemenin hemen ardından olursa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün. Etkinleştirme daha sonra yapılırsa yedi günlük süre gerçek etkinleştirme tarihinde başlar.</p><p>Ücretsiz deneme bir ödeme değildir ve deneme ücreti iade edilmez. Bu politika, zorunlu tüketici mevzuatının tanıdığı daha uzun süreleri veya başka hakları azaltmaz.</p>"
+        "html": "<p>Ücretli etkinleştirmeden sonraki yedi takvim günü içinde abonelik ücretinin tamamını iade isteyebilirsiniz. Süre, aboneliğin ücretli olarak etkinleştirildiği anda başlar. Etkinleştirme yedi günlük denemenin hemen ardından olursa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün. Etkinleştirme daha sonra yapılırsa yedi günlük süre gerçek etkinleştirme tarihinde başlar.</p><p>Ücretsiz deneme bir ödeme değildir ve deneme ücreti iade edilmez. Bu politika, zorunlu tüketici mevzuatının tanıdığı daha uzun süreleri veya başka hakları azaltmaz.</p><p>Geliştiricinin sunduğu bu iade için <a href='#refund-exclusions'>ihlaller, askıya alma ve iade istisnaları</a> yalnızca hukukun izin verdiği ölçüde uygulanır; emredici hukuktan doğan haklarınız saklıdır.</p>"
       },
       {
         "id": "how-to-request",
@@ -438,13 +443,18 @@
         "html": "<p>BlueCall dijital yazılım hizmetidir; değiştirilecek fiziksel bir ürün yoktur. Kurulum veya uyumluluk sorunu varsa Host modelini, Android sürümünü, eşlikçi platformu ve kısa sorun açıklamasını desteğe iletin. Sorunu gidermenize yardım edebiliriz; bu yardım hak ettiğiniz iadeyi veya zorunlu yasal hakkınızı sınırlamaz.</p>"
       },
       {
+        "id": "refund-exclusions",
+        "title": "5. Erişimin askıya alınması ve iade istisnaları",
+        "html": "<p><a href='terms.html#suspension'>Erişimin reddi, askıya alınması ve sonlandırılması koşullarında</a> belirtilen ihlaller, amacı dışında kullanım veya yetkili bir makamın hukuken bağlayıcı talep ya da emri nedeniyle erişimin askıya alınması veya sonlandırılması halinde, yalnızca yürürlükteki hukukun izin verdiği ölçüde geliştiricinin gönüllü olarak sunduğu iade uygulanmaz ve ödenmiş tutarlar iade edilmez.</p><p>Bu istisna, emredici hukukun gerektirdiği herhangi bir iade, geri ödeme veya tazminat hakkını ortadan kaldırmaz. Erişim hakkında verilen karar tek başına kanuni mali hakları sona erdirmez; kanunen zorunlu tüm yükümlülükler saklıdır.</p><p>Kararın veya iade uygunluğunuzun gözden geçirilmesini istemek için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazabilirsiniz. Bu talep yasal başvuru yollarınızı sınırlamaz.</p>"
+      },
+      {
         "id": "legal-rights",
-        "title": "5. Yasaların gerektirdiği haklar",
+        "title": "6. Yasaların gerektirdiği haklar",
         "html": "<p>Bu politika Ahmed Barbary'ın sunduğu iadeyi açıklar. Yürürlükteki hukukun tanıdığı iptal, iade veya tüketici haklarından feragat etmez, bunları kısıtlamaz ya da onların yerine geçmez. Hukuk daha uzun bir süre veya daha güçlü bir çözüm sağlıyorsa hakkınız devam eder.</p>"
       },
       {
         "id": "contact",
-        "title": "6. İletişim",
+        "title": "7. İletişim",
         "html": "<p>Geliştirici: Ahmed Barbary. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>+201555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
       }
     ]

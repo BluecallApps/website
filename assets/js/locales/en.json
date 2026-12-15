@@ -356,8 +356,8 @@
   "terms": {
     "eyebrow": "SERVICE TERMS",
     "title": "Clear terms for using BlueCall",
-    "intro": "BlueCall Service Terms · Developer: Ahmed Barbary · Effective December 15, 2026",
-    "updated": "Updated December 15, 2026",
+    "intro": "BlueCall Service Terms · Developer: Ahmed Barbary · Effective December 16, 2026",
+    "updated": "Updated December 16, 2026",
     "sections": [
       {
         "id": "purpose",
@@ -392,7 +392,7 @@
       {
         "id": "trial-refund",
         "title": "7. Free trial, refunds and cancellation",
-        "html": "<p>The service includes a seven-day free trial to check that it works with your devices and setup. A paid subscription is activated after the trial only as described in the purchase flow. The <a href='refunds.html'>Refund and cancellation policy</a> explains how to request a refund within seven days after paid activation. If paid activation follows the trial immediately, that is normally seven free days plus seven paid days, or 14 days from the trial start.</p>"
+        "html": "<p>The service includes a seven-day free trial to check that it works with your devices and setup. A paid subscription is activated after the trial only as described in the purchase flow. The <a href='refunds.html'>Refund and cancellation policy</a> explains how to request a refund within seven days after paid activation. If paid activation follows the trial immediately, that is normally seven free days plus seven paid days, or 14 days from the trial start.</p><p>The <a href='refunds.html#refund-exclusions'>suspension and misuse refund exclusions</a> apply to the developer-offered refund only where permitted by law; mandatory consumer rights remain.</p>"
       },
       {
         "id": "device-dues",
@@ -400,13 +400,18 @@
         "html": "<p>Your Android Host must be your own phone, registered where required, with all applicable mobile-device taxes and duties paid. Each companion device remains subject to its own requirements. These dues are owed to the competent state authorities; BlueCall is not a substitute for registering a phone or paying its dues, and does not settle, waive or bypass them.</p>"
       },
       {
+        "id": "suspension",
+        "title": "9. Suspension, termination and prohibited conduct",
+        "html": "<p>To the extent permitted by applicable law, the developer, Ahmed Barbary, reserves the right, at his discretion, to refuse, restrict, suspend or terminate any person's access to or use of BlueCall for any reason, with or without disclosing the reasons. This does not remove any notice, explanation or other obligation required by law.</p><p>Grounds include, without limitation:</p><ul><li>Fraud, attempted fraud, unauthorized access or misuse of accounts or payments.</li><li>Unauthorized attempts to hack, break, defeat or bypass software security, protection, activation or licensing controls.</li><li>Manipulating or circumventing subscription, payment or trial periods, including using accounts or device identities to obtain access beyond the authorized period.</li><li>Unlawful use, misuse or use outside BlueCall's intended purpose of personal use between your own nearby devices.</li><li>Compliance with a legally binding request or order from a competent authority.</li></ul><p>Where access ends for these violations, an authority's binding request or use outside the intended purpose, the <a href='refunds.html#refund-exclusions'>refund exclusions</a> apply only to the extent allowed by law. Any mandatory right to a refund, reimbursement or compensation remains. You may contact <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> to request review of a decision without limiting your legal remedies.</p>"
+      },
+      {
         "id": "rights",
-        "title": "9. Service availability and your rights",
+        "title": "10. Service availability and your rights",
         "html": "<p>Connectivity, cellular service, device support and operating-system behavior can affect availability. We remain responsible for obligations that applicable law places on us. Nothing in these terms excludes or limits a consumer right or remedy that cannot lawfully be excluded or limited.</p>"
       },
       {
         "id": "contact",
-        "title": "10. Contact",
+        "title": "11. Contact",
         "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
@@ -414,8 +419,8 @@
   "refunds": {
     "eyebrow": "CANCELLATION & REFUNDS",
     "title": "Try it first. Know where you stand.",
-    "intro": "BlueCall Refund and Cancellation Policy · Developer: Ahmed Barbary · Effective December 15, 2026",
-    "updated": "Updated December 15, 2026",
+    "intro": "BlueCall Refund and Cancellation Policy · Developer: Ahmed Barbary · Effective December 16, 2026",
+    "updated": "Updated December 16, 2026",
     "sections": [
       {
         "id": "free-trial",
@@ -425,7 +430,7 @@
       {
         "id": "refund-window",
         "title": "2. Seven days after paid activation",
-        "html": "<p>You may request a full refund of the subscription payment within seven calendar days after paid activation. The period starts when the paid subscription is activated. If activation follows the seven-day free trial immediately, the usual combined period is 14 days from the trial start: seven free days followed by seven paid days. If activation occurs later, the seven-day refund period runs from the actual paid activation date.</p><p>The free trial itself is not a payment, so there is no trial fee to refund. This policy does not reduce any longer refund, cancellation or other right required by mandatory consumer law.</p>"
+        "html": "<p>You may request a full refund of the subscription payment within seven calendar days after paid activation. The period starts when the paid subscription is activated. If activation follows the seven-day free trial immediately, the usual combined period is 14 days from the trial start: seven free days followed by seven paid days. If activation occurs later, the seven-day refund period runs from the actual paid activation date.</p><p>The free trial itself is not a payment, so there is no trial fee to refund. This policy does not reduce any longer refund, cancellation or other right required by mandatory consumer law.</p><p>The <a href='refunds.html#refund-exclusions'>suspension and misuse refund exclusions</a> apply to the developer-offered refund only where permitted by law; mandatory consumer rights remain.</p>"
       },
       {
         "id": "how-to-request",
@@ -438,13 +443,18 @@
         "html": "<p>BlueCall is a digital software service, so there is no physical item to exchange. If setup or compatibility is the issue, contact support with your Host model, Android version, companion platform and a short description of the problem. We can help troubleshoot; support does not replace or limit an eligible refund or mandatory legal right.</p>"
       },
       {
+        "id": "refund-exclusions",
+        "title": "5. Refund exclusions on suspension or misuse",
+        "html": "<p>To the extent permitted by applicable law, the developer-offered voluntary refund is not available and amounts paid are non-refundable where access is suspended or terminated for fraud or attempted fraud, unauthorized hacking or circumvention of protection or licensing, manipulation of subscription or trial periods, other prohibited conduct, use outside the intended purpose, or compliance with a legally binding request or order from a competent authority. The applicable grounds are set out in <a href='terms.html#suspension'>Suspension, termination and prohibited conduct</a>.</p><p>This exclusion does not waive any refund, reimbursement, compensation or other consumer right required by law. A suspension or termination decision alone does not extinguish such rights, including where the developer ends access without a user violation. Any mandatory notice or payment obligation still applies. You may contact <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> to request review; this does not limit access to legal remedies.</p>"
+      },
+      {
         "id": "legal-rights",
-        "title": "5. Rights required by law",
+        "title": "6. Rights required by law",
         "html": "<p>This policy describes the refund offered by Ahmed Barbary. It does not waive, restrict or replace any cancellation, refund or consumer right required by applicable law. Where the law gives you a longer period or stronger remedy, that right continues to apply.</p>"
       },
       {
         "id": "contact",
-        "title": "6. Contact",
+        "title": "7. Contact",
         "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]

@@ -5,13 +5,13 @@ The website introduces BlueCall as a way to use up to four SIMs across two compa
 
 Arabic/Urdu prose isolates Latin names, platform labels and international phone numbers so they retain their order within RTL paragraphs. The hero diagram inherits the page direction.
 
-Developer: Ahmed Barbary, independent freelance developer. The Home page includes a short About section and all policies/footer credits use his name. Terms (`terms.html`) and cancellation/refunds (`refunds.html`) are available in all four languages. Device registration/dues are covered by one concise Terms clause.
+Developer: Ahmed Barbary, independent freelance developer. The Home page includes a short About section and all policies/footer credits use his name. Terms (`terms.html`) and cancellation/refunds (`refunds.html`) are available in all four languages. Device registration/dues are covered by one concise Terms clause. Terms also reserve lawful discretion to refuse, suspend or end access, including fraud, protection/licensing or subscription circumvention, misuse and binding competent-authority requests. Refund exclusions cross-link to these grounds and preserve mandatory notices, refunds and remedies; they do not create automatic enforcement.
 
 Home pricing uses USD 2 monthly / USD 20 annually as reference amounts, with EGP for Egypt and country-based local estimates. `api.country.is` detects approximate country without GPS; manual country/currency choices override it. `open.er-api.com/v6/latest/USD` supplies dated rates (maximum age 48 hours), with ExchangeRate-API attribution. Blocked services retain explicit USD references and an unavailable-estimate message. Only manual preferences are persisted. This is display pricing, not checkout or an entitlement/backend change.
 
 The free trial lasts seven days, followed by a seven-calendar-day full refund window from actual paid activation; normally fourteen days combined if activation follows the trial immediately. Mandatory consumer rights remain. No automatic billing is introduced. Footer business contact: Zahraa El Maadi, Egypt; +201555959555.
 
-For content-only authoring in the development workspace, run `node quality/website-pc-bidi-2026-12-15/render-pages.mjs [site-folder]`. This regenerates five English fallbacks and metadata with that folder's own release configuration and never writes packages/catalog/checksums. Keep policy pages, four dictionaries, app/render/diagram/pricing modules and both CSS files together when uploading; the release ZIP helper includes them.
+For content-only authoring in the development workspace, run `node quality/website-suspension-2026-12-15/render-pages.mjs [site-folder]`. This regenerates five English fallbacks and metadata with that folder's own release configuration and never writes packages/catalog/checksums. Keep policy pages, four dictionaries, app/render/diagram/pricing modules and both CSS files together when uploading; the release ZIP helper includes them.
 
 Static HTML, CSS and JavaScript. No dependencies, install step or production build.
 
