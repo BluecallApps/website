@@ -9,7 +9,10 @@
     "language": "Language",
     "theme": "Change color theme",
     "menu": "Open navigation",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "terms": "Terms",
+    "refunds": "Refunds",
+    "pricing": "Pricing"
   },
   "common": {
     "brand": "BlueCall",
@@ -272,7 +275,7 @@
   "privacy": {
     "eyebrow": "PRIVACY, EXPLAINED",
     "title": "Your connection.\nYour information.",
-    "intro": "BlueCall Privacy Policy · Developer: BarBar · Effective December 11, 2026",
+    "intro": "BlueCall Privacy Policy · Developer: BarBar · Effective December 15, 2026",
     "sections": [
       {
         "id": "scope",
@@ -317,7 +320,7 @@
       {
         "id": "website-privacy",
         "title": "9. This website",
-        "html": "<p>This static website has no advertising, analytics, account forms or tracking cookies. Your language and appearance preferences are stored locally in your browser. Hosting and external download/support providers can process ordinary connection information such as IP address and request logs under their own policies. Following an App Store, Google, Shizuku or email link takes you to that provider. Fonts and visual assets are served with this site.</p>"
+        "html": "<p>This static website has no advertising, analytics, account forms or tracking cookies. Your browser stores your language, appearance, and selected country/currency preferences locally. For location-based pricing, the site may make a pricing-only request to country.is to estimate your country from your IP address; the site does not request precise GPS location or store your IP address. The external country lookup provider receives ordinary connection information needed to handle that request. For currency conversion, the site requests USD exchange rates from open.er-api.com; that provider receives ordinary connection information for the request. These external requests support price display only. Review <a href='https://country.is/'>country.is</a> and <a href='https://www.exchangerate-api.com/terms'>ExchangeRate-API terms</a> for provider information. Hosting, external download and support providers can process ordinary connection information such as IP address and request logs under their own policies. Following an App Store, Google, Shizuku or email link takes you to that provider. Fonts and visual assets are served with this site.</p>"
       },
       {
         "id": "children",
@@ -329,6 +332,125 @@
         "title": "11. Contact",
         "html": "<p>Developer: BarBar. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
       }
+    ],
+    "updated": "Updated December 15, 2026"
+  },
+  "terms": {
+    "eyebrow": "SERVICE TERMS",
+    "title": "Clear terms for using BlueCall",
+    "intro": "BlueCall Service Terms · Developer: BarBar · Effective December 15, 2026",
+    "updated": "Updated December 15, 2026",
+    "sections": [
+      {
+        "id": "purpose",
+        "title": "1. Who provides BlueCall",
+        "html": "<p>BlueCall is software developed by BarBar. It connects your own nearby devices so a companion can control supported calls and messages through your Android Host. BlueCall is not a mobile network operator, does not provide a SIM or cellular service, and does not pay device taxes or duties on your behalf.</p>"
+      },
+      {
+        "id": "device-dues",
+        "title": "2. Imported-mobile taxes, customs and registration",
+        "html": "<p>BlueCall is not a substitute for registering a mobile phone or paying any customs duty, tax, registration fee or other amount required by law. These amounts are obligations owed to the competent state authorities. This includes applicable imported-mobile taxes and registration fees in Egypt. BlueCall does not waive, reduce, pay, settle or help bypass them. Consult the official <a href='https://www.telephony.gov.eg/'>Telephony service</a> for mobile-registration requirements and amounts due. BlueCall is not affiliated with that service and does not issue tax-payment verification.</p><p>To use BlueCall, your Android Host must be your own phone, legally permitted to operate, properly registered where required, and have all applicable taxes and duties paid. You must separately meet legal requirements for each companion device. Paying dues on the Host does not satisfy or waive an obligation applying to another device.</p>"
+      },
+      {
+        "id": "devices-sim",
+        "title": "3. Your devices and SIM",
+        "html": "<p>Use your own devices and your own SIM, registered in your name. Use the SIM in accordance with applicable law and your carrier agreement. You are responsible for securing your devices and accounts and for activity authorized through them. Do not use the service for unlawful communications, impersonation, or unauthorized resale of telecommunications.</p>"
+      },
+      {
+        "id": "cellular-calls",
+        "title": "4. Calls come from the Android Host",
+        "html": "<p>A cellular call placed through BlueCall is actually made by your Android Host, using the SIM installed in that phone and your carrier's cellular network. The companion device is a local control and audio interface; it does not replace the Host as the phone placing the cellular call.</p><p>Your carrier may charge normally for calls, SMS, data, roaming and other usage under your plan and tariff. These charges are separate from BlueCall and are not included in its subscription. Check your plan with your carrier if you are unsure of the rates.</p>"
+      },
+      {
+        "id": "proximity",
+        "title": "5. Devices must be together",
+        "html": "<p>The Android Host and companion device must be in the same physical place and within supported local Bluetooth or Wi-Fi range while using the service. BlueCall is intended for nearby personal use; it is not a remote calling service or cloud call relay.</p>"
+      },
+      {
+        "id": "compatibility",
+        "title": "6. Requirements and trial",
+        "html": "<p>An Android Host is required. Call and audio capabilities vary with phone model, Android version, carrier, permissions, helper configuration and local conditions. Some devices or carriers may not support every feature. Review setup and compatibility information and use the free trial to confirm the service works with your setup before paying. Do not rely on BlueCall for emergency calls; use your phone's native dialer and emergency service.</p>"
+      },
+      {
+        "id": "price",
+        "title": "7. Subscription price and currency",
+        "html": "<p>The subscription pays for access to the BlueCall software service only. The reference price is USD $20 per year or USD $2 per month. In Egypt, the equivalent price is displayed in Egyptian pounds (EGP). In other supported countries, the site displays the applicable local currency. Converted prices are estimates; exchange rates and amounts can change. The price and currency confirmed in the purchase flow before payment govern your purchase. Carrier charges and device taxes or duties are separate. Any tax on the subscription itself is shown or handled as stated in the purchase flow.</p>"
+      },
+      {
+        "id": "trial-refund",
+        "title": "8. Free trial, refunds and cancellation",
+        "html": "<p>The service includes a seven-day free trial to check that it works with your devices and setup. A paid subscription is activated after the trial only as described in the purchase flow. The <a href='refunds.html'>Refund and cancellation policy</a> explains how to request a refund within seven days after paid activation. If paid activation follows the trial immediately, that is normally seven free days plus seven paid days, or 14 days from the trial start.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "9. Responsible use and your legal rights",
+        "html": "<p>You are responsible for using devices, SIMs and the service lawfully and for paying charges imposed by your carrier or by law. These terms do not make BlueCall a tax service and do not promise immunity from government requirements. Nothing here excludes or limits a consumer right or remedy that applicable law does not allow us to exclude or limit.</p><p>We aim to keep the service available, but connectivity, cellular service, device support and operating-system behavior are outside our full control. Features may be interrupted by your carrier, device, network or local conditions. These terms do not remove any responsibility that applicable law places on BarBar.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "10. Contact",
+        "html": "<p>Developer: BarBar. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+      }
     ]
+  },
+  "refunds": {
+    "eyebrow": "CANCELLATION & REFUNDS",
+    "title": "Try it first. Know where you stand.",
+    "intro": "BlueCall Refund and Cancellation Policy · Developer: BarBar · Effective December 15, 2026",
+    "updated": "Updated December 15, 2026",
+    "sections": [
+      {
+        "id": "free-trial",
+        "title": "1. Seven-day free trial",
+        "html": "<p>Try the service free for seven days to confirm that it works with your Android Host, companion device, carrier and setup. No subscription payment is charged for the trial period. A paid subscription is activated after the trial only as stated in the purchase flow; this policy does not promise automatic activation or charging unless the purchase flow clearly says so.</p>"
+      },
+      {
+        "id": "refund-window",
+        "title": "2. Seven days after paid activation",
+        "html": "<p>You may request a full refund of the subscription payment within seven calendar days after paid activation. The period starts when the paid subscription is activated. If activation follows the seven-day free trial immediately, the usual combined period is 14 days from the trial start: seven free days followed by seven paid days. If activation occurs later, the seven-day refund period runs from the actual paid activation date.</p><p>The free trial itself is not a payment, so there is no trial fee to refund. This policy does not reduce any longer refund, cancellation or other right required by mandatory consumer law.</p>"
+      },
+      {
+        "id": "how-to-request",
+        "title": "3. How to request a refund or cancel",
+        "html": "<p>Send your request within the applicable period to <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Include the account email used for the Host subscription, your order or payment reference if available, the amount and currency paid, and payment date. Never send a full card number, security code, password or one-time sign-in code.</p><p>We will confirm receipt and handle an eligible refund through the original payment method where the payment provider supports it. The provider or bank may affect when a credit appears. Cancel separately in the purchase channel if its instructions require that to stop a future renewal; a refund request alone does not necessarily cancel future renewal. Follow the purchase confirmation and channel for available renewal and cancellation controls.</p>"
+      },
+      {
+        "id": "exchange-support",
+        "title": "4. Exchanges and compatibility help",
+        "html": "<p>BlueCall is a digital software service, so there is no physical item to exchange. If setup or compatibility is the issue, contact support with your Host model, Android version, companion platform and a short description of the problem. We can help troubleshoot; support does not replace or limit an eligible refund or mandatory legal right.</p>"
+      },
+      {
+        "id": "legal-rights",
+        "title": "5. Rights required by law",
+        "html": "<p>This policy describes the refund offered by BarBar. It does not waive, restrict or replace any cancellation, refund or consumer right required by applicable law. Where the law gives you a longer period or stronger remedy, that right continues to apply.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "6. Contact",
+        "html": "<p>Developer: BarBar. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>01555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Host subscription",
+    "title": "Try it first. Choose your plan.",
+    "intro": "7 days free to test setup, calls and messages on your own devices. No card needed for the trial.",
+    "legalNote": "Use your own lawfully registered Android Host and SIM, with all applicable mobile-device taxes and fees paid. Both devices must be in the same place. Calls originate from the Android Host and carrier charges apply under your plan. BlueCall does not replace or waive mobile-device taxes.",
+    "noScript": "JavaScript is needed for country detection and currency estimates. USD reference prices remain visible below. This page has no checkout.",
+    "countryLabel": "Your country",
+    "chooseCountry": "Choose your country",
+    "currencyLabel": "Display currency",
+    "regionNote": "Country detection is approximate and independent of language. Egypt uses EGP. You can change the country or display currency yourself.",
+    "monthlyLabel": "Monthly",
+    "monthlyPeriod": "per month · USD 2 reference price",
+    "annualLabel": "Annual",
+    "annualPeriod": "per year · USD 20 reference price",
+    "annualEquivalent": "One annual payment. The subscription covers BlueCall Host access, not carrier calls, messages or mobile data.",
+    "tryButton": "Start the free trial",
+    "rateUpdated": "Approximate exchange rate updated (UTC):",
+    "estimateLoading": "Loading the current exchange-rate estimate…",
+    "referencePrices": "USD reference prices are shown. Choose your country or display currency for a local estimate.",
+    "estimateUnavailable": "Local estimate unavailable. The reference price remains USD 2 monthly or USD 20 annually. Please try again later or contact support for the current local amount.",
+    "disclaimer": "Local amounts are estimates, not a payment quote. The final amount, payment currency, applicable taxes and any renewal terms must be disclosed before you pay. This page does not process a payment or activate a subscription. Normal carrier charges apply separately under your plan."
   }
 }

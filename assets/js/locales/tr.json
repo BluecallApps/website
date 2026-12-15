@@ -9,7 +9,10 @@
     "language": "Dil",
     "theme": "Renk temasını değiştir",
     "menu": "Gezinme menüsünü aç",
-    "skip": "İçeriğe geç"
+    "skip": "İçeriğe geç",
+    "terms": "Koşullar",
+    "refunds": "İade ve iptal",
+    "pricing": "Fiyatlandırma"
   },
   "common": {
     "brand": "BlueCall",
@@ -272,7 +275,7 @@
   "privacy": {
     "eyebrow": "GİZLİLİK HAKKINDA",
     "title": "Bağlantınız.\nBilgileriniz.",
-    "intro": "BlueCall Gizlilik Politikası · Geliştirici: BarBar · Yürürlük tarihi: 11 Aralık 2026",
+    "intro": "BlueCall Gizlilik Politikası · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
     "sections": [
       {
         "id": "scope",
@@ -317,7 +320,7 @@
       {
         "id": "website-privacy",
         "title": "9. Bu web sitesi",
-        "html": "<p>Bu statik web sitesinde reklam, analiz, hesap formu veya takip çerezi bulunmaz. Dil ve görünüm tercihleriniz tarayıcınızda yerel olarak saklanır. Barındırma hizmeti ve haricî indirme/destek sağlayıcıları, IP adresi ve istek günlükleri gibi olağan bağlantı bilgilerini kendi politikaları kapsamında işleyebilir. App Store, Google, Shizuku veya e-posta bağlantılarını izlediğinizde ilgili sağlayıcıya geçersiniz. Yazı tipleri ve görsel dosyalar bu siteyle birlikte sunulur.</p>"
+        "html": "<p>Bu statik web sitesinde reklam, analiz, hesap formu veya izleme çerezi yoktur. Tarayıcınız dil, görünüm ve seçilen ülke/para birimi tercihlerini yerel olarak saklar. Konuma göre yaklaşık fiyat sunulurken site, IP adresinizden ülkeyi tahmin etmek için yalnızca fiyatlandırma amacıyla country.is hizmetine istek gönderebilir; kesin GPS konumu istemez ve IP adresinizi saklamaz. Ülke tespiti sağlayıcısı isteği işlemek için olağan bağlantı bilgilerini alır. Para birimi dönüşümü için site open.er-api.com adresinden USD döviz kuru ister; bu sağlayıcı isteğe ilişkin olağan bağlantı bilgilerini alır. Harici istekler yalnızca fiyat gösterimini destekler. <a href='https://country.is/'>country.is</a> ve <a href='https://www.exchangerate-api.com/terms'>ExchangeRate-API koşullarını</a> inceleyin. Barındırma, indirme ve destek sağlayıcıları da kendi politikalarına göre IP ve istek kayıtları gibi olağan bağlantı bilgilerini işleyebilir. App Store, Google, Shizuku veya e-posta bağlantıları ilgili sağlayıcıya yönlendirir. Yazı tipleri ve görsel öğeler bu siteden sunulur.</p>"
       },
       {
         "id": "children",
@@ -329,6 +332,125 @@
         "title": "11. İletişim",
         "html": "<p>Geliştirici: BarBar. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a> adresine e-posta gönderin.</p>"
       }
+    ],
+    "updated": "Güncelleme: 15 Aralık 2026"
+  },
+  "terms": {
+    "eyebrow": "HİZMET KOŞULLARI",
+    "title": "BlueCall kullanım koşulları",
+    "intro": "BlueCall Hizmet Koşulları · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
+    "updated": "Güncelleme: 15 Aralık 2026",
+    "sections": [
+      {
+        "id": "purpose",
+        "title": "1. BlueCall'ı kim sunar?",
+        "html": "<p>BlueCall, BarBar tarafından geliştirilen bir yazılımdır. Kendi yakınınızdaki cihazları bağlayarak eşlikçi cihazın desteklenen arama ve mesajları Android Host üzerinden yönetmesini sağlar. BlueCall bir mobil operatör değildir; SIM veya hücresel hizmet sunmaz ve cihaz vergisi ya da harcını sizin adınıza ödemez.</p>"
+      },
+      {
+        "id": "device-dues",
+        "title": "2. İthal telefon vergileri, gümrük ve cihaz kaydı",
+        "html": "<p>BlueCall; telefon kaydının veya yasaların gerektirdiği gümrük vergisi, cihaz vergisi, kayıt ücreti ya da başka bir tutarın ödenmesinin yerine geçmez. Bu yükümlülükler yetkili devlet makamlarına karşıdır. Hizmet bunlardan muafiyet sağlamaz, tutarları düşürmez, ödemez veya bunları aşmanıza yardımcı olmaz. Mısır'daki ithal telefon kaydı ve borçlar için resmi <a href='https://www.telephony.gov.eg/'>Telephony hizmetine</a> bakın. BlueCall bu hizmete bağlı değildir ve vergi ödeme doğrulaması vermez.</p><p>Android Host size ait olmalı, yasal olarak kullanılabilmeli, gerekli kaydı tamamlanmış ve geçerli tüm vergi ve harçları ödenmiş olmalıdır. Her eşlikçi cihaz için ayrı yasal gerekliliklere de uymalısınız. Host için ödeme yapılması başka cihaza uygulanan yükümlülüğü karşılamaz veya kaldırmaz.</p>"
+      },
+      {
+        "id": "devices-sim",
+        "title": "3. Cihazlarınız ve SIM kartınız",
+        "html": "<p>Kendi cihazlarınızı ve adınıza kayıtlı kendi SIM kartınızı kullanın. SIM'i mevzuata ve operatör sözleşmenize uygun kullanın. Cihazlarınızı, hesaplarınızı ve bunlar üzerinden izin verdiğiniz işlemleri güvenceye almaktan siz sorumlusunuz. Hizmeti yasa dışı iletişim, kimliğe bürünme veya yetkisiz telekomünikasyon satışı için kullanmayın.</p>"
+      },
+      {
+        "id": "cellular-calls",
+        "title": "4. Aramalar Android Host'tan yapılır",
+        "html": "<p>BlueCall üzerinden başlatılan hücresel arama, telefondaki SIM kart ve operatörünüzün şebekesi kullanılarak Android Host tarafından yapılır. Eşlikçi cihaz yerel kontrol ve ses arayüzüdür; aramayı yapan telefon olarak Host'un yerini almaz.</p><p>Operatörünüz tarifeniz kapsamında arama, SMS, veri, dolaşım ve diğer kullanımlar için normal ücretleri alabilir. Bunlar BlueCall aboneliğinden ayrıdır ve dahil değildir. Emin değilseniz ücretleri operatörünüzden öğrenin.</p>"
+      },
+      {
+        "id": "proximity",
+        "title": "5. Cihazlar aynı yerde olmalıdır",
+        "html": "<p>Hizmeti kullanırken Android Host ve eşlikçi cihaz aynı fiziksel yerde ve desteklenen yerel Bluetooth veya Wi-Fi menzilinde olmalıdır. BlueCall yakındaki kişisel kullanım içindir; uzaktan arama hizmeti veya bulut arama aktarımı değildir.</p>"
+      },
+      {
+        "id": "compatibility",
+        "title": "6. Gereksinimler ve deneme süresi",
+        "html": "<p>Android Host gerekir. Arama ve ses özellikleri telefon modeline, Android sürümüne, operatöre, izinlere, yardımcı yapılandırmasına ve yerel koşullara göre değişir. Bazı cihazlar tüm özellikleri desteklemeyebilir. Ödeme öncesinde kurulum ve uyumluluk bilgilerini inceleyin ve ücretsiz denemede hizmetin çalıştığını doğrulayın. Acil aramalar için BlueCall'a güvenmeyin; telefonun kendi arama uygulamasını ve acil hizmeti kullanın.</p>"
+      },
+      {
+        "id": "price",
+        "title": "7. Abonelik fiyatı ve para birimi",
+        "html": "<p>Abonelik yalnızca BlueCall yazılım hizmetine erişim içindir. Referans fiyat yıllık 20 ABD doları veya aylık 2 ABD doları karşılığıdır. Mısır'da karşılığı Mısır poundu (EGP) olarak gösterilir. Diğer desteklenen ülkelerde site yerel para birimini gösterir. Dönüştürülen fiyatlar tahminidir; kur ve tutarlar değişebilir. Satın alım için ödeme onayından önce doğrulanan fiyat ve para birimi geçerlidir. Operatör ücretleri ve cihaz vergileri/gümrük harçları ayrıdır. Aboneliğe uygulanan vergiler satın alma akışında belirtildiği şekilde gösterilir veya tahsil edilir.</p>"
+      },
+      {
+        "id": "trial-refund",
+        "title": "8. Ücretsiz deneme, iade ve iptal",
+        "html": "<p>Hizmet, cihaz ve kurulumunuzda çalıştığını kontrol etmek için yedi gün ücretsiz deneme sunar. Ücretli abonelik deneme sonrasında yalnızca satın alma akışında açıklanan şekilde etkinleştirilir. Ücretli etkinleştirmeden sonraki yedi günde iade talebi <a href='refunds.html'>İade ve iptal politikasında</a> açıklanır. Etkinleştirme denemenin hemen ardından yapılırsa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "9. Sorumlu kullanım ve yasal haklar",
+        "html": "<p>Cihazları, SIM kartları ve hizmeti yasalara uygun kullanmaktan ve operatör veya hukuk kaynaklı ücretleri ödemekten siz sorumlusunuz. Bu koşullar BlueCall'ı vergi hizmeti yapmaz ve devlet gerekliliklerinden muafiyet sağlamaz. Hiçbir hüküm, hukukun hariç tutmamıza veya sınırlamamıza izin vermediği tüketici haklarını ortadan kaldırmaz ya da sınırlamaz.</p><p>Hizmeti sunmaya çalışırız; ancak bağlantı, hücresel hizmet, cihaz desteği ve işletim sistemi davranışı tamamen kontrolümüzde değildir. Özellikler operatör, cihaz, ağ veya yerel koşullar nedeniyle kesilebilir. Bu koşullar BarBar'ın yasal sorumluluklarını kaldırmaz.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "10. İletişim",
+        "html": "<p>Geliştirici: BarBar. Koşullar, abonelik veya iade için <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+      }
     ]
+  },
+  "refunds": {
+    "eyebrow": "İPTAL VE İADE",
+    "title": "Önce deneyin, haklarınızı bilin",
+    "intro": "BlueCall İade ve İptal Politikası · Geliştirici: BarBar · Yürürlük tarihi: 15 Aralık 2026",
+    "updated": "Güncelleme: 15 Aralık 2026",
+    "sections": [
+      {
+        "id": "free-trial",
+        "title": "1. Yedi günlük ücretsiz deneme",
+        "html": "<p>Android Host, eşlikçi cihaz, operatör ve kurulumunuzla çalıştığını doğrulamak için hizmeti yedi gün ücretsiz deneyebilirsiniz. Deneme süresinde abonelik ücreti alınmaz. Ücretli abonelik bundan sonra yalnızca satın alma akışında belirtildiği şekilde etkinleştirilir; açıkça belirtilmedikçe bu politika otomatik etkinleştirme veya tahsilat sözü vermez.</p>"
+      },
+      {
+        "id": "refund-window",
+        "title": "2. Ücretli etkinleştirmeden sonraki yedi gün",
+        "html": "<p>Ücretli etkinleştirmeden sonraki yedi takvim günü içinde abonelik ücretinin tamamını iade isteyebilirsiniz. Süre, aboneliğin ücretli olarak etkinleştirildiği anda başlar. Etkinleştirme yedi günlük denemenin hemen ardından olursa olağan toplam süre denemenin başlangıcından itibaren 14 gündür: yedi ücretsiz ve ardından yedi ücretli gün. Etkinleştirme daha sonra yapılırsa yedi günlük süre gerçek etkinleştirme tarihinde başlar.</p><p>Ücretsiz deneme bir ödeme değildir ve deneme ücreti iade edilmez. Bu politika, zorunlu tüketici mevzuatının tanıdığı daha uzun süreleri veya başka hakları azaltmaz.</p>"
+      },
+      {
+        "id": "how-to-request",
+        "title": "3. İade veya iptal talebi",
+        "html": "<p>Talebinizi süre içinde <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine gönderin veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Host aboneliğinde kullandığınız e-postayı, varsa sipariş/ödeme referansını, tutarı, para birimini ve ödeme tarihini ekleyin. Tam kart numaranızı, güvenlik kodunu, parolanızı veya tek kullanımlık giriş kodunu göndermeyin.</p><p>Talebinizi aldığımızı doğrular ve ödeme sağlayıcısının desteklediği ölçüde iadeyi ilk ödeme yöntemine işleriz. Tutarın yansıma zamanını sağlayıcı veya banka etkileyebilir. Gelecek yenilemeyi durdurmak için satın alma kanalı ayrıca iptal gerektiriyorsa oradan da iptal edin; iade talebi gelecekteki yenilemeyi kendiliğinden iptal etmeyebilir. Yenileme ve iptal kontrolleri için satın alma onayınızı ve kanalınızı izleyin.</p>"
+      },
+      {
+        "id": "exchange-support",
+        "title": "4. Değişim ve uyumluluk desteği",
+        "html": "<p>BlueCall dijital yazılım hizmetidir; değiştirilecek fiziksel bir ürün yoktur. Kurulum veya uyumluluk sorunu varsa Host modelini, Android sürümünü, eşlikçi platformu ve kısa sorun açıklamasını desteğe iletin. Sorunu gidermenize yardım edebiliriz; bu yardım hak ettiğiniz iadeyi veya zorunlu yasal hakkınızı sınırlamaz.</p>"
+      },
+      {
+        "id": "legal-rights",
+        "title": "5. Yasaların gerektirdiği haklar",
+        "html": "<p>Bu politika BarBar'ın sunduğu iadeyi açıklar. Yürürlükteki hukukun tanıdığı iptal, iade veya tüketici haklarından feragat etmez, bunları kısıtlamaz ya da onların yerine geçmez. Hukuk daha uzun bir süre veya daha güçlü bir çözüm sağlıyorsa hakkınız devam eder.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "6. İletişim",
+        "html": "<p>Geliştirici: BarBar. <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> adresine yazın veya <a href='tel:+201555959555' dir='ltr'>01555959555</a> numarasını arayın. Adres: Zahraa El Maadi, Mısır.</p>"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Host aboneliği",
+    "title": "Önce deneyin. Sonra planınızı seçin.",
+    "intro": "Kurulumu, aramaları ve mesajları kendi cihazlarınızda test etmek için 7 gün ücretsiz. Deneme için ödeme kartı gerekmez.",
+    "legalNote": "Yasal olarak kayıtlı, size ait Android Host ve SIM kullanın; geçerli tüm cihaz vergileri ve ücretleri ödenmiş olmalıdır. Her iki cihaz aynı yerde bulunmalıdır. Aramalar Android Host üzerinden yapılır ve operatörünüz tarifenize göre ücretlendirir. BlueCall cihaz vergilerinin yerine geçmez veya vergi muafiyeti sağlamaz.",
+    "noScript": "Ülke tespiti ve para birimi tahminleri için JavaScript gerekir. ABD doları referans fiyatları aşağıda görünür. Bu sayfada ödeme işlemi yoktur.",
+    "countryLabel": "Ülkeniz",
+    "chooseCountry": "Ülkenizi seçin",
+    "currencyLabel": "Gösterilecek para birimi",
+    "regionNote": "Ülke tespiti yaklaşık olup site dilinden bağımsızdır. Mısır'da EGP kullanılır. Ülkeyi veya gösterilecek para birimini kendiniz değiştirebilirsiniz.",
+    "monthlyLabel": "Aylık",
+    "monthlyPeriod": "aylık · referans fiyat 2 ABD doları",
+    "annualLabel": "Yıllık",
+    "annualPeriod": "yıllık · referans fiyat 20 ABD doları",
+    "annualEquivalent": "Yılda tek ödeme. Abonelik BlueCall Host erişimini kapsar; operatör aramaları, mesajları veya mobil veri dahil değildir.",
+    "tryButton": "Ücretsiz denemeye başlayın",
+    "rateUpdated": "Yaklaşık kur güncellemesi (UTC):",
+    "estimateLoading": "Güncel kur tahmini yükleniyor…",
+    "referencePrices": "ABD doları referans fiyatları gösteriliyor. Yerel tahmin için ülkenizi veya para birimini seçin.",
+    "estimateUnavailable": "Yerel fiyat tahmini kullanılamıyor. Referans fiyat aylık 2 veya yıllık 20 ABD dolarıdır. Daha sonra tekrar deneyin veya güncel yerel tutar için destekle iletişime geçin.",
+    "disclaimer": "Yerel tutarlar tahminidir; kesin ödeme teklifi değildir. Ödemeden önce nihai tutar, ödeme para birimi, geçerli vergiler ve yenileme koşulları açıklanmalıdır. Bu sayfa ödeme işlemez veya abonelik etkinleştirmez. Operatörünüzün normal ücretleri tarifenize göre ayrıca uygulanır."
   }
 }

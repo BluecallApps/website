@@ -1,0 +1,23 @@
+/* Subscription prices use the existing site surfaces and typography. */
+.pricing-section{border-block-start:1px solid var(--line)}
+.pricing-heading{max-width:780px;margin-block-end:30px}
+.pricing-heading h2{max-width:760px}
+.pricing-controls{display:flex;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-block-end:30px}
+.pricing-controls label{display:grid;gap:8px;max-width:100%;min-width:220px;font-weight:600;font-size:.875rem;flex:1}
+.pricing-controls select{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:48px;width:100%;min-width:0;font-size:.95rem;text-overflow:ellipsis}
+.pricing-controls>p{flex-basis:100%;margin:0;max-width:850px;font-size:.8rem;color:var(--muted)}
+.pricing-controls select:disabled{opacity:.7;cursor:default}
+.pricing-legal-note{font-size:.95rem;line-height:1.8;color:var(--text);max-width:1000px;border-inline-start:2px solid #008a9b;padding-inline-start:16px;margin-block-end:28px}
+.pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block-end:22px}
+.price-option{padding:32px;border:1px solid var(--line);border-radius:22px;background:var(--card);min-width:0;display:flex;align-items:flex-start;flex-direction:column}
+.price-option-featured{background:var(--surface);border-color:#008a9b}
+.price-kicker{font-size:1rem;font-weight:650;margin-block-end:22px}
+.price-amount{font-weight:650;font-size:clamp(1.8rem,3.4vw,3rem);line-height:1.25;letter-spacing:-.04em;overflow-wrap:anywhere;margin:0 0 8px;min-height:1.25em;max-width:100%}
+.price-period{color:var(--muted);font-size:.95rem;margin-block-end:16px}
+.price-equivalent{font-size:.85rem;color:var(--muted);margin-block-end:24px;line-height:1.7}
+.price-option .button{margin-block-start:auto}
+.pricing-note{max-width:980px;color:var(--muted);font-size:.8rem;line-height:1.8;margin-block-end:10px}
+.pricing-note a{text-decoration-thickness:1px;overflow-wrap:anywhere}
+.pricing-policy-links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.875rem;margin-block:20px 0}
+html[dir=rtl] .price-amount{letter-spacing:0}
+@media(max-width:640px){.pricing-grid{grid-template-columns:minmax(0,1fr);gap:16px}.price-option{padding:25px 22px}.pricing-controls{gap:14px}.pricing-controls label{min-width:100%}.price-amount{font-size:2rem}.pricing-heading h2{font-size:2.25rem}.price-period{margin-block-end:22px}.price-option .button{width:100%}}
