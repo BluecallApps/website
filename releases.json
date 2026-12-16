@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 170,
+      "build": 171,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-v2.0.73-build170-ColdStandbyQuiet-release.apk",
-      "size_bytes": 10337773,
-      "sha256": "a2e73d54781b2b100a1dc2b860c8d57966a7a9404fdda3739238fb9871a75520",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-171.apk",
+      "size_bytes": 10484914,
+      "sha256": "d8dc5dc4531d416ca9ba5b4ffd999e80a159ed4e42f08ad23d8bc0203e0febf5",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {
@@ -32,23 +32,23 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 179,
+      "build": 180,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build179-Terms.apk",
-      "size_bytes": 1061287,
-      "sha256": "9ef22a4e98d3bf05f7a413512f0de4875579178aa3fdccdb462097a4caf3490d",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Client-ProtectionMode-180.apk",
+      "size_bytes": 1189688,
+      "sha256": "bd2fe353368a4c040419ebe8a7365eddb7969678cd555115ead622105969f28e",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
       "platform": "windows",
       "role": "client",
       "channel": "preview",
-      "version": "0.3.20",
+      "version": "0.3.21",
       "build": null,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.20-x64-native.zip",
-      "size_bytes": 22812363,
-      "sha256": "1309afdcc5de547aebcb5fd9c1163a89a9afaaff9d4fb6fd801d2fd5e8d6d48c",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.21-x64-native.zip",
+      "size_bytes": 33660330,
+      "sha256": "837607bc699c716da86ddccd819b894e4275a1b22aeaa8cbac7d0c2720e07cbc",
       "signer_certificate_sha256": null
     }
   }
