@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 169,
+      "build": 170,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-v2.0.73-build169-Terms.apk",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-v2.0.73-build170-ColdStandbyQuiet-release.apk",
       "size_bytes": 10337773,
-      "sha256": "81a9cc44ce8de9c39ecc67e126a27a572ed750deb1c8866241ae72ac8f59fa7b",
+      "sha256": "a2e73d54781b2b100a1dc2b860c8d57966a7a9404fdda3739238fb9871a75520",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {
