@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 171,
+      "build": 175,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-171.apk",
-      "size_bytes": 10484914,
-      "sha256": "d8dc5dc4531d416ca9ba5b4ffd999e80a159ed4e42f08ad23d8bc0203e0febf5",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-v2.0.73-build175.apk",
+      "size_bytes": 10519033,
+      "sha256": "13fae1ba6f62fd6674a1f75e7dda864421492b418f6976052f948752286ead6a",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {
@@ -32,11 +32,11 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 180,
+      "build": 185,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Client-ProtectionMode-180.apk",
-      "size_bytes": 1189688,
-      "sha256": "bd2fe353368a4c040419ebe8a7365eddb7969678cd555115ead622105969f28e",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-ProtectionMode-v2.0.73-build185.apk",
+      "size_bytes": 1222883,
+      "sha256": "73edf4e54e459e937c2621406d4ac19a4788ab30ca221ff013baa6285aabb284",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
