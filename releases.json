@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 151,
+      "build": 176,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-v2.0.73-build151-channel-production-release.apk",
-      "size_bytes": 10216653,
-      "sha256": "60725277f37e1284f90bc1c4f24856d3cbc20cc1aec2f0f46fab3f6dc1eb4bb3",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-v2.0.73-build176.apk",
+      "size_bytes": 10514554,
+      "sha256": "392af1c1f513054b91afb267b175bb668814d300645d2945cea009130f4ccd67",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {
@@ -32,23 +32,23 @@
       "role": "client",
       "channel": "production",
       "version": "2.0.73",
-      "build": 163,
+      "build": 186,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-v2.0.73-build163-channel-production-release.apk",
-      "size_bytes": 1023819,
-      "sha256": "a75854414e52cbc082590c5e6e091c2cd5c69489a300c38bef681fe7aa5c265d",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Android-Client-ProtectionMode-v2.0.73-build186.apk",
+      "size_bytes": 1209124,
+      "sha256": "4d7d4135ea4830d0738997079fe23040080f84c8209dfeda23c09ba78eabe179",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "windows": {
       "platform": "windows",
       "role": "client",
       "channel": "preview",
-      "version": "0.3.18",
+      "version": "0.3.21",
       "build": null,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.18-x64-native.zip",
-      "size_bytes": 22585044,
-      "sha256": "d48cd4406bf780ad0751525417ac014f21d05bf2691003d1e4f04e85984a93a8",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.21-x64-native.zip",
+      "size_bytes": 33660330,
+      "sha256": "837607bc699c716da86ddccd819b894e4275a1b22aeaa8cbac7d0c2720e07cbc",
       "signer_certificate_sha256": null
     }
   }
