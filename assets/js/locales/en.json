@@ -328,7 +328,7 @@
       {
         "id": "diagnostics",
         "title": "7. Diagnostics and support you choose to send",
-        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to Ahmed Barbary. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
+        "html": "<p>Clients maintain bounded local technical counters for connection state and audio performance. They do not automatically send those diagnostics to Ahmed Barbary. If you export a support report or email us, the information you choose to send and your email address are received by support. Avoid including call audio, keys, pairing codes, phone numbers, message contents or contact lists. You may request deletion of support correspondence by emailing <a href=\"mailto:support@bluecall.store\">support@bluecall.store</a>.</p>"
       },
       {
         "id": "deletion",
@@ -348,7 +348,7 @@
       {
         "id": "contact",
         "title": "11. Contact",
-        "html": "<p>Developer: Ahmed Barbary. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:bluecallapp@outlook.com\">bluecallapp@outlook.com</a>.</p>"
+        "html": "<p>Developer: Ahmed Barbary. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:support@bluecall.store\">support@bluecall.store</a>.</p>"
       }
     ],
     "updated": "Updated December 15, 2026"
@@ -402,7 +402,7 @@
       {
         "id": "suspension",
         "title": "9. Suspension, termination and prohibited conduct",
-        "html": "<p>To the extent permitted by applicable law, the developer, Ahmed Barbary, reserves the right, at his discretion, to refuse, restrict, suspend or terminate any person's access to or use of BlueCall for any reason, with or without disclosing the reasons. This does not remove any notice, explanation or other obligation required by law.</p><p>Grounds include, without limitation:</p><ul><li>Fraud, attempted fraud, unauthorized access or misuse of accounts or payments.</li><li>Unauthorized attempts to hack, break, defeat or bypass software security, protection, activation or licensing controls.</li><li>Manipulating or circumventing subscription, payment or trial periods, including using accounts or device identities to obtain access beyond the authorized period.</li><li>Unlawful use, misuse or use outside BlueCall's intended purpose of personal use between your own nearby devices.</li><li>Compliance with a legally binding request or order from a competent authority.</li></ul><p>Where access ends for these violations, an authority's binding request or use outside the intended purpose, the <a href='refunds.html#refund-exclusions'>refund exclusions</a> apply only to the extent allowed by law. Any mandatory right to a refund, reimbursement or compensation remains. You may contact <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> to request review of a decision without limiting your legal remedies.</p>"
+        "html": "<p>To the extent permitted by applicable law, the developer, Ahmed Barbary, reserves the right, at his discretion, to refuse, restrict, suspend or terminate any person's access to or use of BlueCall for any reason, with or without disclosing the reasons. This does not remove any notice, explanation or other obligation required by law.</p><p>Grounds include, without limitation:</p><ul><li>Fraud, attempted fraud, unauthorized access or misuse of accounts or payments.</li><li>Unauthorized attempts to hack, break, defeat or bypass software security, protection, activation or licensing controls.</li><li>Manipulating or circumventing subscription, payment or trial periods, including using accounts or device identities to obtain access beyond the authorized period.</li><li>Unlawful use, misuse or use outside BlueCall's intended purpose of personal use between your own nearby devices.</li><li>Compliance with a legally binding request or order from a competent authority.</li></ul><p>Where access ends for these violations, an authority's binding request or use outside the intended purpose, the <a href='refunds.html#refund-exclusions'>refund exclusions</a> apply only to the extent allowed by law. Any mandatory right to a refund, reimbursement or compensation remains. You may contact <a href='mailto:support@bluecall.store'>support@bluecall.store</a> to request review of a decision without limiting your legal remedies.</p>"
       },
       {
         "id": "rights",
@@ -412,7 +412,7 @@
       {
         "id": "contact",
         "title": "11. Contact",
-        "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. For questions about these terms, your subscription or a refund, email <a href='mailto:support@bluecall.store'>support@bluecall.store</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },
@@ -435,7 +435,7 @@
       {
         "id": "how-to-request",
         "title": "3. How to request a refund or cancel",
-        "html": "<p>Send your request within the applicable period to <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Include the account email used for the Host subscription, your order or payment reference if available, the amount and currency paid, and payment date. Never send a full card number, security code, password or one-time sign-in code.</p><p>We will confirm receipt and handle an eligible refund through the original payment method where the payment provider supports it. The provider or bank may affect when a credit appears. Cancel separately in the purchase channel if its instructions require that to stop a future renewal; a refund request alone does not necessarily cancel future renewal. Follow the purchase confirmation and channel for available renewal and cancellation controls.</p>"
+        "html": "<p>Send your request within the applicable period to <a href='mailto:support@bluecall.store'>support@bluecall.store</a> or call <a href='tel:+201555959555'>+201555959555</a>. Include the account email used for the Host subscription, your order or payment reference if available, the amount and currency paid, and payment date. Never send a full card number, security code, password or one-time sign-in code.</p><p>We will confirm receipt and handle an eligible refund through the original payment method where the payment provider supports it. The provider or bank may affect when a credit appears. Cancel separately in the purchase channel if its instructions require that to stop a future renewal; a refund request alone does not necessarily cancel future renewal. Follow the purchase confirmation and channel for available renewal and cancellation controls.</p>"
       },
       {
         "id": "exchange-support",
@@ -445,7 +445,7 @@
       {
         "id": "refund-exclusions",
         "title": "5. Refund exclusions on suspension or misuse",
-        "html": "<p>To the extent permitted by applicable law, the developer-offered voluntary refund is not available and amounts paid are non-refundable where access is suspended or terminated for fraud or attempted fraud, unauthorized hacking or circumvention of protection or licensing, manipulation of subscription or trial periods, other prohibited conduct, use outside the intended purpose, or compliance with a legally binding request or order from a competent authority. The applicable grounds are set out in <a href='terms.html#suspension'>Suspension, termination and prohibited conduct</a>.</p><p>This exclusion does not waive any refund, reimbursement, compensation or other consumer right required by law. A suspension or termination decision alone does not extinguish such rights, including where the developer ends access without a user violation. Any mandatory notice or payment obligation still applies. You may contact <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> to request review; this does not limit access to legal remedies.</p>"
+        "html": "<p>To the extent permitted by applicable law, the developer-offered voluntary refund is not available and amounts paid are non-refundable where access is suspended or terminated for fraud or attempted fraud, unauthorized hacking or circumvention of protection or licensing, manipulation of subscription or trial periods, other prohibited conduct, use outside the intended purpose, or compliance with a legally binding request or order from a competent authority. The applicable grounds are set out in <a href='terms.html#suspension'>Suspension, termination and prohibited conduct</a>.</p><p>This exclusion does not waive any refund, reimbursement, compensation or other consumer right required by law. A suspension or termination decision alone does not extinguish such rights, including where the developer ends access without a user violation. Any mandatory notice or payment obligation still applies. You may contact <a href='mailto:support@bluecall.store'>support@bluecall.store</a> to request review; this does not limit access to legal remedies.</p>"
       },
       {
         "id": "legal-rights",
@@ -455,7 +455,7 @@
       {
         "id": "contact",
         "title": "7. Contact",
-        "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:bluecallapp@outlook.com'>bluecallapp@outlook.com</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
+        "html": "<p>Developer: Ahmed Barbary. Email <a href='mailto:support@bluecall.store'>support@bluecall.store</a> or call <a href='tel:+201555959555'>+201555959555</a>. Address: Zahraa El Maadi, Egypt.</p>"
       }
     ]
   },
