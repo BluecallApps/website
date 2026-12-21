@@ -20,11 +20,11 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 176,
+      "build": 177,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-v2.0.73-build176.apk",
-      "size_bytes": 10514554,
-      "sha256": "392af1c1f513054b91afb267b175bb668814d300645d2945cea009130f4ccd67",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-ProtectionMode-v2.0.73-build177.apk",
+      "size_bytes": 10514918,
+      "sha256": "6a5f238699fb17a1cd4747230b24549349cbc8366a81af61d666cdd87627994b",
       "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
     },
     "android": {

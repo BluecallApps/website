@@ -9,10 +9,10 @@ export const config = Object.freeze({
     "build": 159
   },
   "host": {
-    "url": "downloads/BlueCall-Host-ProtectionMode-v2.0.73-build176.apk",
+    "url": "downloads/BlueCall-Host-ProtectionMode-v2.0.73-build177.apk",
     "version": "2.0.73",
-    "build": 176,
-    "sha256": "392af1c1f513054b91afb267b175bb668814d300645d2945cea009130f4ccd67"
+    "build": 177,
+    "sha256": "6a5f238699fb17a1cd4747230b24549349cbc8366a81af61d666cdd87627994b"
   },
   "android": {
     "url": "downloads/BlueCall-Android-Client-ProtectionMode-v2.0.73-build186.apk",
