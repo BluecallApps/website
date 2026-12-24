@@ -12,7 +12,8 @@
     "skip": "İçeriğe geç",
     "terms": "Koşullar",
     "refunds": "İade ve iptal",
-    "pricing": "Fiyatlandırma"
+    "pricing": "Fiyatlandırma",
+    "account": "Hesabım"
   },
   "common": {
     "brand": "BlueCall",
@@ -44,7 +45,8 @@
     "languageError": "Dil yüklenemedi. Lütfen tekrar deneyin.",
     "diagramNote": "Arama sesini aynı anda yalnızca bir istemci kontrol eder.",
     "developerTitle": "Ahmed Barbary",
-    "developerBio": "BlueCall’ın bağımsız serbest yazılım geliştiricisi."
+    "developerBio": "BlueCall’ın bağımsız serbest yazılım geliştiricisi.",
+    "locale": "tr"
   },
   "home": {
     "eyebrow": "7 günlük ücretsiz deneme",
@@ -349,6 +351,11 @@
         "id": "contact",
         "title": "11. İletişim",
         "html": "<p>Geliştirici: Ahmed Barbary. Gizlilik soruları, Host hesabı talepleri veya destek yazışmaları için <a href=\"mailto:support@bluecall.store\">support@bluecall.store</a> adresine e-posta gönderin.</p>"
+      },
+      {
+        "id": "web-account-payment",
+        "title": "Hesap ve ödeme verileri",
+        "html": "<p>Web sitesi e-posta/parola girişi BlueCall Host ile aynı Firebase projesini kullanır. Hesap verileri e-posta, Host modeli ve cihaz kimliğini; lisans verileri durum ve erişim tarihlerini içerir. Fatura adı, e-posta ve telefon seçilen abonelik ve ödeme desteği için kullanılır. Gerçek kart girişi XPay üzerinde yapılır; BlueCall kart numarası veya güvenlik kodu toplamaz. Önizlemeler ödeme almaz veya erişim açmaz. Gizlilik talepleri için support@bluecall.store adresine yazın; yasal işlem kayıtları saklanabilir.</p>"
       }
     ],
     "updated": "Güncelleme: 15 Aralık 2026"

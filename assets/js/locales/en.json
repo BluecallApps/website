@@ -12,7 +12,8 @@
     "skip": "Skip to content",
     "terms": "Terms",
     "refunds": "Refunds",
-    "pricing": "Pricing"
+    "pricing": "Pricing",
+    "account": "My account"
   },
   "common": {
     "brand": "BlueCall",
@@ -44,7 +45,8 @@
     "languageError": "The language could not load. Please try again.",
     "diagramNote": "One client controls call audio at a time.",
     "developerTitle": "Ahmed Barbary",
-    "developerBio": "Independent freelance developer of BlueCall."
+    "developerBio": "Independent freelance developer of BlueCall.",
+    "locale": "en"
   },
   "home": {
     "eyebrow": "7-day free trial",
@@ -349,6 +351,11 @@
         "id": "contact",
         "title": "11. Contact",
         "html": "<p>Developer: Ahmed Barbary. For privacy questions, Host account requests or support correspondence, email <a href=\"mailto:support@bluecall.store\">support@bluecall.store</a>.</p>"
+      },
+      {
+        "id": "web-account-payment",
+        "title": "Account and payment data",
+        "html": "<p>Website email/password sign-in uses the same Firebase project as BlueCall Host. Account data includes email, Host model and a device identifier; license data includes status and access dates. Billing name, email and phone are used to process the selected subscription and support payment enquiries. Live card entry is hosted by XPay; BlueCall does not collect card numbers or security codes. Payment previews do not charge or activate access. Contact support@bluecall.store for privacy requests; legally required transaction records may be retained.</p>"
       }
     ],
     "updated": "Updated December 15, 2026"
