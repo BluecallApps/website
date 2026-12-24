@@ -1,4 +1,4 @@
-import {FIREBASE} from './account-config.js';
+import {FIREBASE} from './account-config.js?v=validation20261224r2';
 const KEY='bluecall-web-session';
 let session=null, refreshWork=null;
 try { session=JSON.parse(sessionStorage.getItem(KEY)||'null'); } catch {}
@@ -14,7 +14,7 @@ const auth=(action,body)=>request(`https://identitytoolkit.googleapis.com/v1/acc
 export async function signIn(email,password,create=false){
  const {data}=await auth(create?'signUp':'signInWithPassword',{email:email.trim(),password,returnSecureToken:true});
  save({uid:data.localId,email:data.email,idToken:data.idToken,refreshToken:data.refreshToken,expires:Date.now()+Number(data.expiresIn)*1000});
- // Verification is a separate action so delivery failure cannot erase a successful account creation.
+ // Firebase creates a pending Auth identity. Registration completes only after a trusted verification check.
  return currentUser();
 }
 export async function idToken(force=false){
@@ -33,6 +33,16 @@ export async function idToken(force=false){
 }
 export async function sendVerification(){await auth('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:await idToken()});}
 export async function resetPassword(email){await auth('sendOobCode',{requestType:'PASSWORD_RESET',email:email.trim()});}
+export async function accountIdentity(){
+ const owner=currentUser();if(!owner)throw Error('SIGNED_OUT');
+ const {data}=await auth('lookup',{idToken:await idToken()});const user=data.users?.[0];
+ if(user?.localId!==owner.uid||user.disabled||currentUser()?.uid!==owner.uid)throw Error('INVALID_SESSION');
+ return user;
+}
+export async function confirmVerifiedEmail(){
+ const user=await accountIdentity();if(user.emailVerified!==true)throw Error('EMAIL_NOT_VERIFIED');
+ await idToken(true);if(currentUser()?.uid!==user.localId)throw Error('SIGNED_OUT');return user;
+}
 export function decodeFields(doc){return Object.fromEntries(Object.entries(doc?.fields||{}).map(([k,v])=>[k,v.stringValue??v.timestampValue??v.booleanValue??v.integerValue??null]));}
 export function subscriptionView(license,now){
  const start=Date.parse(license.startedAt), end=license.state==='trial'&&Number.isFinite(start)?start+7*86400000:Date.parse(license.expiresAt);
@@ -41,9 +51,8 @@ export function subscriptionView(license,now){
 }
 export async function readAccount(){
  const owner=currentUser();if(!owner)throw Error('SIGNED_OUT');
- const {data}=await auth('lookup',{idToken:await idToken()});const user=data.users?.[0];
- if(user?.localId!==owner.uid)throw Error('INVALID_SESSION');
- if(!user.emailVerified)return {user,profile:{},license:{},subscription:{status:'unverified',plan:'unspecified'}};
+ const user=await accountIdentity();
+ if(user.emailVerified!==true)return {user,profile:{},license:{},subscription:{status:'unverified',plan:'unspecified'}};
  // The refreshed claim is needed by existing email_verified Firestore rules.
  const token=await idToken(true);
  const read=async collection=>{try{return await request(`https://firestore.googleapis.com/v1/projects/${FIREBASE.projectId}/databases/(default)/documents/${collection}/${encodeURIComponent(owner.uid)}`,null,token,'GET');}catch(e){if(e.status===404)return {data:{},date:null};throw e;}};

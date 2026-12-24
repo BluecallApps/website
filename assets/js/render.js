@@ -1,8 +1,8 @@
-import { bidiHtml } from './bidi.js?v=account20261224';
-import { comparison } from './comparison.js';
-import { diagram } from './diagram.js?v=account20261224';
-import { config } from './config.js';
-import { pricing } from './pricing.js?v=account20261224';
+import { bidiHtml } from './bidi.js?v=validation20261224r2';
+import { comparison } from './comparison.js?v=validation20261224r2';
+import { diagram } from './diagram.js?v=validation20261224r2';
+import { config } from './config.js?v=validation20261224r2';
+import { pricing } from './pricing.js?v=validation20261224r2';
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines = text => esc(text).replaceAll('\n', '<br>');
 export const icon = (name, cls='') => {

@@ -1,12 +1,18 @@
-import {PAYMENT,PLANS} from './account-config.js';
-import {idToken} from './firebase-account.js';
+import {PAYMENT,PLANS} from './account-config.js?v=validation20261224r2';
+import {idToken,readAccount} from './firebase-account.js?v=validation20261224r2';
+import {mobileNumber} from './mobile-number.js?v=validation20261224r2';
 export function validateOrder(plan,details){
  if(!Object.hasOwn(PLANS,plan))throw Error('INVALID_PLAN');
- if(!details.accepted||typeof details.name!=='string'||details.name.trim().length<2||details.name.length>100||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(details.email)||!/^\+?[0-9 ()-]{7,24}$/.test(details.phone))throw Error('INVALID_INPUT');
- return {plan,customer:{name:details.name.trim(),email:details.email.trim(),phone:details.phone.trim()},accepted:true,policyVersion:PAYMENT.policyVersion};
+ if(details.accepted!==true||typeof details.name!=='string'||details.name.trim().length<2||details.name.length>100||typeof details.email!=='string'||details.email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(details.email.trim()))throw Error('INVALID_INPUT');
+ return {plan,phoneCountry:details.phoneCountry,customer:{name:details.name.trim(),email:details.email.trim(),phone:mobileNumber(details.phoneCountry,details.phone)},accepted:true,policyVersion:PAYMENT.policyVersion};
 }
 export async function startCheckout(plan,details){
  const order=validateOrder(plan,details);
+ // Recheck at submit time, including preview. DOM/session flags cannot waive verification.
+ const record=await readAccount();
+ if(record.user.emailVerified!==true)throw Error('EMAIL_NOT_VERIFIED');
+ if(order.customer.email!==record.user.email)throw Error('INVALID_INPUT');
+ if(!record.profile.deviceId||record.profile.deviceId!==record.license.deviceId||!['trial','active'].includes(record.license.state))throw Error('HOST_NOT_ELIGIBLE');
  if(PAYMENT.mode==='XPAY_SANDBOX_PREVIEW')return {preview:true};
  if(!PAYMENT.endpoint||!PAYMENT.endpoint.startsWith('https://'))throw Error('PAYMENT_UNAVAILABLE');
  // Reuse a request identity across network retries for the same order in this tab.
