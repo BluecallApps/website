@@ -25,5 +25,6 @@ export const config = Object.freeze({
     "version": "0.3.26",
     "build": null,
     "sha256": "b6ec1ec9d104457587a6717dfdb499a446674284ad9a2b72b9fd5be1174579d0"
-  }
+  },
+  "macos": {"url": null, "version": "0.3.26", "build": null}
 });

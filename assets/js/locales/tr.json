@@ -52,12 +52,12 @@
     "eyebrow": "7 günlük ücretsiz deneme",
     "trialNote": "Kart gerekmez.",
     "title": "Dört SIM’e kadar.\nElinizde tek telefon.",
-    "intro": "Ana telefonunuzda iki SIM bulundurun ve ikinci Android telefonunuzdaki iki SIM’e daha BlueCall üzerinden erişin. Kurulumdan sonra ikinci telefonunuzu yakında, cebinizde tutun; desteklenen aramalarını ve SMS’lerini ana telefonunuzdan yönetin veya yardımcı uygulamayla kişisel Windows bilgisayarınızdan arama yapıp yanıtlayın.",
+    "intro": "Ana telefonunuzda iki SIM bulundurun ve ikinci Android telefonunuzdaki iki SIM’e daha BlueCall üzerinden erişin. Kurulumdan sonra ikinci telefonunuzu yakında, cebinizde tutun; desteklenen aramalarını ve SMS’lerini ana telefonunuzdan yönetin veya yardımcı uygulamayla kişisel Windows bilgisayarınızdan arama yapıp yanıtlayın. Intel ve Apple Silicon işlemcili Mac’ler için ön izleme sürümü test aşamasında.",
     "note": "Bulut üzerinden arama aktarımı yoktur. Android Host kurulumu gerekir.",
     "host": "Android Host",
     "hostSub": "Ek SIM kartlarınız burada kalır",
     "client": "Ana cihazınız",
-    "clientSub": "iPhone · Android · Windows",
+    "clientSub": "iPhone · Android · Windows · macOS",
     "link": "Şifreli yerel bağlantı",
     "bluetooth": "Bluetooth",
     "wifi": "Yerel Wi-Fi",
@@ -85,7 +85,7 @@
       ],
       [
         "Host cebinizde kalsın",
-        "Ana telefonunuzdaki BlueCall ile Host’un iki SIM’inden desteklenen aramaları ve mesajları yönetin. İki telefonu da yakınınızda tutun; Windows da eşlikçi cihaz olarak bağlanabilir."
+        "Ana telefonunuzdaki BlueCall ile Host’un iki SIM’inden desteklenen aramaları ve mesajları yönetin. İki telefonu da yakınınızda tutun; Windows ve macOS da eşlikçi cihaz olarak bağlanabilir."
       ]
     ],
     "featuresLabel": "GÜNLÜK KULLANIM İÇİN TASARLANDI",
@@ -103,8 +103,8 @@
       ],
       [
         "Cihazlarınız bir arada.",
-        "Aramalar ve isteğe bağlı mesajlar için iPhone ve Android istemcileri, ayrıca Windows yardımcı uygulaması.",
-        "Üç platform"
+        "Aramalar ve isteğe bağlı mesajlar için iPhone ve Android istemcileri, ayrıca Windows ve macOS yardımcı uygulaması.",
+        "Dört platform"
       ],
       [
         "Gizlilik yakınınızda başlar.",
@@ -118,7 +118,7 @@
       ],
       [
         "Mesajlarınız. İki yönlü.",
-        "Host SIM’inizi kullanarak iPhone, Android telefon veya Windows istemcinizden normal SMS gönderin ve alın. Host üzerinde SMS yönlendirmesini ve izinlerini açın; operatör ücretleri geçerlidir.",
+        "Host SIM’inizi kullanarak iPhone, Android telefon veya Windows ve macOS istemcinizden normal SMS gönderin ve alın. Host üzerinde SMS yönlendirmesini ve izinlerini açın; operatör ücretleri geçerlidir.",
         "SMS gönderme ve alma"
       ],
       [
@@ -232,7 +232,10 @@
     "pocketNote": "Kurulumdan sonra ikinci Android telefonunuzu yakında, cebinizde tutun.",
     "pcLabel": "Kişisel bilgisayarınızda da",
     "pcTitle": "Aramalarınız bilgisayarınızda.",
-    "pcText": "Kişisel Windows bilgisayarınızdan Android Host üzerinden arama yapın ve gelen aramaları yanıtlayın. Kurulumdan sonra telefonunuz yakında, cebinizde kalsın. Windows yardımcı uygulamasını açık, bilgisayarı uyanık tutun."
+    "pcText": "Kişisel Windows bilgisayarınızdan Android Host üzerinden arama yapın ve gelen aramaları yanıtlayın. Kurulumdan sonra telefonunuz yakında, cebinizde kalsın. Windows yardımcı uygulamasını açık, bilgisayarı uyanık tutun. Intel ve Apple Silicon işlemcili Mac’ler için ön izleme sürümü test aşamasında.",
+    "macos": "Mac için BlueCall",
+    "macosText": "Intel ve Apple Silicon işlemcili Mac’lerde aramadan önce Basic, SD veya HD seçin. SD ve HD için Wi-Fi ve uyumlu bir Android Host gerekir.",
+    "macosSoon": "Ön izleme · Yakında indirilebilir"
   },
   "setup": {
     "title": "İyi bir bağlantı\nburada başlar.",
@@ -274,6 +277,11 @@
         "id": "iphone",
         "title": "7. iPhone'unuzu eşleştirin ve erişime izin verin",
         "html": "<ol>\n        <li><strong>BlueCall → Ağ geçidi (Gateway)</strong> bölümünü açın. <strong>Host QR kodunu tara (Scan Host QR code)</strong> seçeneğine dokunun. Zaten kayıtlı bir Host varsa bu seçeneği görmek için <strong>Host ekle / değiştir (Add / Switch Host)</strong> bölümünü genişletin.</li>\n        <li>Kamera erişimine izin verin ve Android Host'un gösterdiği <strong>iPhone eşleştirme QR kodunu</strong> tarayın.</li>\n        <li>Bağlantı otomatik başlamazsa <strong>Host'a bağlan (Connect to Host)</strong> seçeneğine dokunun. Ağ geçidi bölümünde <strong>Bağlandı (Connected)</strong> yazısı görünene ve Host'un SIM bilgileri hazır olana kadar iki uygulamayı da açık tutun.</li>\n        <li>İlgili özellikleri kullanırken gösterilen iOS izin istemlerine izin verin. Aramaları test etmeden önce aşağıdaki erişimleri gözden geçirin.</li>\n      </ol>\n      <table>\n        <caption>iPhone'unuzdaki izinler</caption>\n        <thead><tr><th scope=\"col\">İzin</th><th scope=\"col\">Amaç</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">Kamera</th><td>Host QR kodunu taramak.</td></tr>\n          <tr><th scope=\"row\">Bluetooth</th><td>Bluetooth yedek yolu da dâhil olmak üzere eşleştirilmiş Host'u keşfetmek ve ona bağlanmak.</td></tr>\n          <tr><th scope=\"row\">Mikrofon</th><td>Arama sırasında sesinizi göndermek.</td></tr>\n          <tr><th scope=\"row\">Yerel Ağ</th><td>Yerel Wi-Fi veya Host'un erişim noktası üzerinden Host'a ulaşmak. Yerel kanal bağlanırken iOS sorduğunda izin verin.</td></tr>\n          <tr><th scope=\"row\">Bildirimler</th><td>BlueCall uyarılarına, seslere ve Kilitli Ekran bildirimlerine izin verin. Odak, sessiz mod ve sistem politikası uyarıların gösterimini etkileyebilir.</td></tr>\n          <tr><th scope=\"row\">Kişiler — isteğe bağlı</th><td>iPhone kişi adlarını göstermek ve kişi özelliklerini kullanmak. Bu izin, Android Host'un kişi erişiminden ayrıdır.</td></tr>\n        </tbody>\n      </table>\n      <p>Reddedilen erişimi yeniden vermek için iPhone'da <strong>Ayarlar → Uygulamalar → BlueCall</strong> bölümünü açın (eski iOS sürümlerinde <strong>Ayarlar → BlueCall</strong>). Bluetooth, Yerel Ağ, Kamera, Mikrofon ve Kişiler erişimleri <strong>Gizlilik ve Güvenlik</strong> altında da bulunabilir; bildirimler <strong>Bildirimler → BlueCall</strong> bölümündedir.</p>\n      <p>Telefon kilitliyken yeniden bağlanma denemeleri istiyorsanız BlueCall'da <strong>Arka plan modu (Background mode)</strong> açık kalsın. Bluetooth'u açık tutun ve BlueCall'u uygulama değiştiriciden kaydırarak kapatmayın: zorla kapatma, uygulamayı yeniden açana kadar arka planda geri yüklemeyi engelleyebilir. Gelen aramalar, iOS izin verdiğinde CallKit'i kullanır; kendi telefonunuz kilitliyken gelen aramaları doğrulayın.</p>\n    <details><summary>Android İstemcisi ve Windows eşleştirmesi</summary><div class=\"disclosure-body\"><p><strong>Android İstemcisi:</strong> ayrı İstemci APK'sını ana telefonunuza yükleyin (Android 8 ve üzeri). Host'ta Android istemcisi kayıt QR kodunu seçin. İstemcinin Ağ geçidi bölümünde bu QR kodunu tarayıp bağlanın. Bluetooth/yakındaki cihazlar, mikrofon ve bildirim erişimlerine izin verin; kamera QR taraması için kullanılır, kişiler ise isteğe bağlıdır. Arka plan erişimini açık tutun ve her iki yöndeki aramaları doğrulayın. Host izinleri ve ses yardımcısı kurulumu yine gereklidir.</p><p><strong>Windows:</strong> Host'ta <strong>Cihazları yönet → Cihaz ekle → Windows</strong> yolunu, bilgisayarda ise <strong>Host eşleştir (Pair a Host)</strong> seçeneğini kullanıp altı haneli kodu girin. Kod iki dakika sonra sona erer ve en fazla beş denemeye izin verir. Bilgisayarı uyanık, Bluetooth'u ve uygulamayı açık tutun. Windows yardımcı uygulaması arama, SIM seçimi ve yerel Wi-Fi üzerinden ses aktarımını destekler. Belirli özellikler ve sınırlamalar için sürüm notlarına bakın. Arama sesinin kontrolü aynı anda yalnızca bir istemcide olabilir.</p></div></details>"
+      },
+      {
+        "id": "macos",
+        "title": "Mac için BlueCall",
+        "html": "<p>Intel ve Apple Silicon işlemcili Mac’lerde aramadan önce Basic, SD veya HD seçin. SD ve HD için Wi-Fi ve uyumlu bir Android Host gerekir.</p><p>Android Host’ta Cihazlar, Cihaz ekle ve ardından Windows’u seçin. Mac’inizdeki BlueCall uygulamasına altı haneli kodu girin. Host aynı anda yalnızca bir Windows veya macOS bilgisayarıyla eşleşebilir. İstendiğinde Bluetooth ve mikrofon erişimine izin verin. Mac’i uyanık ve uygulamayı açık tutun.</p>"
       },
       {
         "id": "wifi",

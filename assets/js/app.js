@@ -1,6 +1,6 @@
 import { bidiText } from './bidi.js?v=host179r1';
-import {render} from './render.js?v=bc41a65a0c6bbb';
-import {config} from './config.js?v=bc41a65a0c6bbb';
+import {render} from './render.js?v=mac0326a';
+import {config} from './config.js?v=mac0326a';
 import {mountPricing} from './pricing.js?v=host179r1';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
@@ -9,7 +9,7 @@ let active='en', request=0, observer, scrollCleanup;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function stored(key){try{return localStorage.getItem(key);}catch{return null;}}
 function save(key,value){try{localStorage.setItem(key,value);}catch{}}
-async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=windows0326`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
+async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=mac0326a`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
 function localizedLinks(){document.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(!raw||/^(https?:|mailto:|tel:)/.test(raw)||a.hasAttribute('download'))return;const u=new URL(raw,location.href);if(u.pathname.endsWith('.html')||raw.startsWith('#')){u.searchParams.set('lang',active);a.href=u.pathname+u.search+u.hash;}});}
 function mount(d){
   observer?.disconnect();scrollCleanup?.();
@@ -53,6 +53,12 @@ async function refreshReleaseCatalog(){
    const url=new URL(w.download_url),old=config.windows.version.split('.').map(Number),next=w.version.split('.').map(Number);
    const newer=next[0]>old[0]||next[0]===old[0]&&(next[1]>old[1]||next[1]===old[1]&&next[2]>=old[2]);
    if(newer&&url.origin===config.origin&&!url.username&&!url.password&&url.pathname.endsWith('.zip'))updates.windows={url:url.pathname+url.search,version:w.version,sha256:w.sha256,build:null};
+  }
+  const mac=catalog.releases?.macos;
+  if(mac?.platform==='macos'&&mac.role==='client'&&mac.channel==='production'&&mac.download_status==='ready'&&/^\d+\.\d+\.\d+$/.test(mac.version)&&/^[a-f0-9]{64}$/.test(mac.sha256)&&Number.isSafeInteger(mac.size_bytes)&&mac.size_bytes>0&&mac.size_bytes<=200*1024*1024){
+   const url=new URL(mac.download_url),old=config.macos.version.split('.').map(Number),next=mac.version.split('.').map(Number);
+   const newer=next[0]>old[0]||next[0]===old[0]&&(next[1]>old[1]||next[1]===old[1]&&next[2]>=old[2]);
+   if(newer&&url.origin===config.origin&&!url.hash&&url.pathname.startsWith('/downloads/')&&!url.username&&!url.password&&url.pathname.endsWith('.zip'))updates.macos={url:url.pathname+url.search,version:mac.version,sha256:mac.sha256,build:null};
   }
   for(const [id,release]of Object.entries(updates))Object.assign(config[id],release);
  }catch{}
