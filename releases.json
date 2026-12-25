@@ -42,13 +42,13 @@
     "windows": {
       "platform": "windows",
       "role": "client",
-      "channel": "preview",
-      "version": "0.3.21",
+      "channel": "production",
+      "version": "0.3.26",
       "build": null,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-v0.3.21-x64-native.zip",
-      "size_bytes": 33660330,
-      "sha256": "837607bc699c716da86ddccd819b894e4275a1b22aeaa8cbac7d0c2720e07cbc",
+      "download_url": "https://bluecall.store/downloads/BlueCall-Windows-ProtectionMode-v0.3.26-x64-native.zip",
+      "size_bytes": 34041262,
+      "sha256": "b6ec1ec9d104457587a6717dfdb499a446674284ad9a2b72b9fd5be1174579d0",
       "signer_certificate_sha256": null
     }
   }

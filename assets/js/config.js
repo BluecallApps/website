@@ -21,9 +21,9 @@ export const config = Object.freeze({
     "sha256": "4d7d4135ea4830d0738997079fe23040080f84c8209dfeda23c09ba78eabe179"
   },
   "windows": {
-    "url": "downloads/BlueCall-Windows-v0.3.21-x64-native.zip",
-    "version": "0.3.21",
+    "url": "downloads/BlueCall-Windows-ProtectionMode-v0.3.26-x64-native.zip",
+    "version": "0.3.26",
     "build": null,
-    "sha256": "837607bc699c716da86ddccd819b894e4275a1b22aeaa8cbac7d0c2720e07cbc"
+    "sha256": "b6ec1ec9d104457587a6717dfdb499a446674284ad9a2b72b9fd5be1174579d0"
   }
 });
