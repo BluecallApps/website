@@ -1,5 +1,5 @@
-import {parsePhoneNumberFromString,getCountries,getCountryCallingCode,getExampleNumber} from './vendor/libphonenumber-max.js?v=validation20261224r2';
-import {examples} from './vendor/mobile-examples.js?v=validation20261224r2';
+import {parsePhoneNumberFromString,getCountries,getCountryCallingCode,getExampleNumber} from './vendor/libphonenumber-max.js?v=host179r1';
+import {examples} from './vendor/mobile-examples.js?v=host179r1';
 export const mobileCountries=Object.freeze(getCountries());
 export const callingCode=country=>getCountryCallingCode(country);
 export function asciiDigits(value){return String(value??'').replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-0x660)).replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-0x6f0));}

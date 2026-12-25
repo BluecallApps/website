@@ -1,4 +1,10 @@
 const strings={
+ offer:['7-Day Free Trial (No Card Required)','تجربة مجانية ٧ أيام بدون بطاقة','7 günlük ücretsiz deneme (kart gerekmez)','۷ دن کی مفت آزمائش (کارڈ درکار نہیں)'],
+ firstBind:['Starts automatically when you first connect an eligible Android Host after email verification. One trial per account, device and SIM.','تبدأ تلقائيًا عند ربط أول جهاز Host مؤهل بعد تأكيد البريد. تجربة واحدة لكل حساب وجهاز وشريحة.','E-postanızı doğrulayıp uygun Android Host cihazını ilk kez bağladığınızda otomatik başlar. Hesap, cihaz ve SIM başına bir deneme.','ای میل کی تصدیق اور اہل Android Host کے پہلے کنکشن پر خود شروع ہوتی ہے۔ ہر اکاؤنٹ، ڈیوائس اور سم کے لیے ایک بار۔'],
+ daysLeft:['days left','يوم متبقي','gün kaldı','دن باقی'],
+ oneLeft:['1 day left','متبقي يوم واحد','1 gün kaldı','ایک دن باقی'],
+ used:['Trial Used on This Device / Trial Expired','استُخدمت التجربة على هذا الجهاز أو انتهت مدتها','Deneme bu cihazda kullanıldı veya sona erdi','اس ڈیوائس پر آزمائش استعمال ہو چکی یا ختم ہو گئی ہے'],
+ trialExpired:['Trial Expired','انتهت التجربة','Deneme sona erdi','آزمائش ختم ہو گئی'],
  'verify-email':['Verify your email','تأكيد البريد الإلكتروني','E-postanızı doğrulayın','ای میل کی تصدیق کریں'],
  registrationPending:['Step 2 of 2 — registration pending verification','الخطوة 2 من 2 — التسجيل ينتظر تأكيد البريد','Adım 2 / 2 — kayıt doğrulama bekliyor','مرحلہ 2 از 2 — رجسٹریشن تصدیق کی منتظر ہے'],
  verificationRequired:['Open the verification link in your email, then check below. Registration and payment stay blocked until Firebase confirms your email.','افتح رابط التأكيد في بريدك، ثم اضغط زر التحقق أدناه. لن يكتمل التسجيل ولن تتمكن من الدفع حتى يتم تأكيد بريدك في Firebase.','E-postanızdaki doğrulama bağlantısını açın, ardından aşağıdan kontrol edin. Firebase e-postayı doğrulayana kadar kayıt ve ödeme engellenir.','ای میل میں تصدیقی لنک کھولیں، پھر نیچے تصدیق چیک کریں۔ Firebase کی تصدیق تک رجسٹریشن اور ادائیگی بند رہیں گی۔'],

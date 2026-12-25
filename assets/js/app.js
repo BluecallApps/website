@@ -1,7 +1,7 @@
-import { bidiText } from './bidi.js?v=validation20261224r2';
-import {render} from './render.js?v=validation20261224r2';
-import {config} from './config.js?v=validation20261224r2';
-import {mountPricing} from './pricing.js?v=validation20261224r2';
+import { bidiText } from './bidi.js?v=host179r1';
+import {render} from './render.js?v=bc804a2b550349';
+import {config} from './config.js?v=bc804a2b550349';
+import {mountPricing} from './pricing.js?v=host179r1';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
 const cache=new Map();
@@ -9,7 +9,7 @@ let active='en', request=0, observer, scrollCleanup;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function stored(key){try{return localStorage.getItem(key);}catch{return null;}}
 function save(key,value){try{localStorage.setItem(key,value);}catch{}}
-async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=validation20261224r2`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
+async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=host179r1`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
 function localizedLinks(){document.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(!raw||/^(https?:|mailto:|tel:)/.test(raw)||a.hasAttribute('download'))return;const u=new URL(raw,location.href);if(u.pathname.endsWith('.html')||raw.startsWith('#')){u.searchParams.set('lang',active);a.href=u.pathname+u.search+u.hash;}});}
 function mount(d){
   observer?.disconnect();scrollCleanup?.();

@@ -1,9 +1,9 @@
-import {header,footer} from './render.js?v=validation20261224r2';
-import {copy} from './account-copy.js?v=validation20261224r2';
-import {pageContent,accountDetails,route} from './account-ui.js?v=validation20261224r2';
-import {currentUser,signIn,signOut,sendVerification,resetPassword,readAccount,accountIdentity,confirmVerifiedEmail} from './firebase-account.js?v=validation20261224r2';
-import {startCheckout,validateOrder} from './checkout-adapter.js?v=validation20261224r2';
-import {mobileNumber,mobileExample} from './mobile-number.js?v=validation20261224r2';
+import {header,footer} from './render.js?v=host179r1';
+import {copy} from './account-copy.js?v=host179r1';
+import {pageContent,accountDetails,route} from './account-ui.js?v=host179r1';
+import {currentUser,signIn,signOut,sendVerification,resetPassword,readAccount,accountIdentity,confirmVerifiedEmail} from './firebase-account.js?v=host179r1';
+import {startCheckout,validateOrder,checkoutEligible} from './checkout-adapter.js?v=host179r1';
+import {mobileNumber,mobileExample} from './mobile-number.js?v=host179r1';
 const query=new URLSearchParams(location.search),page=document.body.dataset.page;
 const lang=['en','ar','tr','ur'].includes(query.get('lang'))?query.get('lang'):'en';
 const plan=['monthly','annual'].includes(query.get('plan'))?query.get('plan'):'monthly';
@@ -53,13 +53,22 @@ if(page==='verify-email'){
   await inspect(true);
  }
 }
+let refreshTimer, snapshotNumber=0;
 async function loadAccount(){
+ const current=++snapshotNumber;
+ clearTimeout(refreshTimer);
  if(!currentUser()){location.replace(route('login',lang,plan));return;}
  message.textContent=t.loading;document.getElementById('account-record').innerHTML='';
- try{const r=await readAccount();if(r.user.emailVerified!==true){location.replace(verificationRoute());return;}document.getElementById('account-record').innerHTML=accountDetails(r,lang);message.textContent='';}
+ try{const r=await readAccount();if(current!==snapshotNumber)return;if(r.user.emailVerified!==true){location.replace(verificationRoute());return;}document.getElementById('account-record').innerHTML=accountDetails(r,lang);message.textContent='';
+ if(['trial','active'].includes(r.subscription.status)){
+  const remaining=Date.parse(r.subscription.end)-r.serverAt;
+  const next=r.subscription.status==='trial'?(remaining-1)%86400000+1:remaining;
+  refreshTimer=setTimeout(()=>{if(!document.hidden)loadAccount();},Math.min(next+100,2147483647));
+ }}
  catch(e){showError(e);}
 }
 if(page==='account'){
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadAccount();});
  document.getElementById('logout').onclick=()=>{signOut();location.replace(route('login',lang));};
  document.getElementById('refresh').onclick=()=>busy(document.querySelector('.account-actions'),loadAccount);
  await loadAccount();
@@ -85,7 +94,7 @@ if(page==='checkout'){
   else if(!r.profile.deviceId||!r.license.deviceId)auth.textContent=t.noHost;
   else if(r.profile.deviceId!==r.license.deviceId)auth.textContent=t.deviceMismatch;
   else if(r.subscription.status==='blocked')auth.textContent=t.blocked;
-  else if(!['trial','active'].includes(r.license.state))auth.textContent=t.inactive;
+  else if(!checkoutEligible(r))auth.textContent=t.inactive;
   else {auth.textContent=r.user.email;eligible=true;}
  }catch{auth.textContent=t.error;}finally{update();}}
  form.onsubmit=async e=>{

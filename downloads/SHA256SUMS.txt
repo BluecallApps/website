@@ -1,3 +1,3 @@
-a01cc4d6d3f24a4373d5e64c74368e57e0ea80773cbc19ec04ca07ef9118b4af  BlueCall-Host-ProtectionMode-v2.0.73-build178.apk
+650b2c9db56a2d61ecbaa89a9a8224c389be08efb1b5eac83bbe045e70f75cac  BlueCall-Host-179-release.apk
 4d7d4135ea4830d0738997079fe23040080f84c8209dfeda23c09ba78eabe179  BlueCall-Android-Client-ProtectionMode-v2.0.73-build186.apk
 837607bc699c716da86ddccd819b894e4275a1b22aeaa8cbac7d0c2720e07cbc  BlueCall-Windows-v0.3.21-x64-native.zip

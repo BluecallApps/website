@@ -1,4 +1,4 @@
-import {FIREBASE} from './account-config.js?v=validation20261224r2';
+import {FIREBASE} from './account-config.js?v=host179r1';
 const KEY='bluecall-web-session';
 let session=null, refreshWork=null;
 try { session=JSON.parse(sessionStorage.getItem(KEY)||'null'); } catch {}
@@ -45,19 +45,36 @@ export async function confirmVerifiedEmail(){
 }
 export function decodeFields(doc){return Object.fromEntries(Object.entries(doc?.fields||{}).map(([k,v])=>[k,v.stringValue??v.timestampValue??v.booleanValue??v.integerValue??null]));}
 export function subscriptionView(license,now){
- const start=Date.parse(license.startedAt), end=license.state==='trial'&&Number.isFinite(start)?start+7*86400000:Date.parse(license.expiresAt);
- const status=license.state==='blocked'?'blocked':!Number.isFinite(end)?'inactive':!Number.isFinite(now)?'unknown':end<=now?'expired':['active','trial'].includes(license.state)?license.state:'inactive';
- return {status,plan:license.state==='trial'?'trial':['monthly','annual'].includes(license.plan)?license.plan:'unspecified',start:Number.isFinite(start)?new Date(start).toISOString():null,end:Number.isFinite(end)?new Date(end).toISOString():null};
+ const day=86400000, start=Date.parse(license.startedAt);
+ const paid=['status','paidExpiresAt','xpayTransactionId'].some(key=>Object.hasOwn(license,key));
+ const trial=!paid&&license.state==='trial';
+ const plan=trial?'trial':['monthly','annual'].includes(license.plan)?license.plan:'unspecified';
+ const end=paid?Date.parse(license.paidExpiresAt):trial?start+7*day:license.state==='active'?Date.parse(license.expiresAt):NaN;
+ let status='inactive';
+ if(license.state==='blocked'||license.status==='blocked')status='blocked';
+ else if(!Number.isFinite(now)||now<=0)status='unknown';
+ else if(!paid&&license.state==='used')status='used';
+ else if(paid&&license.status==='expired')status='expired';
+ else if(paid&&(license.status!=='active'||plan==='unspecified'||typeof license.xpayTransactionId!=='string'||!license.xpayTransactionId.trim()))status='inactive';
+ else if(trial&&(!(start>0)||start>now))status='inactive';
+ else if(end>0)status=end<=now?'expired':trial?'trial':'active';
+ return {status,plan,start:start>0?new Date(start).toISOString():null,end:end>0?new Date(end).toISOString():null,daysLeft:status==='trial'?Math.ceil((end-now)/day):0};
 }
 export async function readAccount(){
  const owner=currentUser();if(!owner)throw Error('SIGNED_OUT');
  const user=await accountIdentity();
  if(user.emailVerified!==true)return {user,profile:{},license:{},subscription:{status:'unverified',plan:'unspecified'}};
- // The refreshed claim is needed by existing email_verified Firestore rules.
  const token=await idToken(true);
- const read=async collection=>{try{return await request(`https://firestore.googleapis.com/v1/projects/${FIREBASE.projectId}/databases/(default)/documents/${collection}/${encodeURIComponent(owner.uid)}`,null,token,'GET');}catch(e){if(e.status===404)return {data:{},date:null};throw e;}};
- const [profile,license]=await Promise.all([read('accounts'),read('licenses')]);
+ const root='projects/'+FIREBASE.projectId+'/databases/(default)/documents';
+ const documents=['accounts','licenses'].map(collection=>root+'/'+collection+'/'+owner.uid);
+ const {data}=await request('https://firestore.googleapis.com/v1/'+root+':batchGet',{documents},token);
  if(currentUser()?.uid!==owner.uid)throw Error('SIGNED_OUT');
- const fields=decodeFields(license.data),model=decodeFields(profile.data);
- return {user,profile:model,license:fields,subscription:subscriptionView(fields,Date.parse(license.date))};
+ if(!Array.isArray(data)||data.length!==2)throw Error('INVALID_SNAPSHOT');
+ const [account,grant]=documents.map(name=>data.find(row=>row.found?.name===name||row.missing===name));
+ const now=Date.parse(grant?.readTime);
+ if(!account||!grant||!Number.isFinite(now))throw Error('INVALID_SNAPSHOT');
+ const profile=decodeFields(account.found),license=decodeFields(grant.found);
+ for(const key of ['startedAt','expiresAt','paidExpiresAt'])if(key in license)license[key]=grant.found.fields[key]?.timestampValue;
+ if('xpayTransactionId' in license)license.xpayTransactionId=grant.found.fields.xpayTransactionId?.stringValue;
+ return {user,profile,license,serverAt:now,subscription:subscriptionView(license,now)};
 }
