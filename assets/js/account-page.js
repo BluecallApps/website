@@ -1,6 +1,6 @@
 import {header,footer} from './render.js?v=host179r1';
 import {copy} from './account-copy.js?v=host179r1';
-import {pageContent,accountDetails,route} from './account-ui.js?v=host179r1';
+import {pageContent,accountDetails,route} from './account-ui.js?v=admin1';
 import {currentUser,signIn,signOut,sendVerification,resetPassword,readAccount,accountIdentity,confirmVerifiedEmail} from './firebase-account.js?v=host179r1';
 import {startCheckout,validateOrder,checkoutEligible} from './checkout-adapter.js?v=host179r1';
 import {mobileNumber,mobileExample} from './mobile-number.js?v=host179r1';
@@ -53,13 +53,17 @@ if(page==='verify-email'){
   await inspect(true);
  }
 }
+let adminSession;
 let refreshTimer, snapshotNumber=0;
 async function loadAccount(){
  const current=++snapshotNumber;
+ adminSession?.abort();
  clearTimeout(refreshTimer);
  if(!currentUser()){location.replace(route('login',lang,plan));return;}
  message.textContent=t.loading;document.getElementById('account-record').innerHTML='';
  try{const r=await readAccount();if(current!==snapshotNumber)return;if(r.user.emailVerified!==true){location.replace(verificationRoute());return;}document.getElementById('account-record').innerHTML=accountDetails(r,lang);message.textContent='';
+ const controller=adminSession=new AbortController();
+ import('./admin-console.js?v=admin1').then(({mountAdmin})=>mountAdmin(r.user,lang,controller.signal)).catch(()=>{});
  if(['trial','active'].includes(r.subscription.status)){
   const remaining=Date.parse(r.subscription.end)-r.serverAt;
   const next=r.subscription.status==='trial'?(remaining-1)%86400000+1:remaining;
@@ -68,8 +72,10 @@ async function loadAccount(){
  catch(e){showError(e);}
 }
 if(page==='account'){
+ window.addEventListener('pagehide',()=>{++snapshotNumber;adminSession?.abort();});
+ window.addEventListener('pageshow',e=>{if(e.persisted)loadAccount();});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadAccount();});
- document.getElementById('logout').onclick=()=>{signOut();location.replace(route('login',lang));};
+ document.getElementById('logout').onclick=()=>{adminSession?.abort();signOut();location.replace(route('login',lang));};
  document.getElementById('refresh').onclick=()=>busy(document.querySelector('.account-actions'),loadAccount);
  await loadAccount();
 }

@@ -1,0 +1,112 @@
+import {FIREBASE} from './account-config.js?v=host179r1';
+import {idToken,currentUser} from './firebase-account.js?v=host179r1';
+import {copy} from './account-copy.js?v=host179r1';
+const labels={
+ title:['Manage accounts','إدارة الحسابات','Hesapları yönet','اکاؤنٹس کا نظم'],
+ close:['Close','إغلاق','Kapat','بند کریں'],refreshList:['Refresh list','تحديث القائمة','Listeyi yenile','فہرست تازہ کریں'],
+ find:['Search by email or model','ابحث بالبريد أو الموديل','E-posta veya model ara','ای میل یا ماڈل تلاش کریں'],
+ created:['Account created','تاريخ إنشاء الحساب','Hesap oluşturma tarihi','اکاؤنٹ بننے کا وقت'],
+ model:['Manufacturer and model','الشركة والموديل','Üretici ve model','کمپنی اور ماڈل'],
+ noDevice:['No phone recorded','لم يُسجّل موبايل بعد','Telefon kaydı yok','فون درج نہیں ہے'],
+ seen:['Last Host update','آخر تحديث من الـHost','Son Host güncellemesi','آخری Host اپ ڈیٹ'],
+ trialHistory:['7-day trial granted?','هل حصل على تجربة الـ٧ أيام؟','7 günlük deneme verildi mi?','۷ دن کا ٹرائل ملا؟'],
+ yes:['Yes','نعم','Evet','ہاں'],none:['No trial recorded','لا توجد تجربة مسجلة','Deneme kaydı yok','کوئی ٹرائل درج نہیں'],
+ deniedTrial:['No, device or SIM already used','لا، الجهاز أو الشريحة استُخدمت قبل كده','Hayır, cihaz veya SIM kullanılmış','نہیں، فون یا سم پہلے استعمال ہو چکی ہے'],
+ trialPeriod:['Original trial period','فترة التجربة الأصلية','İlk deneme dönemi','اصل ٹرائل کی مدت'],
+ manual:['Manual access','صلاحية يدوية','Manuel erişim','دستی رسائی'],
+ role:['Administrator','مسؤول','Yönetici','منتظم'],
+ block:['Suspend Host access','إيقاف الـHost','Host erişimini durdur','Host رسائی روکیں'],
+ unblock:['Restore Host access','فك إيقاف الـHost','Host erişimini geri aç','Host رسائی بحال کریں'],
+ extend:['Add days','مدّ الصلاحية','Gün ekle','دن بڑھائیں'],days:['Days','عدد الأيام','Gün','دن'],
+ waiting:['Waiting for the Mac service…','في انتظار خدمة الماك…','Mac servisi bekleniyor…','میک سروس کا انتظار ہے…'],
+ timeout:['No confirmation. Check the Mac and refresh before retrying. Requests expire after 60 seconds.','لم يصل تأكيد. راجع خدمة الماك وحدّث القائمة قبل إعادة المحاولة. ينتهي الطلب بعد ٦٠ ثانية.','Onay gelmedi. Mac’i kontrol edip tekrar denemeden önce yenileyin. İstek 60 saniyede sona erer.','تصدیق نہیں ہوئی۔ میک دیکھیں اور دوبارہ کوشش سے پہلے تازہ کریں۔ درخواست ۶۰ سیکنڈ میں ختم ہو گی۔'],
+ stale:['The record changed. Refresh the list.','اتغيّرت البيانات. حدّث القائمة.','Kayıt değişti. Listeyi yenileyin.','ریکارڈ بدل گیا۔ فہرست تازہ کریں۔'],
+ done:['Saved','تم الحفظ','Kaydedildi','محفوظ ہو گیا'],
+ empty:['No matching accounts','مفيش حسابات مطابقة','Eşleşen hesap yok','کوئی اکاؤنٹ نہیں ملا'],
+ loginAgain:['Sign in again to manage accounts.','سجّل الدخول تاني لإدارة الحسابات.','Yönetmek için tekrar giriş yapın.','دوبارہ سائن ان کریں۔'],
+ note:['Suspension stops Host access. Restoring access keeps the original expiry. Extra days start at expiry or now, whichever is later.','الإيقاف يوقف استخدام الـHost. فك الإيقاف يحافظ على تاريخ الانتهاء. الأيام الإضافية تبدأ من نهاية الصلاحية أو من دلوقتي لو انتهت.','Askıya alma Host erişimini durdurur. Yeniden açmak bitiş tarihini değiştirmez. Ek günler bitişten, süre dolduysa bugünden başlar.','معطلی سے Host رک جاتا ہے۔ بحالی پر تاریخ برقرار رہتی ہے۔ اضافی دن میعاد ختم ہونے سے یا میعاد گزر چکی ہو تو آج سے شروع ہوں گے۔'],
+ disabledAuth:['Sign-in disabled','تسجيل الدخول معطّل','Giriş devre dışı','سائن ان بند ہے'],
+ bind:['Extension requires a bound Host.','التمديد متاح بعد ربط الـHost.','Uzatmak için Host bağlayın.','مدت بڑھانے کے لیے Host جوڑیں۔'],
+ locked:['Review in Firebase','راجع الحالة في Firebase','Firebase’de inceleyin','Firebase میں دیکھیں']
+};
+const root='projects/'+FIREBASE.projectId+'/databases/(default)/documents';
+const endpoint='https://firestore.googleapis.com/v1/'+root;
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const str=stringValue=>({stringValue});
+async function api(suffix,signal,body){
+ const token=await idToken();
+ const r=await fetch(endpoint+suffix,{signal:AbortSignal.any([signal,AbortSignal.timeout(15000)]),cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',method:body?'POST':'GET',headers:{Authorization:'Bearer '+token,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
+ if(!r.ok)throw Error([401,403].includes(r.status)?'loginAgain':'timeout');return r.json();
+}
+export async function mountAdmin(user,lang,signal){
+ if(window.top!==window.self||signal.aborted)return;
+ const uid=user.localId,valid=()=>!signal.aborted&&currentUser()?.uid===uid;
+ const role=await api('/admins/'+encodeURIComponent(uid),signal);
+ if(!valid()||role.fields?.enabled?.booleanValue!==true||role.name!==root+'/admins/'+uid)return;
+ const index=['en','ar','tr','ur'].indexOf(lang),t={...copy(lang),...Object.fromEntries(Object.entries(labels).map(([k,v])=>[k,v[index]]))};
+ const formatter=new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short'});
+ const fmt=n=>n?formatter.format(n):'—';
+ const button=(name,fn,cls='text-link')=>{const b=el('button',name,cls);b.type='button';b.onclick=fn;return b;};
+ const area=el('section',undefined,'admin-area'),open=button(t.title,()=>{area.hidden=false;open.hidden=true;load();},'button button-small');
+ const close=button(t.close,()=>{stop();open.hidden=false;area.hidden=true;open.focus();});
+ const refresh=button(t.refreshList,()=>load()),search=el('input'),info=el('p','','form-message'),records=el('div'),count=el('span','','muted');count.dir='ltr';
+ let pending=false,rows=[],run;
+ const heading=el('div',undefined,'admin-heading'),actions=el('div',undefined,'account-actions'),tools=el('div',undefined,'admin-search account-form');
+ heading.append(el('h2',t.title),actions);actions.append(refresh,close);tools.append(search,count,el('span',formatter.resolvedOptions().timeZone,'muted'));
+ search.type='search';search.placeholder=t.find;search.setAttribute('aria-label',t.find);search.autocomplete='off';search.oninput=render;
+ info.setAttribute('role','status');area.hidden=true;area.append(heading,el('p',t.note,'muted'),tools,info,records);
+ document.querySelector('.account-title .account-actions').prepend(open);document.getElementById('account-record').before(area);
+ function stop(){run?.abort();rows=[];records.replaceChildren();count.textContent=info.textContent=search.value='';pending=false;refresh.disabled=false;}
+ signal.addEventListener('abort',()=>{stop();open.remove();area.remove();},{once:true});
+ async function send(op,row,days=0,cursor=''){
+  const local=run.signal,nonce=crypto.randomUUID().replaceAll('-',''),slot='/admin_console/'+uid;
+  const payload=(await idToken()).split('.')[1].replaceAll('-','+').replaceAll('_','/');
+  const login=JSON.parse(atob(payload)).auth_time;
+  const fields={pending:{booleanValue:true},login:{integerValue:String(login)},op:str(op),target:str(row?.uid||''),created:str(row?String(row.created):''),revision:str(row?.revision||''),nonce:str(nonce),days:{integerValue:String(days)},cursor:str(cursor)};
+  if(!valid()||local.aborted)throw Error('denied');
+  await api(':commit',local,{writes:[{update:{name:root+slot,fields},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}]});
+  for(let i=0;i<30;i++){
+   await new Promise(resolve=>setTimeout(resolve,2000));if(!valid()||local.aborted)throw Error('denied');
+   const doc=await api(slot,local),f=doc.fields;
+   if(f?.nonce?.stringValue!==nonce)throw Error('stale');
+   if(f.pending?.booleanValue===false){if(f.code?.stringValue!=='ok')throw Error(f.code?.stringValue||'error');return JSON.parse(f.result.stringValue);}
+  }throw Error('timeout');
+ }
+ async function load(op='list',row,days=0){
+  if(pending||!valid())return;
+  const task=run=new AbortController();pending=true;refresh.disabled=true;info.textContent=t.waiting;rows=[];render();let saved='';
+  try{
+   if(op!=='list'){await send(op,row,days);saved=t.done+' · '+row.email+' · '+t[op]+'  ';}
+   const all=new Map();let cursor='';do{
+    if(task.signal.aborted)return;
+    const page=await send('list',null,0,cursor);for(const item of page.rows)all.set(item.uid,item);cursor=page.nextPageToken;
+   }while(cursor);
+   if(valid()&&!task.signal.aborted){rows=[...all.values()].sort((a,b)=>b.created-a.created);info.textContent=saved;}
+  }catch(e){if(!task.signal.aborted)info.textContent=saved+(['stale','loginAgain','locked','denied'].includes(e.message)?t[e.message]:t.timeout);}
+  finally{if(!task.signal.aborted){pending=false;refresh.disabled=false;render();}}
+ }
+ function render(){
+  const q=search.value.trim().toLowerCase(),visible=rows.filter(r=>(r.email+' '+r.model+' '+r.uid).toLowerCase().includes(q));
+  records.replaceChildren();count.textContent=rows.length?visible.length+' / '+rows.length:'';
+  if(!visible.length&&!pending&&(rows.length||!info.textContent))records.append(el('p',t.empty));
+  for(const r of visible){
+   const item=el('article',undefined,'admin-item'),identity=el('div'),details=el('dl'),bar=el('div',undefined,'admin-bar');
+   const email=el('h3',r.email||r.uid);email.dir='ltr';identity.append(email);
+   const flags=[r.admin?t.role:'',r.disabled?t.disabledAuth:!r.verified?t.unverified:'',t[r.state==='used'?'deniedTrial':r.state],r.plan!==r.state?t[r.plan]:''].filter(Boolean);
+   identity.append(el('span',flags.join(' · '),'subscription-status'));item.append(identity,details,bar);
+   function field(k,v){const box=el('div'),value=el('dd',v);value.dir='auto';box.append(el('dt',k),value);details.append(box);}
+   field(t.created,fmt(r.created));field(t.model,r.model||t.noDevice);field(t.trialHistory,t[r.trial==='denied'?'deniedTrial':r.trial]);
+   if(r.seen||r.version)field(t.seen,[fmt(r.seen),r.version?'Host '+r.version:''].filter(Boolean).join(' · '));
+   if(r.start)field(t.trialPeriod,fmt(r.start)+' – '+fmt(r.finish)+(r.left?' · '+r.left+' '+t.daysLeft:' · '+t.trialExpired));
+   if(r.end)field(t.expiry,fmt(r.end));
+   function apply(action,days=0){if(confirm([r.email||r.uid,t[action]+(days?' · '+days:''),t.note].join('\n\n')))load(action,r,days);}
+   if(!r.admin&&r.created&&!r.disabled){
+    const blocked=r.state==='blocked',action=blocked?'unblock':'block';
+    if(!blocked||r.unlock)bar.append(button(t[action],()=>apply(action),'admin-toggle'));else bar.append(el('span',t.locked));
+    if(r.extend){const input=el('input');input.type='number';input.min='1';input.max='365';input.required=true;input.value='30';input.setAttribute('aria-label',t.days+' '+r.email);
+     const label=el('label',t.days);label.append(input);bar.append(label,button(t.extend,()=>{if(input.reportValidity())apply('extend',input.valueAsNumber);},'button button-small'));}
+    else if(!blocked)bar.append(el('span',r.bound?t.locked:t.bind,'muted'));
+   }records.append(item);
+  }
+ }
+}

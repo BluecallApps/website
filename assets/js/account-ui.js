@@ -15,7 +15,7 @@ const date=(v,lang)=>v?new Intl.DateTimeFormat(lang,{dateStyle:'long',timeZone:'
 export function accountDetails(record,lang){
  const t=copy(lang),s=record.subscription,p=record.profile,l=record.license;
  const status=s.status==='trial'?t.offer+' — '+(s.daysLeft===1?t.oneLeft:s.daysLeft+' '+t.daysLeft):s.status==='expired'&&s.plan==='trial'?t.trialExpired:t[s.status]||t.unknown;
- const intro=!l.deviceId?'<p><strong>'+t.offer+'</strong></p><p>'+t.firstBind+'</p>':'';
+ const intro=!l.deviceId&&s.status!=='blocked'?'<p><strong>'+t.offer+'</strong></p><p>'+t.firstBind+'</p>':'';
  const binding=p.deviceId&&l.deviceId&&p.deviceId!==l.deviceId;
  return `<div class="account-grid"><section class="account-panel"><h2>${t.account}</h2><dl><dt>${t.email}</dt><dd dir="ltr">${esc(record.user.email)}</dd><dt>${t.host}</dt><dd>${p.model?esc(p.model):t.noHost}</dd></dl>${binding?`<p class="notice">${t.deviceMismatch}</p>`:''}</section><section class="account-panel"><h2>${t.subscription}</h2>${intro}<dl><dt>${t.status}</dt><dd class="subscription-status">${esc(status)}</dd><dt>${t.plan}</dt><dd>${esc(t[s.plan]||t.unspecified)}</dd><dt>${t.start}</dt><dd>${date(s.start,lang)}</dd><dt>${t.expiry}</dt><dd>${date(s.end,lang)}</dd></dl>${s.status==='unverified'?`<p>${t.verifyNote}</p><button class="button" id="verify">${t.verify}</button>`:`<a class="button" href="${route('pricing',lang)}">${t.renew}</a>`}</section></div>`;
 }
