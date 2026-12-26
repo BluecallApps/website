@@ -2,6 +2,11 @@ import {FIREBASE} from './account-config.js?v=host179r1';
 import {idToken,currentUser} from './firebase-account.js?v=host179r1';
 import {copy} from './account-copy.js?v=host179r1';
 const labels={
+ transfer:['Approve Host change','الموافقة على نقل الـHost','Host değişikliğini onayla','Host کی تبدیلی منظور کریں'],
+ requestModel:['Requested Host','الموبايل المطلوب','İstenen Host','مطلوبہ Host'],
+ transferNote:['Approve only the phone you recognize. This moves the existing access to that Host. Expiry, suspension and trial history stay unchanged. An offline old Host may retain its existing allowance for up to 24 hours.','وافق فقط على الموبايل اللي تعرفه. الصلاحية الحالية هتتنقل له مع الحفاظ على تاريخ الانتهاء والإيقاف وسجل التجربة. الموبايل القديم لو غير متصل ممكن يحتفظ بمهلته السابقة لمدة تصل لـ24 ساعة.','Yalnızca tanıdığınız telefonu onaylayın. Mevcut erişim bu Host cihazına taşınır. Bitiş, askıya alma ve deneme geçmişi korunur. Çevrimdışı eski Host mevcut iznini 24 saate kadar koruyabilir.','صرف پہچانے ہوئے فون کو منظور کریں۔ موجودہ رسائی اسی Host پر منتقل ہو گی۔ میعاد، معطلی اور ٹرائل کی تاریخ برقرار رہیں گی۔ آف لائن پرانا Host اپنی موجودہ اجازت ۲۴ گھنٹے تک رکھ سکتا ہے۔'],
+ transferDone:['Tap Check activation again on the destination phone.','اضغط تحديث التفعيل مرة أخرى على الموبايل المطلوب.','Hedef telefonda etkinleştirmeyi tekrar kontrol edin.','نئے فون پر ایکٹیویشن دوبارہ چیک کریں۔'],
+ transferHelp:['To move an account, install Host 182 or later on the destination phone, sign in and tap Check activation. Its request appears here for 24 hours. You can approve your own administrator account.','لنقل حساب، ثبّت Host 182 أو أحدث على الموبايل المطلوب، سجّل الدخول واضغط تحديث التفعيل. الطلب هيظهر هنا لمدة 24 ساعة. تقدر توافق على نقل حساب الأدمن بتاعك كمان.','Hesabı taşımak için hedef telefona Host 182 veya üzerini kurun, giriş yapın ve etkinleştirmeyi kontrol edin. İstek 24 saat burada görünür. Kendi yönetici hesabınızı da onaylayabilirsiniz.','منتقلی کے لیے نئے فون پر Host 182 یا بعد کا ورژن لگائیں، سائن ان کریں اور ایکٹیویشن چیک کریں۔ درخواست یہاں ۲۴ گھنٹے نظر آئے گی۔ آپ اپنا منتظم اکاؤنٹ بھی منظور کر سکتے ہیں۔'],
  title:['Manage accounts','إدارة الحسابات','Hesapları yönet','اکاؤنٹس کا نظم'],
  close:['Close','إغلاق','Kapat','بند کریں'],refreshList:['Refresh list','تحديث القائمة','Listeyi yenile','فہرست تازہ کریں'],
  find:['Search by email or model','ابحث بالبريد أو الموديل','E-posta veya model ara','ای میل یا ماڈل تلاش کریں'],
@@ -54,7 +59,7 @@ export async function mountAdmin(user,lang,signal){
  const heading=el('div',undefined,'admin-heading'),actions=el('div',undefined,'account-actions'),tools=el('div',undefined,'admin-search account-form');
  heading.append(el('h2',t.title),actions);actions.append(refresh,close);tools.append(search,count,el('span',formatter.resolvedOptions().timeZone,'muted'));
  search.type='search';search.placeholder=t.find;search.setAttribute('aria-label',t.find);search.autocomplete='off';search.oninput=render;
- info.setAttribute('role','status');area.hidden=true;area.append(heading,el('p',t.note,'muted'),tools,info,records);
+ info.setAttribute('role','status');area.hidden=true;area.append(heading,el('p',t.note,'muted'),el('p',t.transferHelp,'muted'),tools,info,records);
  document.querySelector('.account-title .account-actions').prepend(open);document.getElementById('account-record').before(area);
  function stop(){run?.abort();rows=[];records.replaceChildren();count.textContent=info.textContent=search.value='';pending=false;refresh.disabled=false;}
  signal.addEventListener('abort',()=>{stop();open.remove();area.remove();},{once:true});
@@ -76,7 +81,7 @@ export async function mountAdmin(user,lang,signal){
   if(pending||!valid())return;
   const task=run=new AbortController();pending=true;refresh.disabled=true;info.textContent=t.waiting;rows=[];render();let saved='';
   try{
-   if(op!=='list'){await send(op,row,days);saved=t.done+' · '+row.email+' · '+t[op]+'  ';}
+   if(op!=='list'){await send(op,row,days,op==='transfer'?row.requestRevision:'');saved=t.done+' · '+row.email+' · '+t[op]+'  '+(op==='transfer'?t.transferDone:'');}
    const all=new Map();let cursor='';do{
     if(task.signal.aborted)return;
     const page=await send('list',null,0,cursor);for(const item of page.rows)all.set(item.uid,item);cursor=page.nextPageToken;
@@ -86,7 +91,7 @@ export async function mountAdmin(user,lang,signal){
   finally{if(!task.signal.aborted){pending=false;refresh.disabled=false;render();}}
  }
  function render(){
-  const q=search.value.trim().toLowerCase(),visible=rows.filter(r=>(r.email+' '+r.model+' '+r.uid).toLowerCase().includes(q));
+  const q=search.value.trim().toLowerCase(),visible=rows.filter(r=>(r.email+' '+r.model+' '+r.requestModel+' '+r.uid).toLowerCase().includes(q));
   records.replaceChildren();count.textContent=rows.length?visible.length+' / '+rows.length:'';
   if(!visible.length&&!pending&&(rows.length||!info.textContent))records.append(el('p',t.empty));
   for(const r of visible){
@@ -95,11 +100,13 @@ export async function mountAdmin(user,lang,signal){
    const flags=[r.admin?t.role:'',r.disabled?t.disabledAuth:!r.verified?t.unverified:'',t[r.state==='used'?'deniedTrial':r.state],r.plan!==r.state?t[r.plan]:''].filter(Boolean);
    identity.append(el('span',flags.join(' · '),'subscription-status'));item.append(identity,details,bar);
    function field(k,v){const box=el('div'),value=el('dd',v);value.dir='auto';box.append(el('dt',k),value);details.append(box);}
-   field(t.created,fmt(r.created));field(t.model,r.model||t.noDevice);field(t.trialHistory,t[r.trial==='denied'?'deniedTrial':r.trial]);
+   field(t.created,fmt(r.created));field(t.model,r.model||t.noDevice);
+   if(r.transfer)field(t.requestModel,r.requestModel+' · '+fmt(r.requestAt));field(t.trialHistory,t[r.trial==='denied'?'deniedTrial':r.trial]);
    if(r.seen||r.version)field(t.seen,[fmt(r.seen),r.version?'Host '+r.version:''].filter(Boolean).join(' · '));
    if(r.start)field(t.trialPeriod,fmt(r.start)+' – '+fmt(r.finish)+(r.left?' · '+r.left+' '+t.daysLeft:' · '+t.trialExpired));
    if(r.end)field(t.expiry,fmt(r.end));
-   function apply(action,days=0){if(confirm([r.email||r.uid,t[action]+(days?' · '+days:''),t.note].join('\n\n')))load(action,r,days);}
+   function apply(action,days=0){if(confirm([r.email||r.uid,t[action]+(days?' · '+days:''),action==='transfer'?r.requestModel+' · '+fmt(r.requestAt)+'\n\n'+t.transferNote:t.note].join('\n\n')))load(action,r,days);}
+   if(r.transfer&&r.created&&!r.disabled)bar.append(button(t.transfer,()=>apply('transfer'),'button button-small'));
    if(!r.admin&&r.created&&!r.disabled){
     const blocked=r.state==='blocked',action=blocked?'unblock':'block';
     if(!blocked||r.unlock)bar.append(button(t[action],()=>apply(action),'admin-toggle'));else bar.append(el('span',t.locked));

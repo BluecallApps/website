@@ -97,3 +97,5 @@ html[dir=rtl] .hero-visual.four-sim-visual{direction:rtl}
 @media(max-width:360px){.four-sim-device>.diagram-phone{width:94px;height:178px}.four-sim-device .brand-mark{width:48px;height:44px}.four-sim-pair{gap:4px;margin-block-start:14px}.four-sim-pair .icon{width:15px}.four-sim-visual{gap:20px}.four-sim-device .diagram-call{margin-top:12px}}
 
 @media(max-width:450px){.platform-tabs button{padding-inline:1px;font-size:clamp(.69rem,3.2vw,.86rem)}}
+
+.document-content a.button{color:var(--on-action);background:var(--action);text-decoration:none}

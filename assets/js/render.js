@@ -1,7 +1,7 @@
 import { bidiHtml } from './bidi.js?v=host179r1';
 import { comparison } from './comparison.js?v=host179r1';
 import { diagram } from './diagram.js?v=host179r1';
-import { config } from './config.js?v=pc181mac30';
+import { config } from './config.js?v=transfer182';
 import { pricing } from './pricing.js?v=host179r1';
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines = text => esc(text).replaceAll('\n', '<br>');

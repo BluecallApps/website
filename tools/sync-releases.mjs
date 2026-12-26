@@ -26,7 +26,7 @@ const java=options.java||(process.env.JAVA_HOME&&path.join(process.env.JAVA_HOME
 if(!aapt||!signer)throw Error('Android SDK build-tools not found. Pass -Aapt2 and -ApkSignerJar to Update-Releases.ps1.');
 const run=(exe,argv)=>execFileSync(exe,argv,{encoding:'utf8',windowsHide:true,maxBuffer:4*1024*1024});
 const configFile=path.join(website,'assets/js/config.js');
-const {config}=await import(pathToFileURL(configFile).href+'?v=pc181mac30');
+const {config}=await import(pathToFileURL(configFile).href+'?v=transfer182');
 if(config.certificateSha256!==pin)throw Error('Production signing pin changed; refusing to publish.');
 const candidates={host:[],android:[]};
 for(const entry of fs.readdirSync(path.join(website,'downloads'),{withFileTypes:true}).filter(e=>e.isFile()&&e.name.toLowerCase().endsWith('.apk'))){
