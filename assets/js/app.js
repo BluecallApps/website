@@ -1,6 +1,6 @@
 import { bidiText } from './bidi.js?v=host179r1';
-import {render} from './render.js?v=pc181mac27b';
-import {config} from './config.js?v=pc181mac27b';
+import {render} from './render.js?v=pc181mac30';
+import {config} from './config.js?v=pc181mac30';
 import {mountPricing} from './pricing.js?v=host179r1';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
@@ -9,7 +9,7 @@ let active='en', request=0, observer, scrollCleanup;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function stored(key){try{return localStorage.getItem(key);}catch{return null;}}
 function save(key,value){try{localStorage.setItem(key,value);}catch{}}
-async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=pc181mac27b`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
+async function dictionary(lang){if(!cache.has(lang)){const r=await fetch(`assets/js/locales/${lang}.json?v=pc181mac30`);if(!r.ok)throw new Error('Language unavailable');cache.set(lang,await r.json());}return cache.get(lang);}
 function localizedLinks(){document.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(!raw||/^(https?:|mailto:|tel:)/.test(raw)||a.hasAttribute('download'))return;const u=new URL(raw,location.href);if(u.pathname.endsWith('.html')||raw.startsWith('#')){u.searchParams.set('lang',active);a.href=u.pathname+u.search+u.hash;}});}
 function mount(d){
   observer?.disconnect();scrollCleanup?.();
@@ -21,7 +21,9 @@ function mount(d){
   const tabs=[...document.querySelectorAll('[data-platform]')];
   const selectTab=(tab,focus=false)=>{tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.getElementById('panel-'+t.dataset.platform).hidden=!selected;});const index=tabs.indexOf(tab);document.querySelector('.tab-indicator').style.transform=`translateX(${(document.dir==='rtl'?-1:1)*index*100}%)`;if(focus)tab.focus();};
   tabs.forEach(tab=>{tab.addEventListener('click',()=>selectTab(tab));tab.addEventListener('keydown',e=>{let i=tabs.indexOf(tab);const rtl=document.dir==='rtl';if(e.key==='ArrowRight')i+=rtl?-1:1;else if(e.key==='ArrowLeft')i+=rtl?1:-1;else if(e.key==='Home')i=0;else if(e.key==='End')i=tabs.length-1;else return;e.preventDefault();selectTab(tabs[(i+tabs.length)%tabs.length],true);});});
-  const initial=stored('bluecall-platform');if(tabs.some(t=>t.dataset.platform===initial))selectTab(tabs.find(t=>t.dataset.platform===initial));tabs.forEach(t=>t.addEventListener('click',()=>save('bluecall-platform',t.dataset.platform)));
+  const detected=/^Mac/.test(navigator.platform)&&navigator.maxTouchPoints<=1?'macos':/^Win/.test(navigator.platform)?'windows':/Android/i.test(navigator.userAgent)?'android':'ios';
+  const requested=new URLSearchParams(location.search).get('platform');
+  const initial=[requested,stored('bluecall-platform'),detected].find(value=>tabs.some(t=>t.dataset.platform===value));if(tabs.some(t=>t.dataset.platform===initial))selectTab(tabs.find(t=>t.dataset.platform===initial));tabs.forEach(t=>t.addEventListener('click',()=>save('bluecall-platform',t.dataset.platform)));
   document.querySelectorAll('.copy-hash').forEach(b=>b.addEventListener('click',async()=>{const input=document.getElementById('hash-'+b.dataset.copy);try{await navigator.clipboard.writeText(config[b.dataset.copy].sha256);document.getElementById('copy-status').textContent=d.common.copied;b.setAttribute('aria-label',d.common.copied);}catch{input.focus();input.select();document.getElementById('copy-status').textContent=d.common.copyFail;}}));
   // Native disclosures remain operable without scripts; animate content only.
   document.querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{if(el.open&&!reduce())el.querySelector('.disclosure-body')?.animate([{opacity:0,transform:'translateY(-6px)'},{opacity:1,transform:'translateY(0)'}],{duration:240,easing:'cubic-bezier(0.22,1,0.36,1)'});}));
@@ -44,12 +46,12 @@ async function refreshReleaseCatalog(){
   const updates={};
   for(const id of ['host','android']){
    const r=catalog.releases?.[id],role=id==='host'?'host':'client';
-   if(!r||r.platform!=='android'||r.role!==role||r.channel!=='production'||r.download_status!=='ready'||!Number.isSafeInteger(r.build)||r.build<config[id].build||typeof r.version!=='string'||!r.version.trim()||typeof r.sha256!=='string'||!/^[a-f0-9]{64}$/.test(r.sha256)||r.signer_certificate_sha256!==config.certificateSha256)return;
+   if(!r||r.platform!=='android'||r.role!==role||r.channel!=='production'||r.download_status!=='ready'||!Number.isSafeInteger(r.build)||r.build<config[id].build||typeof r.version!=='string'||!r.version.trim()||typeof r.sha256!=='string'||!/^[a-f0-9]{64}$/.test(r.sha256)||r.signer_certificate_sha256!==config[id].certificateSha256)return;
    const url=new URL(r.download_url);if(url.protocol!=='https:'||url.username||url.password||url.port&&url.port!=='443'||!['bluecall.store','github.com','objects.githubusercontent.com'].includes(url.hostname))return;
    updates[id]={url:url.origin===config.origin?url.pathname+url.search:url.href,version:r.version,build:r.build,sha256:r.sha256};
   }
   const w=catalog.releases?.windows;
-  if(w?.platform==='windows'&&w.role==='client'&&w.channel==='preview'&&w.download_status==='ready'&&/^\d+\.\d+\.\d+$/.test(w.version)&&/^[a-f0-9]{64}$/.test(w.sha256)&&Number.isSafeInteger(w.size_bytes)&&w.size_bytes>0&&w.size_bytes<=200*1024*1024){
+  if(w?.platform==='windows'&&w.role==='client'&&['production','preview'].includes(w.channel)&&w.download_status==='ready'&&/^\d+\.\d+\.\d+$/.test(w.version)&&/^[a-f0-9]{64}$/.test(w.sha256)&&Number.isSafeInteger(w.size_bytes)&&w.size_bytes>0&&w.size_bytes<=200*1024*1024){
    const url=new URL(w.download_url),old=config.windows.version.split('.').map(Number),next=w.version.split('.').map(Number);
    const newer=next[0]>old[0]||next[0]===old[0]&&(next[1]>old[1]||next[1]===old[1]&&next[2]>=old[2]);
    if(newer&&url.origin===config.origin&&!url.username&&!url.password&&url.pathname.endsWith('.zip'))updates.windows={url:url.pathname+url.search,version:w.version,sha256:w.sha256,build:null};

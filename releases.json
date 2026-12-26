@@ -20,12 +20,12 @@
       "role": "host",
       "channel": "production",
       "version": "2.0.73",
-      "build": 179,
+      "build": 181,
       "download_status": "ready",
-      "download_url": "https://bluecall.store/downloads/BlueCall-Host-179-release.apk",
-      "size_bytes": 10840954,
-      "sha256": "650b2c9db56a2d61ecbaa89a9a8224c389be08efb1b5eac83bbe045e70f75cac",
-      "signer_certificate_sha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
+      "download_url": "https://bluecall.store/downloads/BlueCall-Host-181-release.apk",
+      "size_bytes": 10848562,
+      "sha256": "ce96bbccfa23f5d0225fe7eac93f2c80991784b9a10f79d26a906cf7bc8e2274",
+      "signer_certificate_sha256": "7d54a35c681b8feb85d2af46faa0bdd5ddf3f5fca584ea3b32c6f8d2cb087c3c"
     },
     "android": {
       "platform": "android",
@@ -55,12 +55,12 @@
       "platform": "macos",
       "role": "client",
       "channel": "preview",
-      "version": "0.3.27",
+      "version": "0.3.30",
       "build": null,
-      "download_status": "unpublished",
-      "download_url": null,
-      "size_bytes": null,
-      "sha256": null,
+      "download_status": "ready",
+      "download_url": "https://bluecall.store/downloads/BlueCall-macOS-v0.3.30-universal2.zip",
+      "size_bytes": 49797098,
+      "sha256": "327585a8cb4d8783898fa687cbe61e563fe9c4c37adefe5e135be32ab7557088",
       "signer_certificate_sha256": null
     }
   }

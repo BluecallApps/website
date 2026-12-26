@@ -17,13 +17,13 @@ execFileSync(process.execPath,[sync,'--check',...syncArgs],{stdio:'inherit',wind
 // has not been uploaded yet. Shared content and policy assets travel together so release updates remain complete.
 const catalog=JSON.parse(fs.readFileSync(path.join(website,'releases.json'),'utf8'));
 const names=['assets/js/config.js','assets/js/app.js','releases.json','downloads/SHA256SUMS.txt','index.html','setup.html','privacy.html','terms.html','refunds.html','sitemap.xml',
- 'assets/js/render.js','assets/js/bidi.js','assets/js/diagram.js','assets/js/pricing.js','assets/css/site.css','assets/css/pricing.css',
+ 'assets/js/render.js','assets/js/comparison.js','assets/js/bidi.js','assets/js/diagram.js','assets/js/pricing.js','assets/css/site.css','assets/css/pricing.css',
  ...['en','ar','ur','tr'].map(lang=>'assets/js/locales/'+lang+'.json')];
-for(const role of ['host','android',...(catalog.releases.windows?.download_status==='ready'?['windows']:[])]){
+for(const role of ['host','android',...['windows','macos'].filter(id=>catalog.releases[id]?.download_status==='ready')]){
  const release=catalog.releases[role];
  const url=new URL(release.download_url);
  const name=decodeURIComponent(url.pathname.slice(1));
- const extension=role==='windows'?/^downloads\/[^/\\]+\.zip$/i:/^downloads\/[^/\\]+\.apk$/i;
+ const extension=['windows','macos'].includes(role)?/^downloads\/[^/\\]+\.zip$/i:/^downloads\/[^/\\]+\.apk$/i;
  if(url.origin!==new URL(catalog.website).origin||!extension.test(name)||name.includes('\0')||name.includes('..'))throw Error('Invalid '+role+' package path.');
  const bytes=fs.readFileSync(path.join(website,name));
  if(bytes.length!==release.size_bytes||createHash('sha256').update(bytes).digest('hex')!==release.sha256)throw Error('APK changed after verification: '+name);
@@ -69,6 +69,6 @@ execFileSync(path.join(process.env.SystemRoot||'C:\\Windows','System32/WindowsPo
 });
 fs.renameSync(partial,zip);
 console.log('\nZIP verified: '+zip);
-console.log('Contains the latest signed APKs, the published Windows ZIP when present, release files and four languages:');
+console.log('Contains the latest signed APKs, the published desktop ZIPs when present, release files and four languages:');
 for(const name of names)console.log('  '+name);
 console.log('Extract this ZIP and upload its contents to your existing website repository.');
