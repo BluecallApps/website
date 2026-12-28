@@ -63,7 +63,7 @@ async function loadAccount(){
  message.textContent=t.loading;document.getElementById('account-record').innerHTML='';
  try{const r=await readAccount();if(current!==snapshotNumber)return;if(r.user.emailVerified!==true){location.replace(verificationRoute());return;}document.getElementById('account-record').innerHTML=accountDetails(r,lang);message.textContent='';
  const controller=adminSession=new AbortController();
- import('./admin-console.js?v=controls183').then(({mountAdmin})=>mountAdmin(r.user,lang,controller.signal)).catch(()=>{});
+ import('./admin-console.js?v=roles185').then(({mountAdmin})=>mountAdmin(r.user,lang,controller.signal)).catch(()=>{});
  if(['trial','active'].includes(r.subscription.status)){
   const remaining=Date.parse(r.subscription.end)-r.serverAt;
   const next=r.subscription.status==='trial'?(remaining-1)%86400000+1:remaining;

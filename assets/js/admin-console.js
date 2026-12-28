@@ -2,6 +2,13 @@ import {FIREBASE} from './account-config.js?v=host179r1';
 import {idToken,currentUser} from './firebase-account.js?v=host179r1';
 import {copy} from './account-copy.js?v=host179r1';
 const labels={
+ grantAdmin:["Grant admin access", "منح صلاحية الأدمن", "Yönetici yetkisi ver", "ایڈمن کا اختیار دیں"],
+ revokeAdmin:["Revoke admin access", "سحب صلاحية الأدمن", "Yönetici yetkisini kaldır", "ایڈمن کا اختیار واپس لیں"],
+ grantAdminNote:["This person can manage and delete regular accounts. Only the primary admin can change admin access. Type the email or ID shown above to confirm.", "هيقدر يدير ويحذف حسابات المستخدمين العاديين. الأدمن الأساسي وحده يقدر يغيّر صلاحيات الأدمن. اكتب البريد أو المعرّف الظاهر فوق للتأكيد.", "Bu kişi normal hesapları yönetebilir ve silebilir. Yalnızca asıl yönetici yetki verebilir veya kaldırabilir. Onaylamak için yukarıdaki e-postayı veya kimliği yazın.", "یہ صارف عام اکاؤنٹس کا انتظام اور انہیں حذف کر سکے گا۔ صرف مرکزی ایڈمن اختیار دے یا واپس لے سکتا ہے۔ تصدیق کے لیے اوپر دیا گیا ای میل یا آئی ڈی لکھیں۔"],
+ revokeAdminNote:["This person will lose admin access. Their subscription and linked phone will stay the same. Type the email or ID shown above to confirm.", "هيفقد صلاحية الأدمن، واشتراكه والموبايل المرتبط بحسابه هيفضلوا زي ما هم. اكتب البريد أو المعرّف الظاهر فوق للتأكيد.", "Yönetici erişimi kaldırılacak. Abonelik ve bağlı telefon değişmeyecek. Onaylamak için yukarıdaki e-postayı veya kimliği yazın.", "ایڈمن کا اختیار ختم ہو جائے گا۔ رکنیت اور منسلک فون برقرار رہیں گے۔ تصدیق کے لیے اوپر دیا گیا ای میل یا آئی ڈی لکھیں۔"],
+ grantedHelp:["The new admin needs to sign out and sign back in.", "الأدمن الجديد لازم يسجّل خروج ويدخل تاني.", "Yeni yönetici çıkış yapıp tekrar giriş yapmalı.", "نئے ایڈمن کو سائن آؤٹ کر کے دوبارہ سائن ان کرنا ہوگا۔"],
+ recent:["Sign out, sign back in and try again within five minutes.", "سجّل خروج وادخل تاني ونفّذ العملية خلال ٥ دقايق.", "Çıkış yapıp tekrar giriş yapın ve 5 dakika içinde yeniden deneyin.", "سائن آؤٹ کر کے دوبارہ سائن ان کریں اور پانچ منٹ میں دوبارہ کوشش کریں۔"],
+ mismatch:["The confirmation did not match. Check the email or ID.", "التأكيد مش مطابق. راجع البريد أو المعرّف.", "Onay eşleşmedi. E-postayı veya kimliği kontrol edin.", "تصدیق درست نہیں۔ ای میل یا آئی ڈی چیک کریں۔"],
  reset:['Reset Host phone','فصل موبايل الـHost','Host telefonunu sıfırla','Host فون ری سیٹ کریں'],
  resetPending:['Waiting for a new Host sign-in','في انتظار تسجيل دخول جديد من الـHost','Yeni Host oturumu bekleniyor','Host پر نئے سائن ان کا انتظار ہے'],
  resetNote:['Disconnect this phone now? The first Host to sign in again will keep the same expiry, suspension and trial history. The old phone may work offline for up to 24 hours.','تفصل الموبايل ده دلوقتي؟ أول موبايل Host يسجّل دخول جديد هيتربط بنفس تاريخ الانتهاء وحالة الإيقاف وسجل التجربة. الموبايل القديم ممكن يشتغل أوفلاين لحد ٢٤ ساعة.','Bu telefonun bağlantısı kesilsin mi? Yeniden giriş yapan ilk Host için bitiş, askıya alma ve deneme geçmişi korunur. Eski telefon 24 saate kadar çevrimdışı çalışabilir.','یہ فون الگ کریں؟ دوبارہ سائن ان کرنے والے پہلے Host پر میعاد، معطلی اور ٹرائل کی تاریخ برقرار رہیں گی۔ پرانا فون ۲۴ گھنٹے تک آف لائن کام کر سکتا ہے۔'],
@@ -9,8 +16,6 @@ const labels={
  delete:['Delete account','حذف الحساب','Hesabı sil','اکاؤنٹ حذف کریں'],
  deleteNote:['This permanently removes sign-in, the profile and the license. Trial and audit records remain. Offline access may last up to 24 hours. Type the email or displayed ID to confirm.','هيتم حذف الحساب وبياناته والترخيص نهائيًا. سجل التجربة والعمليات هيفضل محفوظ. الوصول أوفلاين ممكن يستمر لحد ٢٤ ساعة. اكتب الإيميل أو المعرّف المعروض للتأكيد.','Oturum, profil ve lisans kalıcı olarak silinir. Deneme ve işlem kayıtları korunur. Çevrimdışı erişim 24 saate kadar sürebilir. Onay için e-postayı veya gösterilen kimliği yazın.','سائن ان، پروفائل اور لائسنس مستقل حذف ہو جائیں گے۔ ٹرائل اور کارروائی کا ریکارڈ رہے گا۔ آف لائن رسائی ۲۴ گھنٹے تک رہ سکتی ہے۔ تصدیق کے لیے ای میل یا دکھائی گئی آئی ڈی لکھیں۔'],
  deleting:['Deletion incomplete. Refresh before retrying.','الحذف لم يكتمل. حدّث القائمة قبل إعادة المحاولة.','Silme tamamlanmadı. Tekrar denemeden önce yenileyin.','حذف مکمل نہیں ہوا۔ دوبارہ کوشش سے پہلے تازہ کریں۔'],
- recent:['Sign out and sign back in within five minutes of resetting or deleting.','للحذف أو فصل الموبايل، سجّل خروج وادخل تاني ونفّذ العملية خلال ٥ دقايق.','Sıfırlama veya silme için tekrar giriş yapın ve 5 dakika içinde işlemi tamamlayın.','ری سیٹ یا حذف کرنے کے لیے دوبارہ سائن ان کریں اور ۵ منٹ میں کارروائی کریں۔'],
- mismatch:['The confirmation did not match. Nothing was deleted.','التأكيد مش مطابق. مفيش حساب اتحذف.','Onay eşleşmedi. Hesap silinmedi.','تصدیق درست نہیں۔ اکاؤنٹ حذف نہیں ہوا۔'],
  transfer:['Approve Host change','الموافقة على نقل الـHost','Host değişikliğini onayla','Host کی تبدیلی منظور کریں'],
  requestModel:['Requested Host','الموبايل المطلوب','İstenen Host','مطلوبہ Host'],
  transferNote:['Approve only the phone you recognize. This moves the existing access to that Host. Expiry, suspension and trial history stay unchanged. An offline old Host may retain its existing allowance for up to 24 hours.','وافق فقط على الموبايل اللي تعرفه. الصلاحية الحالية هتتنقل له مع الحفاظ على تاريخ الانتهاء والإيقاف وسجل التجربة. الموبايل القديم لو غير متصل ممكن يحتفظ بمهلته السابقة لمدة تصل لـ24 ساعة.','Yalnızca tanıdığınız telefonu onaylayın. Mevcut erişim bu Host cihazına taşınır. Bitiş, askıya alma ve deneme geçmişi korunur. Çevrimdışı eski Host mevcut iznini 24 saate kadar koruyabilir.','صرف پہچانے ہوئے فون کو منظور کریں۔ موجودہ رسائی اسی Host پر منتقل ہو گی۔ میعاد، معطلی اور ٹرائل کی تاریخ برقرار رہیں گی۔ آف لائن پرانا Host اپنی موجودہ اجازت ۲۴ گھنٹے تک رکھ سکتا ہے۔'],
@@ -79,8 +84,8 @@ export async function mountAdmin(user,lang,signal){
   if(!Number.isSafeInteger(login)||Date.now()>=login*1000+3600000)throw Error('loginAgain');
   clearTimeout(expiry);
   expiry=setTimeout(()=>{stop();info.textContent=t.loginAgain;},login*1000+3600000-Date.now());
-  if(['reset','delete'].includes(op)){if(Date.now()/1000-login>=300)throw Error('recent');cursor=row.email||row.uid;}
-  const fields={pending:{booleanValue:true},login:{integerValue:String(login)},op:str(op),target:str(row?.uid||''),created:str(row?String(row.created):''),revision:str(row?.revision||''),nonce:str(nonce),days:{integerValue:String(days)},cursor:str(cursor)};
+  if(['reset','delete','grantAdmin','revokeAdmin'].includes(op)){if(Date.now()/1000-login>=300)throw Error('recent');cursor=row.email||row.uid;}
+  const fields={pending:{booleanValue:true},login:{integerValue:String(login)},op:str(op),target:str(row?.uid||''),created:str(row?String(row.created):''),revision:str(['grantAdmin','revokeAdmin'].includes(op)?row.roleRevision:row?.revision||''),nonce:str(nonce),days:{integerValue:String(days)},cursor:str(cursor)};
   if(!valid()||local.aborted)throw Error('denied');
   await api(':commit',local,{writes:[{update:{name:root+slot,fields},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}]});
   for(let i=0;i<30;i++){
@@ -94,7 +99,7 @@ export async function mountAdmin(user,lang,signal){
   if(pending||!valid())return;
   const task=run=new AbortController();pending=true;refresh.disabled=true;info.textContent=t.waiting;rows=[];render();let saved='';
   try{
-   if(op!=='list'){await send(op,row,days,op==='transfer'?row.requestRevision:'');saved=t.done+' · '+row.email+' · '+t[op]+'  '+(op==='transfer'?t.transferDone:op==='reset'?t.resetDone:'');}
+   if(op!=='list'){await send(op,row,days,op==='transfer'?row.requestRevision:'');saved=t.done+' · '+row.email+' · '+t[op]+'  '+(op==='transfer'?t.transferDone:op==='reset'?t.resetDone:op==='grantAdmin'?t.grantedHelp:'');}
    const all=new Map();let cursor='';do{
     if(task.signal.aborted)return;
     const page=await send('list',null,0,cursor);for(const item of page.rows)all.set(item.uid,item);cursor=page.nextPageToken;
@@ -120,8 +125,8 @@ export async function mountAdmin(user,lang,signal){
    if(r.end)field(t.expiry,fmt(r.end));
    function apply(action,days=0){
     const id=r.email||r.uid;
-    if(action==='delete'){
-     const answer=prompt([t.delete,id,t.deleteNote].join('\n\n'));
+    if(['delete','grantAdmin','revokeAdmin'].includes(action)){
+     const answer=prompt([t[action],id,t[action+'Note']].join('\n\n'));
      if(answer===null)return;
      if(answer.trim()!==id){info.textContent=t.mismatch;return;}
     }else{
@@ -141,6 +146,10 @@ export async function mountAdmin(user,lang,signal){
     else if(!blocked&&!r.resetPending)bar.append(el('span',r.bound?t.locked:t.bind,'muted'));
    }
    if(r.reset&&r.created&&r.verified&&!r.disabled&&(!r.admin||r.uid===uid))bar.append(button(t.reset,()=>apply('reset'),'admin-toggle'));
+   if(r.uid!==uid&&r.created&&r.roleRevision){
+    if(r.canGrantAdmin&&!r.admin&&r.verified&&!r.disabled&&!r.resetPending&&!r.deleting&&r.state!=='blocked')bar.append(button(t.grantAdmin,()=>apply('grantAdmin'),'admin-toggle'));
+    if(r.canRevokeAdmin&&r.admin)bar.append(button(t.revokeAdmin,()=>apply('revokeAdmin'),'admin-toggle admin-delete'));
+   }
    if(r.canDelete&&r.created&&!r.admin&&r.uid!==uid)bar.append(button(t.delete,()=>apply('delete'),'admin-toggle admin-delete'));
    records.append(item);
   }

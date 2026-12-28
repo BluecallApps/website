@@ -9,18 +9,18 @@ export const config = Object.freeze({
     "build": 159
   },
   "host": {
-    "url": "downloads/BlueCall-Host-183-release.apk",
+    "url": "downloads/BlueCall-Host-185-release.apk",
     "version": "2.0.73",
-    "build": 183,
-    "sha256": "a4a75a5920c5f9c760b9fcda365cd9f99de15da433cc4f748b94711ba469db40",
+    "build": 185,
+    "sha256": "ef5f2ce2b1f626a1db4ec0a3acad5b495b2af410733eed1d021cb6300437a65f",
     "certificateSha256": "7d54a35c681b8feb85d2af46faa0bdd5ddf3f5fca584ea3b32c6f8d2cb087c3c"
   },
   "android": {
-    "url": "downloads/BlueCall-Android-Client-ProtectionMode-v2.0.73-build186.apk",
+    "url": "downloads/BlueCall-Android-Client-188-release.apk",
     "version": "2.0.73",
-    "build": 186,
-    "sha256": "4d7d4135ea4830d0738997079fe23040080f84c8209dfeda23c09ba78eabe179",
-    "certificateSha256": "e66eaad4161faa568a25fb43035bfb7c220e7252b3f4c1ba292152be15f59e74"
+    "build": 188,
+    "sha256": "1e619b80172f9aa8d2b64a22a958d685249806f6b58547d9fd23f80efe83f3b6",
+    "certificateSha256": "7d54a35c681b8feb85d2af46faa0bdd5ddf3f5fca584ea3b32c6f8d2cb087c3c"
   },
   "windows": {
     "url": "downloads/BlueCall-Windows-ProtectionMode-v0.3.26-x64-native.zip",
