@@ -9,3 +9,7 @@
 .admin-bar input,.admin-toggle{background:var(--bg);border:1px solid var(--line);color:var(--text);font:inherit;min-height:44px;padding:8px 12px;border-radius:9px}.admin-bar input{width:84px}
 .admin-toggle{cursor:pointer;font-weight:550;font-size:.9rem;margin-inline-end:auto}.admin-toggle:hover{border-color:currentColor}.admin-bar .button{margin:0;min-height:44px}
 @media(max-width:760px){.admin-item{padding:18px}.admin-area .admin-item dl{grid-template-columns:1fr}.admin-toggle{width:100%}.admin-bar{gap:12px}.admin-heading{gap:12px}.admin-heading h2{font-size:1.35rem}.admin-bar label{flex-wrap:wrap}.account-title .account-actions{align-items:center;gap:12px 16px}}
+
+.admin-bar .admin-delete{color:#ab232d;margin-inline-end:0;border-color:currentColor}
+[data-theme=dark] .admin-bar .admin-delete{color:#ff9e9e}
+.admin-bar button{overflow-wrap:anywhere;max-width:100%}

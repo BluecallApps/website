@@ -2,6 +2,15 @@ import {FIREBASE} from './account-config.js?v=host179r1';
 import {idToken,currentUser} from './firebase-account.js?v=host179r1';
 import {copy} from './account-copy.js?v=host179r1';
 const labels={
+ reset:['Reset Host phone','فصل موبايل الـHost','Host telefonunu sıfırla','Host فون ری سیٹ کریں'],
+ resetPending:['Waiting for a new Host sign-in','في انتظار تسجيل دخول جديد من الـHost','Yeni Host oturumu bekleniyor','Host پر نئے سائن ان کا انتظار ہے'],
+ resetNote:['Disconnect this phone now? The first Host to sign in again will keep the same expiry, suspension and trial history. The old phone may work offline for up to 24 hours.','تفصل الموبايل ده دلوقتي؟ أول موبايل Host يسجّل دخول جديد هيتربط بنفس تاريخ الانتهاء وحالة الإيقاف وسجل التجربة. الموبايل القديم ممكن يشتغل أوفلاين لحد ٢٤ ساعة.','Bu telefonun bağlantısı kesilsin mi? Yeniden giriş yapan ilk Host için bitiş, askıya alma ve deneme geçmişi korunur. Eski telefon 24 saate kadar çevrimdışı çalışabilir.','یہ فون الگ کریں؟ دوبارہ سائن ان کرنے والے پہلے Host پر میعاد، معطلی اور ٹرائل کی تاریخ برقرار رہیں گی۔ پرانا فون ۲۴ گھنٹے تک آف لائن کام کر سکتا ہے۔'],
+ resetDone:['Sign out and back in on the intended Host, then check activation.','سجّل خروج ودخول على الموبايل المطلوب وبعدها اضغط تحديث التفعيل.','İstenen Host’ta çıkış yapıp tekrar giriş yapın ve etkinleştirmeyi kontrol edin.','مطلوبہ Host پر سائن آؤٹ کے بعد دوبارہ سائن ان کریں اور ایکٹیویشن چیک کریں۔'],
+ delete:['Delete account','حذف الحساب','Hesabı sil','اکاؤنٹ حذف کریں'],
+ deleteNote:['This permanently removes sign-in, the profile and the license. Trial and audit records remain. Offline access may last up to 24 hours. Type the email or displayed ID to confirm.','هيتم حذف الحساب وبياناته والترخيص نهائيًا. سجل التجربة والعمليات هيفضل محفوظ. الوصول أوفلاين ممكن يستمر لحد ٢٤ ساعة. اكتب الإيميل أو المعرّف المعروض للتأكيد.','Oturum, profil ve lisans kalıcı olarak silinir. Deneme ve işlem kayıtları korunur. Çevrimdışı erişim 24 saate kadar sürebilir. Onay için e-postayı veya gösterilen kimliği yazın.','سائن ان، پروفائل اور لائسنس مستقل حذف ہو جائیں گے۔ ٹرائل اور کارروائی کا ریکارڈ رہے گا۔ آف لائن رسائی ۲۴ گھنٹے تک رہ سکتی ہے۔ تصدیق کے لیے ای میل یا دکھائی گئی آئی ڈی لکھیں۔'],
+ deleting:['Deletion incomplete. Refresh before retrying.','الحذف لم يكتمل. حدّث القائمة قبل إعادة المحاولة.','Silme tamamlanmadı. Tekrar denemeden önce yenileyin.','حذف مکمل نہیں ہوا۔ دوبارہ کوشش سے پہلے تازہ کریں۔'],
+ recent:['Sign out and sign back in within five minutes of resetting or deleting.','للحذف أو فصل الموبايل، سجّل خروج وادخل تاني ونفّذ العملية خلال ٥ دقايق.','Sıfırlama veya silme için tekrar giriş yapın ve 5 dakika içinde işlemi tamamlayın.','ری سیٹ یا حذف کرنے کے لیے دوبارہ سائن ان کریں اور ۵ منٹ میں کارروائی کریں۔'],
+ mismatch:['The confirmation did not match. Nothing was deleted.','التأكيد مش مطابق. مفيش حساب اتحذف.','Onay eşleşmedi. Hesap silinmedi.','تصدیق درست نہیں۔ اکاؤنٹ حذف نہیں ہوا۔'],
  transfer:['Approve Host change','الموافقة على نقل الـHost','Host değişikliğini onayla','Host کی تبدیلی منظور کریں'],
  requestModel:['Requested Host','الموبايل المطلوب','İstenen Host','مطلوبہ Host'],
  transferNote:['Approve only the phone you recognize. This moves the existing access to that Host. Expiry, suspension and trial history stay unchanged. An offline old Host may retain its existing allowance for up to 24 hours.','وافق فقط على الموبايل اللي تعرفه. الصلاحية الحالية هتتنقل له مع الحفاظ على تاريخ الانتهاء والإيقاف وسجل التجربة. الموبايل القديم لو غير متصل ممكن يحتفظ بمهلته السابقة لمدة تصل لـ24 ساعة.','Yalnızca tanıdığınız telefonu onaylayın. Mevcut erişim bu Host cihazına taşınır. Bitiş, askıya alma ve deneme geçmişi korunur. Çevrimdışı eski Host mevcut iznini 24 saate kadar koruyabilir.','صرف پہچانے ہوئے فون کو منظور کریں۔ موجودہ رسائی اسی Host پر منتقل ہو گی۔ میعاد، معطلی اور ٹرائل کی تاریخ برقرار رہیں گی۔ آف لائن پرانا Host اپنی موجودہ اجازت ۲۴ گھنٹے تک رکھ سکتا ہے۔'],
@@ -55,18 +64,22 @@ export async function mountAdmin(user,lang,signal){
  const area=el('section',undefined,'admin-area'),open=button(t.title,()=>{area.hidden=false;open.hidden=true;load();},'button button-small');
  const close=button(t.close,()=>{stop();open.hidden=false;area.hidden=true;open.focus();});
  const refresh=button(t.refreshList,()=>load()),search=el('input'),info=el('p','','form-message'),records=el('div'),count=el('span','','muted');count.dir='ltr';
- let pending=false,rows=[],run;
+ let pending=false,rows=[],run,expiry;
  const heading=el('div',undefined,'admin-heading'),actions=el('div',undefined,'account-actions'),tools=el('div',undefined,'admin-search account-form');
  heading.append(el('h2',t.title),actions);actions.append(refresh,close);tools.append(search,count,el('span',formatter.resolvedOptions().timeZone,'muted'));
  search.type='search';search.placeholder=t.find;search.setAttribute('aria-label',t.find);search.autocomplete='off';search.oninput=render;
  info.setAttribute('role','status');area.hidden=true;area.append(heading,el('p',t.note,'muted'),el('p',t.transferHelp,'muted'),tools,info,records);
  document.querySelector('.account-title .account-actions').prepend(open);document.getElementById('account-record').before(area);
- function stop(){run?.abort();rows=[];records.replaceChildren();count.textContent=info.textContent=search.value='';pending=false;refresh.disabled=false;}
+ function stop(){clearTimeout(expiry);run?.abort();rows=[];records.replaceChildren();count.textContent=info.textContent=search.value='';pending=false;refresh.disabled=false;}
  signal.addEventListener('abort',()=>{stop();open.remove();area.remove();},{once:true});
  async function send(op,row,days=0,cursor=''){
   const local=run.signal,nonce=crypto.randomUUID().replaceAll('-',''),slot='/admin_console/'+uid;
   const payload=(await idToken()).split('.')[1].replaceAll('-','+').replaceAll('_','/');
   const login=JSON.parse(atob(payload)).auth_time;
+  if(!Number.isSafeInteger(login)||Date.now()>=login*1000+3600000)throw Error('loginAgain');
+  clearTimeout(expiry);
+  expiry=setTimeout(()=>{stop();info.textContent=t.loginAgain;},login*1000+3600000-Date.now());
+  if(['reset','delete'].includes(op)){if(Date.now()/1000-login>=300)throw Error('recent');cursor=row.email||row.uid;}
   const fields={pending:{booleanValue:true},login:{integerValue:String(login)},op:str(op),target:str(row?.uid||''),created:str(row?String(row.created):''),revision:str(row?.revision||''),nonce:str(nonce),days:{integerValue:String(days)},cursor:str(cursor)};
   if(!valid()||local.aborted)throw Error('denied');
   await api(':commit',local,{writes:[{update:{name:root+slot,fields},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}]});
@@ -81,13 +94,13 @@ export async function mountAdmin(user,lang,signal){
   if(pending||!valid())return;
   const task=run=new AbortController();pending=true;refresh.disabled=true;info.textContent=t.waiting;rows=[];render();let saved='';
   try{
-   if(op!=='list'){await send(op,row,days,op==='transfer'?row.requestRevision:'');saved=t.done+' · '+row.email+' · '+t[op]+'  '+(op==='transfer'?t.transferDone:'');}
+   if(op!=='list'){await send(op,row,days,op==='transfer'?row.requestRevision:'');saved=t.done+' · '+row.email+' · '+t[op]+'  '+(op==='transfer'?t.transferDone:op==='reset'?t.resetDone:'');}
    const all=new Map();let cursor='';do{
     if(task.signal.aborted)return;
     const page=await send('list',null,0,cursor);for(const item of page.rows)all.set(item.uid,item);cursor=page.nextPageToken;
    }while(cursor);
    if(valid()&&!task.signal.aborted){rows=[...all.values()].sort((a,b)=>b.created-a.created);info.textContent=saved;}
-  }catch(e){if(!task.signal.aborted)info.textContent=saved+(['stale','loginAgain','locked','denied'].includes(e.message)?t[e.message]:t.timeout);}
+  }catch(e){if(!task.signal.aborted)info.textContent=saved+(['stale','recent','loginAgain','locked','denied'].includes(e.message)?t[e.message]:t.timeout);}
   finally{if(!task.signal.aborted){pending=false;refresh.disabled=false;render();}}
  }
  function render(){
@@ -97,7 +110,7 @@ export async function mountAdmin(user,lang,signal){
   for(const r of visible){
    const item=el('article',undefined,'admin-item'),identity=el('div'),details=el('dl'),bar=el('div',undefined,'admin-bar');
    const email=el('h3',r.email||r.uid);email.dir='ltr';identity.append(email);
-   const flags=[r.admin?t.role:'',r.disabled?t.disabledAuth:!r.verified?t.unverified:'',t[r.state==='used'?'deniedTrial':r.state],r.plan!==r.state?t[r.plan]:''].filter(Boolean);
+   const flags=[r.deleting?t.deleting:r.resetPending?t.resetPending:'',r.admin?t.role:'',r.disabled?t.disabledAuth:!r.verified?t.unverified:'',t[r.state==='used'?'deniedTrial':r.state],r.plan!==r.state?t[r.plan]:''].filter(Boolean);
    identity.append(el('span',flags.join(' · '),'subscription-status'));item.append(identity,details,bar);
    function field(k,v){const box=el('div'),value=el('dd',v);value.dir='auto';box.append(el('dt',k),value);details.append(box);}
    field(t.created,fmt(r.created));field(t.model,r.model||t.noDevice);
@@ -105,15 +118,31 @@ export async function mountAdmin(user,lang,signal){
    if(r.seen||r.version)field(t.seen,[fmt(r.seen),r.version?'Host '+r.version:''].filter(Boolean).join(' · '));
    if(r.start)field(t.trialPeriod,fmt(r.start)+' – '+fmt(r.finish)+(r.left?' · '+r.left+' '+t.daysLeft:' · '+t.trialExpired));
    if(r.end)field(t.expiry,fmt(r.end));
-   function apply(action,days=0){if(confirm([r.email||r.uid,t[action]+(days?' · '+days:''),action==='transfer'?r.requestModel+' · '+fmt(r.requestAt)+'\n\n'+t.transferNote:t.note].join('\n\n')))load(action,r,days);}
+   function apply(action,days=0){
+    const id=r.email||r.uid;
+    if(action==='delete'){
+     const answer=prompt([t.delete,id,t.deleteNote].join('\n\n'));
+     if(answer===null)return;
+     if(answer.trim()!==id){info.textContent=t.mismatch;return;}
+    }else{
+     const note=action==='reset'?[r.model,t.resetNote].filter(Boolean).join('\n\n'):
+       action==='transfer'?r.requestModel+' · '+fmt(r.requestAt)+'\n\n'+t.transferNote:t.note;
+     if(!confirm([id,t[action]+(days?' · '+days:''),note].join('\n\n')))return;
+    }
+    load(action,r,days);
+   }
+   if(r.resetPending)details.after(el('p',t.resetDone,'muted'));
    if(r.transfer&&r.created&&!r.disabled)bar.append(button(t.transfer,()=>apply('transfer'),'button button-small'));
-   if(!r.admin&&r.created&&!r.disabled){
+   if(!r.admin&&r.created&&!r.disabled&&!r.deleting){
     const blocked=r.state==='blocked',action=blocked?'unblock':'block';
     if(!blocked||r.unlock)bar.append(button(t[action],()=>apply(action),'admin-toggle'));else bar.append(el('span',t.locked));
     if(r.extend){const input=el('input');input.type='number';input.min='1';input.max='365';input.required=true;input.value='30';input.setAttribute('aria-label',t.days+' '+r.email);
      const label=el('label',t.days);label.append(input);bar.append(label,button(t.extend,()=>{if(input.reportValidity())apply('extend',input.valueAsNumber);},'button button-small'));}
-    else if(!blocked)bar.append(el('span',r.bound?t.locked:t.bind,'muted'));
-   }records.append(item);
+    else if(!blocked&&!r.resetPending)bar.append(el('span',r.bound?t.locked:t.bind,'muted'));
+   }
+   if(r.reset&&r.created&&r.verified&&!r.disabled&&(!r.admin||r.uid===uid))bar.append(button(t.reset,()=>apply('reset'),'admin-toggle'));
+   if(r.canDelete&&r.created&&!r.admin&&r.uid!==uid)bar.append(button(t.delete,()=>apply('delete'),'admin-toggle admin-delete'));
+   records.append(item);
   }
  }
 }
