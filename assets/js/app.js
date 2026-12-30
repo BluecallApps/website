@@ -1,6 +1,6 @@
 import { bidiText } from './bidi.js?v=host179r1';
-import {render} from './render.js?v=host189client192';
-import {config} from './config.js?v=host189client192';
+import {render} from './render.js?v=host189client192r2';
+import {config} from './config.js?v=host189client192r2';
 import {mountPricing} from './pricing.js?v=host179r1';
 const languages=['en','ar','ur','tr'];
 const page=document.body.dataset.page;
