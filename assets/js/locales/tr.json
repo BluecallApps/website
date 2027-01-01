@@ -136,9 +136,9 @@
     "ios": "iOS için BlueCall",
     "iosText": "iPhone'unuz için yardımcı uygulama. iOS 16 veya üzeri gerekir.",
     "hostDownload": "BlueCall Host",
-    "hostText": "SIM takılı Android telefon için. Android 8 ve üzeri. Etkinleştirme ve yetkili ses yardımcısı gerekir. Host 196, eşleştirme QR kodu açıkken yakındaki Wi-Fi ve erişim noktası keşfini ekler.",
+    "hostText": "SIM takılı Android telefon için. Android 8 ve üzeri. Etkinleştirme ve yetkili ses yardımcısı gerekir. Host 197, Host hizmeti çalışırken eşleştirilmiş istemciler için Wi-Fi veya erişim noktası üzerinden yerel keşfi açık tutar.",
     "android": "Android için BlueCall",
-    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8 veya üzeri. Client 199; Wi-Fi ve erişim noktasıyla eşleştirme keşfi, kişi önerileri olan küçük bir tuş takımı ve küçük Kayıt ile Arama Kalitesi denetimleri ekler. Client 186 kullanıyorsanız kaldırmadan önce önemli yerel verilerinizi yedekleyin. İmza sertifikası değiştiği için 199 sürümünü yeniden kurun. 187–198 sürümleri doğrudan güncellenebilir.",
+    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8 veya üzeri. Client 200, kayıtlı Host için önce Wi-Fi bağlantısını dener; Bluetooth isteğe bağlı yedektir. Son arama kartları ayrılır, boşluklar ve küçük denetimler iyileştirilir. Client 186 kullanıyorsanız kaldırmadan önce önemli yerel verilerinizi yedekleyin. İmza sertifikası değiştiği için 200 sürümünü yeniden kurun. 187–199 sürümleri doğrudan güncellenebilir.",
     "windows": "Windows için BlueCall",
     "windowsText": "Windows 11 x64 yardımcı uygulaması. Uygulamayı açık, bilgisayarı uyanık tutun. ZIP paketinin tamamını indirin.",
     "apk": "APK'yı indir",
@@ -157,7 +157,7 @@
       ],
       [
         "Wi-Fi gerekli mi?",
-        "Kurulum, keşif ve yedek bağlantı için Bluetooth gerekir. Erişilebilir bir yerel Wi-Fi ağı veya Host'un erişim noktası, tercih edilen ses yolunu sağlayabilir. Bluetooth'u açık tutun. İki bağlantının da kaybolması oturumu sonlandırabilir; yedek bağlantıya geçişin duyulmadan gerçekleşeceği garanti edilmez."
+        "Host 197 ve Android Client 200 ile önceden eşleştirilmiş istemci, Bluetooth kapalıyken erişilebilir yerel Wi-Fi veya Host erişim noktası üzerinden yeniden bağlanabilir. Yedek bağlantı istiyorsanız Bluetooth açık kalsın. İlk eşleştirme, eski sürümler ve diğer platformların kendi kurulum gereksinimleri vardır. Ağ yalıtımı ve işletim sisteminin arka plan sınırları bağlantıyı engelleyebilir. Kendi cihazlarınızda aramaları deneyin; geçiş duyulabilir ve iki yolun kaybı oturumu sonlandırabilir."
       ],
       [
         "Aracımın Bluetooth sistemi veya Bluetooth kulaklık üzerinden arama yapabilir miyim?",

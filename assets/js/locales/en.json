@@ -136,9 +136,9 @@
     "ios": "BlueCall for iOS",
     "iosText": "Your companion for iPhone. Requires iOS 16 or later.",
     "hostDownload": "BlueCall Host",
-    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 196 adds nearby Wi-Fi and hotspot discovery while its pairing QR is open.",
+    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 197 keeps local discovery available for paired Clients over Wi-Fi or its hotspot while the Host service is running.",
     "android": "BlueCall for Android",
-    "androidText": "The companion Client for your main Android phone. Android 8 or later. Client 199 adds Wi-Fi and hotspot pairing discovery, a compact keypad with contact suggestions, and small Record and Call Quality controls. If you use Client 186, save important local data before uninstalling it. The signing certificate changed, so install 199 afresh. Clients 187–198 can update in place.",
+    "androidText": "The companion Client for your main Android phone. Android 8 or later. Client 200 tries Wi-Fi first for saved Hosts, with Bluetooth as an optional backup. It also separates Recent call cards and improves spacing and compact controls. If you use Client 186, save important local data before uninstalling it. The signing certificate changed, so install 200 afresh. Clients 187–199 can update in place.",
     "windows": "BlueCall for Windows",
     "windowsText": "Windows 11 x64 companion. Keep the app open and PC awake. Download the complete ZIP package.",
     "apk": "Download APK",
@@ -157,7 +157,7 @@
       ],
       [
         "Do I need Wi-Fi?",
-        "Bluetooth is required for setup, discovery and backup. Reachable local Wi-Fi or the Host hotspot can provide a preferred audio path. Keep Bluetooth on. Losing both paths may end the session; fallback is not guaranteed to be inaudible."
+        "With Host 197 and Android Client 200, a previously paired Client can reconnect over reachable local Wi-Fi or the Host hotspot with Bluetooth off. Keep Bluetooth on if you want an available backup. Initial pairing, older releases and other platforms follow their own setup requirements. Network isolation and OS background limits can prevent connections. Test calls on your devices; fallback may be audible and losing both paths may end the session."
       ],
       [
         "Can I make calls through my car’s Bluetooth or a Bluetooth headset?",
