@@ -136,9 +136,9 @@
     "ios": "iOS için BlueCall",
     "iosText": "iPhone'unuz için yardımcı uygulama. iOS 16 veya üzeri gerekir.",
     "hostDownload": "BlueCall Host",
-    "hostText": "SIM takılı Android telefon için. Android 8 ve üzeri. Etkinleştirme ve yetkili ses yardımcısı gerekir. Host 197, Host hizmeti çalışırken eşleştirilmiş istemciler için Wi-Fi veya erişim noktası üzerinden yerel keşfi açık tutar.",
+    "hostText": "SIM takılı Android telefon için. Android 8+, etkinleştirme ve yetkili ses yardımcısı gerekir. Host 198, doğrudan Wi-Fi bağlantılarında birincil oturum durumunu düzeltir ve zamanında kalp atışlarıyla boş bağlantıyı korur.",
     "android": "Android için BlueCall",
-    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8 veya üzeri. Client 200, kayıtlı Host için önce Wi-Fi bağlantısını dener; Bluetooth isteğe bağlı yedektir. Son arama kartları ayrılır, boşluklar ve küçük denetimler iyileştirilir. Client 186 kullanıyorsanız kaldırmadan önce önemli yerel verilerinizi yedekleyin. İmza sertifikası değiştiği için 200 sürümünü yeniden kurun. 187–199 sürümleri doğrudan güncellenebilir.",
+    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8+. Client 201, doğrudan Wi-Fi aramalarında medya yönlendirmesini düzeltir; uygulama veya yerel ağ devam ettiğinde kayıtlı Host bağlantısını otomatik dener. Client 186 farklı imza sertifikası nedeniyle yerel veri yedeği ve yeni kurulum gerektirir. 187–200 sürümleri doğrudan güncellenebilir.",
     "windows": "Windows için BlueCall",
     "windowsText": "Windows 11 x64 yardımcı uygulaması. Uygulamayı açık, bilgisayarı uyanık tutun. ZIP paketinin tamamını indirin.",
     "apk": "APK'yı indir",
@@ -157,7 +157,7 @@
       ],
       [
         "Wi-Fi gerekli mi?",
-        "Host 197 ve Android Client 200 ile önceden eşleştirilmiş istemci, Bluetooth kapalıyken erişilebilir yerel Wi-Fi veya Host erişim noktası üzerinden yeniden bağlanabilir. Yedek bağlantı istiyorsanız Bluetooth açık kalsın. İlk eşleştirme, eski sürümler ve diğer platformların kendi kurulum gereksinimleri vardır. Ağ yalıtımı ve işletim sisteminin arka plan sınırları bağlantıyı engelleyebilir. Kendi cihazlarınızda aramaları deneyin; geçiş duyulabilir ve iki yolun kaybı oturumu sonlandırabilir."
+        "Host 198 ve Android Client 201, eşleştirilmiş cihazlarda doğrulanmış doğrudan TCP bağlantısını birincil Wi-Fi yolu olarak kullanır. Bluetooth isteğe bağlı yedektir. Sağlıklı birincil bağlantı yoksa uygulama veya yerel ağ devam ettiğinde kayıtlı Host otomatik yeniden denenir. İlk eşleştirme ve diğer platformların gereksinimleri ayrıdır. Ağ yalıtımı ve arka plan sınırları geçerlidir. Arama ve geçiş davranışını kendi cihazlarınızda kontrol edin."
       ],
       [
         "Aracımın Bluetooth sistemi veya Bluetooth kulaklık üzerinden arama yapabilir miyim?",
