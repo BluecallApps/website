@@ -136,9 +136,9 @@
     "ios": "iOS için BlueCall",
     "iosText": "iPhone'unuz için yardımcı uygulama. iOS 16 veya üzeri gerekir.",
     "hostDownload": "BlueCall Host",
-    "hostText": "SIM takılı Android telefon için. Android 8+, etkinleştirme ve yetkili ses yardımcısı gerekir. Host 199, modern ve eski Sunucularda Wi-Fi bağlantısının Bluetooth yedeğini geri yüklemeyi iyileştirir.",
+    "hostText": "SIM takılı Android telefon için. Android 8+, etkinleştirme ve yetkili ses yardımcısı gerekir. Host 200. Wi-Fi aramaları sırasında Bluetooth yeniden bağlantı girişimlerini durdurur ve eski Sunucular dâhil Wi-Fi ile Bluetooth arasındaki geçişi iyileştirir.",
     "android": "Android için BlueCall",
-    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8+. Client 202, uygulama veya ağ devam ettiğinde doğrulanmış bağlantıyı korur, Bluetooth yedeğini geri yükler ve Wi-Fi üzerinden Bluetooth bağlantısına geçişi iyileştirir. Client 186 farklı imza sertifikası nedeniyle yerel veri yedeği ve yeni kurulum gerektirir. 187–201 sürümleri doğrudan güncellenebilir.",
+    "androidText": "Ana Android telefonunuz için yardımcı istemci. Android 8+. Android Client 203. Gelen aramaları iki dokunmatik düğmeyle yanıtlayın veya reddedin ve yeni ahize simgesiyle arayın. Wi-Fi bağlantısı sağlıklıyken Bluetooth yedeği yeniden bağlantı aramaz. Client 186 farklı imza sertifikası nedeniyle yerel veri yedeği ve yeni kurulum gerektirir. 187–202 sürümleri doğrudan güncellenebilir.",
     "windows": "Windows için BlueCall",
     "windowsText": "Windows 11 x64 yardımcı uygulaması. Uygulamayı açık, bilgisayarı uyanık tutun. ZIP paketinin tamamını indirin.",
     "apk": "APK'yı indir",
@@ -157,7 +157,7 @@
       ],
       [
         "Wi-Fi gerekli mi?",
-        "Host 199 ve Android Client 202, radyolar ve sistem izinleri elverdiğinde doğrulanmış Wi-Fi ve Bluetooth bağlantılarını birlikte hazır tutar. Wi-Fi önceliklidir; doğrulanmış Bluetooth yedeği Wi-Fi kaybolunca aynı oturumu koruyabilir. Bağlantı veya eşleştirme kullanılabilir iki yoldan biriyle başlatılabilir. Arama sürekliliğini, menzili, ağ yalıtımını ve arka plan sınırlarını cihazlarınızda kontrol edin."
+        "Wi-Fi kesilirse doğrulanmış Bluetooth yedeği aramayı sürdürebilir. Yeni Bluetooth kurulumu sağlıklı Wi-Fi araması sırasında durur ve arama bitince veya bağlantı kaybolunca devam eder."
       ],
       [
         "Aracımın Bluetooth sistemi veya Bluetooth kulaklık üzerinden arama yapabilir miyim?",

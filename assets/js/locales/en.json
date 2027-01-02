@@ -136,9 +136,9 @@
     "ios": "BlueCall for iOS",
     "iosText": "Your companion for iPhone. Requires iOS 16 or later.",
     "hostDownload": "BlueCall Host",
-    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 199 improves Bluetooth backup recovery for Wi-Fi connections on modern and legacy Hosts.",
+    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 200. Keeps Wi-Fi calls clear of Bluetooth reconnection attempts and improves handoff between Wi-Fi and Bluetooth, including on Legacy Hosts.",
     "android": "BlueCall for Android",
-    "androidText": "The companion Client for your main Android phone. Android 8+. Client 202 preserves an authenticated connection on app or network resume, restores Bluetooth backup and improves Wi-Fi to Bluetooth handoff. Client 186 requires a local-data backup and fresh installation because its signing certificate differs. Clients 187–201 can update in place.",
+    "androidText": "The companion Client for your main Android phone. Android 8+. Android Client 203. Use two tap buttons to answer or decline incoming calls and a new handset icon to dial. Bluetooth backup stays quiet during healthy Wi-Fi calls. Client 186 requires a local-data backup and fresh installation because its signing certificate differs. Clients 187–202 can update in place.",
     "windows": "BlueCall for Windows",
     "windowsText": "Windows 11 x64 companion. Keep the app open and PC awake. Download the complete ZIP package.",
     "apk": "Download APK",
@@ -157,7 +157,7 @@
       ],
       [
         "Do I need Wi-Fi?",
-        "Host 199 and Android Client 202 keep authenticated Wi-Fi and Bluetooth available together when both radios and OS permissions allow it. Wi-Fi has priority; a proved Bluetooth standby can retain the same session on Wi-Fi loss. Start a connection or pairing using either available route. Physical call continuity, radio range, network isolation and OS background limits still need checking on your devices."
+        "A proved Bluetooth standby can retain a call when Wi-Fi drops. New Bluetooth setup pauses during a healthy Wi-Fi call and resumes after the call ends or Wi-Fi proof is lost."
       ],
       [
         "Can I make calls through my car’s Bluetooth or a Bluetooth headset?",
