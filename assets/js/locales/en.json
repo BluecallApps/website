@@ -136,9 +136,9 @@
     "ios": "BlueCall for iOS",
     "iosText": "Your companion for iPhone. Requires iOS 16 or later.",
     "hostDownload": "BlueCall Host",
-    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 198 fixes primary session state for direct Wi-Fi connections and keeps idle connections alive with timely heartbeat replies.",
+    "hostText": "For the Android phone with the SIM. Android 8+. Activation and an authorized audio helper required. Host 199 improves Bluetooth backup recovery for Wi-Fi connections on modern and legacy Hosts.",
     "android": "BlueCall for Android",
-    "androidText": "The companion Client for your main Android phone. Android 8+. Client 201 fixes direct Wi-Fi call media routing and automatically retries saved Hosts when the app or local network resumes. Client 186 requires a local-data backup and fresh installation because its signing certificate differs. Clients 187–200 can update in place.",
+    "androidText": "The companion Client for your main Android phone. Android 8+. Client 202 preserves an authenticated connection on app or network resume, restores Bluetooth backup and improves Wi-Fi to Bluetooth handoff. Client 186 requires a local-data backup and fresh installation because its signing certificate differs. Clients 187–201 can update in place.",
     "windows": "BlueCall for Windows",
     "windowsText": "Windows 11 x64 companion. Keep the app open and PC awake. Download the complete ZIP package.",
     "apk": "Download APK",
@@ -157,7 +157,7 @@
       ],
       [
         "Do I need Wi-Fi?",
-        "Host 198 and Android Client 201 use authenticated direct TCP as the primary Wi-Fi path for paired devices. Bluetooth can remain an optional backup. Foreground and local-network resume retry the saved Host automatically when a healthy primary connection is missing. Initial pairing and other platforms have their own setup requirements. Network isolation and OS background limits still apply. Physical call and fallback behavior must be checked on your devices."
+        "Host 199 and Android Client 202 keep authenticated Wi-Fi and Bluetooth available together when both radios and OS permissions allow it. Wi-Fi has priority; a proved Bluetooth standby can retain the same session on Wi-Fi loss. Start a connection or pairing using either available route. Physical call continuity, radio range, network isolation and OS background limits still need checking on your devices."
       ],
       [
         "Can I make calls through my car’s Bluetooth or a Bluetooth headset?",
