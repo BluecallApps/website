@@ -1,4 +1,4 @@
-4c2ed02514a4c6c6a074760f9771d116b0695ea91697f5f77cc2730382aba9cb  BlueCall-Host-200-release.apk
-267daf901a80c6074e9d505b46b0d627e8f98ade4f52573d365e0415098cda06  BlueCall-Android-Client-203-release.apk
+de898dd0fe90aa22066869b51b208e13d8f5907ec399c702a0664e68a9e25b05  BlueCall-Host-201-release.apk
+2e865221756d1463d869cf3ce4b138e7bdfebb660815a459512badea46e5efbd  BlueCall-Android-Client-204-release.apk
 b6ec1ec9d104457587a6717dfdb499a446674284ad9a2b72b9fd5be1174579d0  BlueCall-Windows-ProtectionMode-v0.3.26-x64-native.zip
 327585a8cb4d8783898fa687cbe61e563fe9c4c37adefe5e135be32ab7557088  BlueCall-macOS-v0.3.30-universal2.zip
